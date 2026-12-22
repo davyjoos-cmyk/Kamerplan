@@ -22,10 +22,12 @@ ok('plattegrond getekend', await run(`return document.querySelectorAll('#plan [d
 await click('[data-a=add]'); await click('[data-k=plant]');
 ok('meubel toegevoegd en gekozen', /Plant/.test(await text('#panel h2', /Plant/, 5)));
 ok('bewaard op het toestel', await run(`return JSON.parse(localStorage.getItem('kamerplan1')).rooms[0].vars.some(v=>v.items.filter(i=>i.kind==='plant').length>1)`));
+await run(`document.querySelector('[data-a=r45]').click();document.querySelector('[data-a=r90]').click()`);
+ok('meubel gedraaid', await run(`return document.getElementById('ia').value==='180'`));
 await click('[data-mode="3d"]'); await sleep(5000);
 ok('3D zonder internet', await run(`return !!window.THREE&&!!document.querySelector('#gl canvas')`));
 await click('[data-mode=plan]');
-for (const x of ['json', 'png']) { await run(`document.getElementById('toast').textContent=''`); await click('#menu'); await click(`[data-x=${x}]`); const m = await text('#toast', /Bewaard|niet/); ok(x + ': ' + m, /Bewaard in Download/.test(m)); }
+for (const x of ['json', 'png']) { await click('#menu'); await click(`[data-x=${x}]`); const m = await text('#dt', /geslaagd|opgeslagen/); ok(x + ': ' + m, /geslaagd$|^Afbeelding opgeslagen$/.test(m)); await click('[data-x=ok]'); }
 await click('#menu');
 ok('geen fouten ' + errors.join(' / '), !errors.length);
 ws.close();
