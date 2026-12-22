@@ -66,6 +66,70 @@
 - [ ] 39. Aparte tabletindeling, met meubellijst naast de plattegrond
 - [ ] 40. Korte rondleiding bij de eerste start
 
+## Extra voorstellen (nog te kiezen)
+
+### Slim indelen
+- [ ] 41. Indelingshulp: de app stelt zelf drie indelingen voor met jouw meubels
+- [ ] 42. Standen per moment: gewone dag, thuiswerken, feest of logé, wisselen met één tik
+- [ ] 43. Rapport per indeling: punten voor looproute, licht en vrije vloer
+- [ ] 44. Wisselknop: laat twee meubels van plaats ruilen
+- [ ] 45. Weinig sleepwerk: zoek de verbetering waarvoor je het minst moet verschuiven
+- [ ] 46. Verloren hoekjes: toon ongebruikte plekken en wat er past
+- [ ] 47. Grootste maat: tik een lege plek aan en zie hoe groot een meubel daar mag zijn
+- [ ] 48. Spiegelen: draai de hele indeling om
+- [ ] 49. Stemmen: huisgenoten kiezen hun favoriete indeling
+
+### Verhuisdag
+- [ ] 50. Schuifvolgorde: welk meubel eerst, zodat niets klem raakt
+- [ ] 51. Bocht en trap: kan het meubel door de gang en de draai?
+- [ ] 52. Tilhulp: gewicht per meubel en met hoeveel mensen je tilt
+- [ ] 53. Dozenteller: hoeveel verhuisdozen vult elke kast?
+- [ ] 54. Tapeplan: maten om de indeling met tape op de vloer uit te zetten
+- [ ] 55. Mal op ware grootte: meubelomtrek op A4-bladen om uit te leggen
+- [ ] 56. Klusvolgorde: planning voor leegmaken, schilderen, vloer en terugzetten
+- [ ] 57. Uit elkaar halen: lijst van wat niet in één stuk de kamer uit kan
+
+### Leven in de kamer
+- [ ] 58. Robotstofzuiger: waar kan hij niet onder of tussen?
+- [ ] 59. Huisdieren: mand, krabpaal en voerplek buiten de looproute
+- [ ] 60. Kindveilig: kasten om te verankeren en klimbare meubels bij ramen
+- [ ] 61. Rolstoel of rollator: controle op draaicirkel en doorgang
+- [ ] 62. Nachtroute: vrije weg van bed naar deur en lichtschakelaar
+- [ ] 63. Instapruimte: genoeg plaats aan elke kant van het bed
+- [ ] 64. Stoelen naar achteren: kun je nog opstaan van tafel?
+- [ ] 65. Zichtlijnen: wat zie je vanuit de zetel of het bed?
+- [ ] 66. Inkijk: welke plekken zijn van buiten te zien?
+- [ ] 67. Geluid: tv of wasmachine tegen de muur van een slaapkamer
+- [ ] 68. Luisterplek: beste plaats voor speakers en zetel
+- [ ] 69. Poetsruimte: kun je overal onder en achter?
+
+### Warmte en techniek
+- [ ] 70. Warmtekaart: welke meubels houden de radiatorwarmte tegen?
+- [ ] 71. Radiator groot genoeg: schatting op basis van volume en ramen
+- [ ] 72. Tocht: zitplekken tussen raam en deur
+- [ ] 73. Stekkerbelasting: te veel toestellen op één stekkerdoos
+- [ ] 74. Wifi: verwacht zwakke plekken achter muren en grote kasten
+- [ ] 75. Sensoren: kijkhoek van bewegingssensoren en plaats voor slimme lampen
+- [ ] 76. Home Assistant: plattegrond exporteren als achtergrond voor je dashboard
+- [ ] 77. Niet boren: zones rond stopcontacten, schakelaars en leidingen
+- [ ] 78. Boorplan: exacte gaatjes voor planken, tv-beugel en kaders
+
+### Sfeer
+- [ ] 79. Kaderwand: schik schilderijen en foto's op een muur
+- [ ] 80. Kleuren uit een foto: maak een palet van een beeld dat je mooi vindt
+- [ ] 81. Gordijnmaat: stofbreedte en railbreedte per raam
+- [ ] 82. Tapijtmaat: welke maat past bij je zetel, tafel of bed?
+- [ ] 83. Plantenplek: genoeg licht voor elke plant?
+- [ ] 84. Kerstboomstand: waar past hij en wat moet er tijdelijk weg?
+- [ ] 85. Voor en na: schuif tussen de oude en nieuwe indeling
+- [ ] 86. Kamerdagboek: foto's en indelingen door de jaren heen
+
+### Bijzonder
+- [ ] 87. 3D-print: je kamer als schaalmodel in STL
+- [ ] 88. QR op de kast: scan en zie wat erin ligt
+- [ ] 89. Inboedellijst: waarde en aankoopbewijs voor de verzekering
+- [ ] 90. Maten inspreken: "muur A, vier meter twintig"
+
 ## Klaar (22 december 2026)
 
 - [x] Meubels draaien werkt niet: tikken of slepen aan het draaiknopje, twee vingers, Draai 45° en Draai 90°
