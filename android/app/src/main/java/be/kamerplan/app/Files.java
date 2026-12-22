@@ -42,6 +42,7 @@ class Files {
         if (n.endsWith(".jpg")) return "image/jpeg";
         if (n.endsWith(".json")) return "application/json";
         if (n.endsWith(".pdf")) return "application/pdf";
+        if (n.endsWith(".csv")) return "text/csv";
         return "application/octet-stream";
     }
 

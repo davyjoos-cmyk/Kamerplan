@@ -52,6 +52,7 @@ ok('schouw getekend', /Schouw/.test(await text('#ff h2', /Schouw/, 5))); await c
 await click('[data-mode="3d"]'); await sleep(3000); await run(`const b=document.querySelector('[data-a=oall]');if(!b)throw Error('knop Kasten openen ontbreekt');b.click()`); await sleep(1200); ok('kasten open in 3D', /sluiten/.test(await text('[data-a=oall]', /sluiten/, 5)));
 await click('[data-a=stl]'); await click('[data-pr=mini]'); await text('[data-pl]', /opslaan/, 20); await click('[data-pl="0"]'); { const m = await text('#dt', /opgeslagen/); ok('mini-meubels: ' + m, /^Mini-meubels opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await click('[data-mode=room]'); await run(`document.querySelector('[data-a=none]')?.click()`); await click('[data-a=poster]'); await sleep(1000); await click('[data-x=pdf]'); { const m = await text('#dt', /opgeslagen/, 40); ok('poster: ' + m, /^Poster opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await click('[data-mode=plan]'); await run(`document.querySelector('[data-a=none]')?.click()`); await click('[data-a=cost]'); await click('[data-x=all]'); ok('kostenraming', /€/.test(await text('#cs b', /€/, 5))); await click('[data-x=pdf]'); { const m = await text('#dt', /opgeslagen/); ok('raming: ' + m, /^Raming opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await run(`document.dispatchEvent(new Event('visibilitychange'))`);
 await click('#menu');
 ok('geen fouten ' + errors.join(' / '), !errors.length);

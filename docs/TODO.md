@@ -486,3 +486,5 @@ Niets open. Kies nummers uit de voorstellen hieronder.
 - [x] 87. 3D-print: je kamer als schaalmodel in STL
 - [x] Meubels draaien werkt niet: tikken of slepen aan het draaiknopje, twee vingers, Draai 45° en Draai 90°
 - [x] Bevestiging als een back-up geslaagd is of een bestand is opgeslagen, en een duidelijke melding als het mislukt
+
+- [x] 348. Kostenraming met vinkjes: wat voer ik echt door, wat kost het, wat is betaald en past het in mijn budget?
