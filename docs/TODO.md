@@ -49,11 +49,10 @@
 - [ ] 178. Hobbykamer: werkbank, 3D-printer en verluchting
 
 ### Zelf maken
-- [ ] 190. 3D-printonderdelen op maat: pootverhogers, kabelclips en afstandhouders
+- [ ] 190. 3D-printonderdelen op maat: pootverhoger met gekozen hoogte, kabelclips, plankdragers en afstandhouders (ook 265 en 266)
 
 ### Licht
-- [ ] 196. Welke schakelaar bedient welke lamp?
-- [ ] 240. Welke schakelaar bedient welke lamp?
+- [ ] 196. Welke schakelaar bedient welke lamp? (ook 240)
 
 ### Sneller invoeren
 - [ ] 209. Tekst van een winkelpagina plakken en de maten overnemen
@@ -69,8 +68,6 @@
 - [ ] 262. Meubels los printen op schaal, om mee te schuiven
 - [ ] 263. Naamplaatjes in de bodem van elk mini-meubel
 - [ ] 264. Groot huis in stukken printen die in elkaar klikken
-- [ ] 265. Adapter ontwerpen: pootverhoger met gekozen hoogte
-- [ ] 266. Kabelclip of plankdrager op maat van jouw meubel
 
 ## Andere voorstellen (niet gekozen)
 
