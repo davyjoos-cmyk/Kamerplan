@@ -17,6 +17,8 @@
 - [ ] 13. Eigen meubels bewaren in een persoonlijke lijst
 - [ ] 15. Meer vormen: L-bureau, ovale tafel, hoekkast
 - [ ] 16. Vrije kleurkeuze
+- [ ] 91. IKEA-lijst: bekende IKEA-meubels met hun echte maten, klaar om te plaatsen
+- [ ] 92. Meubels gedetailleerder tekenen, op de plattegrond en in 3D: deuren, lades, grepen, poten, kussens, houtnerf en stof
 
 ### Meten en controleren
 - [ ] 21. Meetlint tussen twee willekeurige punten
@@ -137,7 +139,6 @@
 - [ ] 88. QR op de kast: scan en zie wat erin ligt
 - [ ] 89. Inboedellijst: waarde en aankoopbewijs voor de verzekering
 - [ ] 90. Maten inspreken: "muur A, vier meter twintig"
-- [ ] 91. IKEA-lijst: bekende IKEA-meubels met hun echte maten, klaar om te plaatsen
 
 ## Klaar (22 december 2026)
 
