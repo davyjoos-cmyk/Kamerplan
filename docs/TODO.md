@@ -69,6 +69,12 @@
 - [ ] 263. Naamplaatjes in de bodem van elk mini-meubel
 - [ ] 264. Groot huis in stukken printen die in elkaar klikken
 
+### Slapen
+- [ ] 308. Bedlade of opklapbed: vrije ruimte om te openen
+
+### Ramen en gordijnen
+- [ ] 310. Rolgordijn of jaloezie: binnen of buiten het kozijn?
+
 ## Andere voorstellen (niet gekozen)
 
 ### Kamer opmeten
@@ -432,11 +438,9 @@
 - [ ] 305. Nachtkastje op gelijke hoogte met de matras
 - [ ] 306. Hoogslaper: genoeg ruimte boven je hoofd en eronder
 - [ ] 307. Bed verschonen: kun je overal bij?
-- [ ] 308. Bedlade of opklapbed: vrije ruimte om te openen
 - [ ] 309. Spiegel tegenover het bed vermijden, als je dat wil
 
 ### Ramen en gordijnen
-- [ ] 310. Rolgordijn of jaloezie: binnen of buiten het kozijn?
 - [ ] 311. Hoogte van de gordijnrail en lengte tot net boven de vloer
 - [ ] 312. Opengeschoven gordijn: hoeveel muur en glas verdwijnt erachter?
 - [ ] 313. Vensterbank gebruiken als zitplaats of werkblad
