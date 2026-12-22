@@ -26,9 +26,13 @@ await run(`document.querySelector('[data-a=r45]').click();document.querySelector
 ok('meubel gedraaid', await run(`return document.getElementById('ia').value==='180'`));
 await click('[data-mode="3d"]'); await sleep(5000);
 ok('3D zonder internet', await run(`return !!window.THREE&&!!document.querySelector('#gl canvas')`));
-await click('[data-a=none]'); await click('[data-a=eye]'); await sleep(1500); ok('rondkijken', await run(`return !!document.querySelector('[data-a=fwd]')`));
+await click('[data-a=eye]'); await sleep(1500); ok('rondkijken', await run(`return !!document.querySelector('[data-a=fwd]')`));
 await click('[data-mode=plan]');
 for (const x of ['json', 'png']) { await click('#menu'); await click(`[data-x=${x}]`); const m = await text('#dt', /geslaagd|opgeslagen/); ok(x + ': ' + m, /geslaagd$|^Afbeelding opgeslagen$/.test(m)); await click('[data-x=ok]'); }
+await click('[data-mode=room]'); await click('[data-a=pdf]'); await click('#db button[type=submit]'); { const m = await text('#dt', /opgeslagen/); ok('pdf: ' + m, /^PDF opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await click('[data-a=sunon]'); ok('zonlicht', /Zon op/.test(await text('#suni', /Zon op/, 5))); await click('[data-a=sunoff]');
+await click('[data-mode=plan]'); await click('[data-a=help]'); ok('indelingshulp', /Voorstel 1/.test(await text('.cmp', /Voorstel 1/, 60))); await click('[data-h="0"]');
+await click('[data-mode=house]'); await sleep(500); ok('huisplan', await run(`return document.querySelectorAll('#plan [data-h]').length===1`)); await click('[data-mode=plan]');
 await run(`document.dispatchEvent(new Event('visibilitychange'))`);
 await click('#menu');
 ok('geen fouten ' + errors.join(' / '), !errors.length);

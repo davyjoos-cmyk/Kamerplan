@@ -1,6 +1,6 @@
 # Kamerplan
 
-Teken een kamer op schaal, zet er meubels in en kijk of alles past. Dezelfde pagina draait in de browser en als Android-app.
+Teken een kamer op schaal, zet er meubels in (ook van IKEA) en kijk of alles past. Met 3D, indelingshulp, huisplan, zonlicht, materiaalberekening, pdf op schaal en een schaalmodel voor de 3D-printer. Dezelfde pagina draait in de browser en als Android-app.
 
 ## App installeren
 
@@ -12,7 +12,9 @@ Zelf kijken of er een update is: menu, **Zoek update**. De app werkt zonder inte
 
 ## Kamers overzetten
 
-De app en de webversie delen hun kamers niet. Maak in de ene een back-up (menu, **Back-up maken**) en zet die in de andere terug (**Back-up terugzetten**). In de app komen bestanden in `Download/Kamerplan`.
+De app en de webversie delen hun kamers niet. Maak in de ene een back-up (menu, **Back-up maken**) en zet die in de andere terug (**Back-up terugzetten**). In de app komen bestanden in `Download/Kamerplan`, ook de automatische back-up (`kamerplan-auto-ma.json` tot `-zo.json`, één per weekdag).
+
+IKEA en de productnamen zijn merken van Inter IKEA Systems B.V. Deze app is niet van of met IKEA.
 
 ## Hoe het werkt
 

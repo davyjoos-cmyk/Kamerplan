@@ -2,45 +2,12 @@
 
 ## Goed om te weten
 
-- De meeste meubels komen van IKEA.
+- De meeste meubels komen van IKEA. De maten in de app komen van ikea.com/be (december 2026). IKEA vervangt MALM-ladekasten door STORKLINTA.
+- Van sommige tafels en bureaus is de hoogte geschat (±).
 
-## Te doen (gekozen op 22 december 2026)
+## Te doen
 
-### Kamer opmeten
-- [ ] 3. Ramen die opendraaien: draairichting tonen en controleren
-- [ ] 5. Foto of bouwplan als ondergrond om over te trekken
-- [ ] 7. Meerdere kamers samen op één huisplan
-
-### Meubels
-- [ ] 10. Vrije ruimte vóór kasten en lades, zodat deuren open kunnen
-- [ ] 11. Meubel vastzetten zodat je het niet per ongeluk verschuift
-- [ ] 13. Eigen meubels bewaren in een persoonlijke lijst
-- [ ] 15. Meer vormen: L-bureau, ovale tafel, hoekkast
-- [ ] 16. Vrije kleurkeuze
-- [ ] 91. IKEA-lijst: bekende IKEA-meubels met hun echte maten, klaar om te plaatsen
-- [ ] 92. Meubels gedetailleerder tekenen, op de plattegrond en in 3D: deuren, lades, grepen, poten, kussens, houtnerf en stof
-
-### Meten en controleren
-- [ ] 21. Meetlint tussen twee willekeurige punten
-- [ ] 25. Kompas en zonlicht: waar valt de zon op welk uur
-- [ ] 27. Berekening van verf, behang en vloer met snijverlies
-
-### 3D
-- [ ] 28. Rondkijken op ooghoogte, alsof je in de kamer staat
-- [ ] 29. Muurkleur en vloer kiezen
-- [ ] 30. Meubels verslepen in 3D
-- [ ] 32. 3D-beeld opslaan als afbeelding
-
-### Bewaren en delen
-- [ ] 33. Automatische back-up, met datum van de laatste
-- [ ] 35. PDF op schaal 1:50 om af te drukken
-- [ ] 36. Eén kamer delen in plaats van alles
-
-### Slim indelen
-- [ ] 41. Indelingshulp: de app stelt zelf drie indelingen voor met jouw meubels
-
-### Bijzonder
-- [ ] 87. 3D-print: je kamer als schaalmodel in STL
+Niets open. Kies uit de voorstellen hieronder.
 
 ## Andere voorstellen (niet gekozen)
 
@@ -142,5 +109,27 @@
 
 ## Klaar (22 december 2026)
 
+- [x] 3. Ramen die opendraaien: draairichting tonen en controleren
+- [x] 5. Foto of bouwplan als ondergrond om over te trekken
+- [x] 7. Meerdere kamers samen op één huisplan
+- [x] 10. Vrije ruimte vóór kasten en lades, zodat deuren open kunnen
+- [x] 11. Meubel vastzetten zodat je het niet per ongeluk verschuift
+- [x] 13. Eigen meubels bewaren in een persoonlijke lijst
+- [x] 15. Meer vormen: L-bureau, ovale tafel, hoekkast
+- [x] 16. Vrije kleurkeuze
+- [x] 91. IKEA-lijst: bekende IKEA-meubels met hun echte maten, klaar om te plaatsen
+- [x] 92. Meubels gedetailleerder tekenen, op de plattegrond en in 3D: deuren, lades, grepen, poten, kussens, houtnerf en stof
+- [x] 21. Meetlint tussen twee willekeurige punten
+- [x] 25. Kompas en zonlicht: waar valt de zon op welk uur
+- [x] 27. Berekening van verf, behang en vloer met snijverlies
+- [x] 28. Rondkijken op ooghoogte, alsof je in de kamer staat
+- [x] 29. Muurkleur en vloer kiezen
+- [x] 30. Meubels verslepen in 3D
+- [x] 32. 3D-beeld opslaan als afbeelding
+- [x] 33. Automatische back-up, met datum van de laatste
+- [x] 35. PDF op schaal 1:50 om af te drukken
+- [x] 36. Eén kamer delen in plaats van alles
+- [x] 41. Indelingshulp: de app stelt zelf drie indelingen voor met jouw meubels
+- [x] 87. 3D-print: je kamer als schaalmodel in STL
 - [x] Meubels draaien werkt niet: tikken of slepen aan het draaiknopje, twee vingers, Draai 45° en Draai 90°
 - [x] Bevestiging als een back-up geslaagd is of een bestand is opgeslagen, en een duidelijke melding als het mislukt
