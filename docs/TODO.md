@@ -7,7 +7,8 @@
 
 ## Te doen
 
-Niets open. Kies nummers uit de voorstellen hieronder.
+### 3D
+- [ ] 347. Kamer omzetten naar een realistische foto, vanuit het 3D-beeld (manier nog te kiezen: AI-app via Delen, AI in de app, of zelf berekend zonder AI)
 
 ## Andere voorstellen (niet gekozen)
 
