@@ -36,6 +36,13 @@ if [ -n "$F" ]; then
   adb push /tmp/k.json /sdcard/k.json >/dev/null; adb shell "cat /sdcard/k.json > '$F'"
   node tools/smoke.mjs drive3 || R=1
 else echo "FOUT: het gekozen bestand bestaat niet"; R=1; fi
+echo "Foto delen:"
+node tools/smoke.mjs foto || R=1
+sleep 3; adb exec-out screencap -p > shots/6-delen.png
+adb shell dumpsys activity activities | grep -iE "ResumedActivity" | tee shots/deel.txt
+grep -qiE "chooser|resolver|intentresolver" shots/deel.txt || { echo "FOUT: het deelvenster ging niet open"; R=1; }
+adb shell ls /sdcard/Download/Kamerplan | grep -q 'voor-foto' || { echo "FOUT: beeld voor de foto niet bewaard"; R=1; }
+adb shell input keyevent KEYCODE_BACK; sleep 2
 # Bij de allereerste build is er nog geen release om naar bij te werken.
 if curl -sI "https://github.com/${GITHUB_REPOSITORY:-davyjoos-cmyk/Kamerplan}/releases/latest" | grep -qi '^location:.*/tag/v1\.0\.'; then
   echo "Updateknop:"

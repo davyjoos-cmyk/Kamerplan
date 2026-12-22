@@ -7,8 +7,7 @@
 
 ## Te doen
 
-### 3D
-- [ ] 347. Kamer omzetten naar een realistische foto, vanuit het 3D-beeld (manier nog te kiezen: AI-app via Delen, AI in de app, of zelf berekend zonder AI)
+Niets open. Kies nummers uit de voorstellen hieronder.
 
 ## Andere voorstellen (niet gekozen)
 
@@ -427,6 +426,7 @@
 
 ## Klaar (22 december 2026)
 
+- [x] 347. Kamer omzetten naar een realistische foto: beeld en opdracht delen met een AI-app
 - [x] 93. Indelingshulp houdt te weinig rekening met ramen: ramen vrijhouden, geen hoge meubels, hoofdeinden of zetelruggen ervoor, en genoeg plaats om het raam te openen en erbij te kunnen. Ook het hoofdeinde van algemene bedden meetellen in de hoogte (nu telt alleen 50 cm).
   - Hoge kasten en hoofdeinden nooit voor een raam, tenzij er geen andere plaats is. Dan staat dat bij het voorstel.
   - Een lage zetel of kast mag voor een raam als het nog open kan en je erbij kunt.

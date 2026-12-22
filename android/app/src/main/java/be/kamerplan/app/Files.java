@@ -2,8 +2,10 @@ package be.kamerplan.app;
 
 import android.Manifest;
 import android.content.ClipData;
+import android.content.ClipboardManager;
 import android.content.ContentResolver;
 import android.content.ContentValues;
+import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.media.MediaScannerConnection;
@@ -37,6 +39,7 @@ class Files {
     private static String mime(String n) {
         n = n.toLowerCase(java.util.Locale.ROOT);
         if (n.endsWith(".png")) return "image/png";
+        if (n.endsWith(".jpg")) return "image/jpeg";
         if (n.endsWith(".json")) return "application/json";
         if (n.endsWith(".pdf")) return "application/pdf";
         return "application/octet-stream";
@@ -152,12 +155,27 @@ class Files {
         file = null;
     }
 
+    /** Deelt het laatste bestand met een tekst erbij. Niet elke app neemt die tekst over, dus hij komt ook op het klembord. */
     @JavascriptInterface
-    public synchronized void share() {
+    public void shareText(String text) {
+        app.runOnUiThread(() -> {
+            ClipboardManager c = (ClipboardManager) app.getSystemService(Context.CLIPBOARD_SERVICE);
+            if (c != null) c.setPrimaryClip(ClipData.newPlainText("Kamerplan", text));
+        });
+        send(text);
+    }
+
+    @JavascriptInterface
+    public void share() {
+        send(null);
+    }
+
+    private synchronized void send(String text) {
         if (last == null) return;
         Intent i = new Intent(Intent.ACTION_SEND).setType(lastType).putExtra(Intent.EXTRA_STREAM, last)
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
         i.setClipData(ClipData.newRawUri("", last));
+        if (text != null) i.putExtra(Intent.EXTRA_TEXT, text);
         app.runOnUiThread(() -> app.startActivity(Intent.createChooser(i, "Deel bestand")));
     }
 }

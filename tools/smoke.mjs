@@ -23,6 +23,11 @@ if (process.argv[2] === 'drive3') {
   let v = false; for (let i = 0; i < 30 && !v; i++) { await sleep(500); v = await run(`return JSON.parse(localStorage.getItem('kamerplan1')).rooms.some(r=>r.name==='Van toestel 2')`); }
   ok('kamer van een ander toestel overgenomen', v); await sleep(1500); ok('geen fouten ' + errors.join(' / '), !errors.length); await run(`document.getElementById('dx').click()`); ws.close(); process.exit();
 }
+if (process.argv[2] === 'foto') {
+  await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode="3d"]'); await sleep(4000); await click('[data-a=photo]'); await sleep(2500);
+  ok('foto: standpunten en beeld', await run(`return document.querySelectorAll('[data-vw] img').length>0&&document.getElementById('fi').src.length>20000&&/realistische interieurfoto/.test(document.getElementById('fp').value)`));
+  await click('[data-x=deel]'); await sleep(2500); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
+}
 console.log(await run('return navigator.userAgent'));
 ok('lettertypes uit de app', await run(`await document.fonts.ready;return [...document.fonts].some(f=>f.status==='loaded')`));
 ok('plattegrond getekend', await run(`return document.querySelectorAll('#plan [data-i]').length>4`));
