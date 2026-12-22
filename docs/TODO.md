@@ -9,6 +9,9 @@
 
 ### Slim indelen
 - [ ] 93. Indelingshulp houdt te weinig rekening met ramen: ramen vrijhouden, geen hoge meubels, hoofdeinden of zetelruggen ervoor, en genoeg plaats om het raam te openen en erbij te kunnen. Ook het hoofdeinde van algemene bedden meetellen in de hoogte (nu telt alleen 50 cm).
+  - Hoge kasten en hoofdeinden nooit voor een raam, tenzij er geen andere plaats is. Dan staat dat bij het voorstel.
+  - Een lage zetel of kast mag voor een raam als het nog open kan en je erbij kunt.
+  - Een bureau mag bij het raam, voor het daglicht.
 
 ## Andere voorstellen (niet gekozen)
 
@@ -107,6 +110,60 @@
 - [ ] 88. QR op de kast: scan en zie wat erin ligt
 - [ ] 89. Inboedellijst: waarde en aankoopbewijs voor de verzekering
 - [ ] 90. Maten inspreken: "muur A, vier meter twintig"
+
+## Nieuwe voorstellen (nog te kiezen)
+
+### Indelingshulp
+- [ ] 94. Wensen opgeven: bijvoorbeeld "bureau bij het raam" of "bed niet naast de deur"
+- [ ] 95. Per meubel kiezen: moet tegen een muur of mag vrij staan
+- [ ] 96. Looproutes tekenen die altijd vrij moeten blijven
+- [ ] 97. Uitleg bij elk voorstel: waarom staat dit meubel hier?
+- [ ] 98. Zones: een slaaphoek, werkhoek of zithoek aanduiden
+- [ ] 99. Beste plek voor één gekozen meubel, de rest blijft staan
+- [ ] 100. Te vol: welk meubel kun je het best weglaten?
+
+### IKEA
+- [ ] 101. PAX samenstellen: kasten naast elkaar en de binnenkant indelen
+- [ ] 102. KALLAX-vakken invullen met deuren, lades en manden
+- [ ] 103. BESTÅ-wand opbouwen uit losse kasten
+- [ ] 104. Bedden van 90 en 140 met hun echte buitenmaten
+- [ ] 105. Pakketmaten: passen de dozen in de auto?
+- [ ] 106. Boodschappenlijst met artikelnummers voor de winkel
+- [ ] 107. Echte kleuren per model
+- [ ] 108. Rechtzetten: kan een hoge kast gekanteld worden onder je plafond?
+
+### Tekenen
+- [ ] 109. Ronde muren en erkers
+- [ ] 110. Muurdikte zelf instellen
+- [ ] 111. Hele kamer spiegelen of draaien
+- [ ] 112. Deuren die twee kamers op het huisplan verbinden
+- [ ] 113. Keuken: aanrecht, kookplaat, spoelbak en vaatwasser
+- [ ] 114. Badkamer: douche, bad, toilet en lavabo
+- [ ] 115. Trappen tussen verdiepingen
+- [ ] 116. Verlaagd plafond in een deel van de kamer
+
+### 3D
+- [ ] 117. Het hele huis in 3D
+- [ ] 118. Zonlicht en schaduw per uur in 3D
+- [ ] 119. Via de camera een meubel in je echte kamer zien
+- [ ] 120. Filmpje: automatische rondgang om te delen
+- [ ] 121. Behang met patroon op een muur
+- [ ] 122. Deuren en lades openen door erop te tikken
+- [ ] 123. Gordijnen open en dicht
+
+### Bediening
+- [ ] 124. Meubel vervangen door een ander model, op dezelfde plaats
+- [ ] 125. Lang drukken voor een snelmenu bij een meubel
+- [ ] 126. Lijst van je laatste stappen om verder terug te gaan
+- [ ] 127. Vergrootglas onder je vinger bij het slepen
+- [ ] 128. Grotere tekst en knoppen
+- [ ] 129. Licht of donker zelf kiezen
+- [ ] 130. Frans en Engels
+
+### Gegevens
+- [ ] 131. Meubellijst als Excel-bestand
+- [ ] 132. Back-up naar Google Drive of je eigen server
+- [ ] 133. Aparte map per woning of project
 
 ## Klaar (22 december 2026)
 
