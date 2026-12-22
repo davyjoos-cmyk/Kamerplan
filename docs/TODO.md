@@ -7,7 +7,15 @@
 
 ## Te doen
 
-Niets open. Kies nummers uit de voorstellen hieronder.
+- [ ] 349. Matrassen en lattenbodems, met prijs en keuze per bed
+- [ ] 350. Meer IKEA-stoelen en bureaustoelen
+- [ ] 351. PAX-binnenwerk: lades, roedes en planken, met prijs
+- [ ] 352. Inzetten voor KALLAX en BESTÅ: deuren, lades en manden
+- [ ] 353. IKEA-tapijten en -gordijnen in vaste maten, met prijs
+- [ ] 354. STORKLINTA-bedden en -nachtkastjes
+- [ ] 355. Tv op echte schermmaat, los of aan de muur (43 tot 75 inch)
+- [ ] 356. Schoenenkast, kapstok en wasmand
+- [ ] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
 
 ## Andere voorstellen (niet gekozen)
 
@@ -423,6 +431,13 @@ Niets open. Kies nummers uit de voorstellen hieronder.
 - [ ] 344. Rekenen in een invulveld, zoals 240-60
 - [ ] 345. Maten in centimeter, millimeter of meter
 - [ ] 346. Prullenbak: verwijderde meubels 30 dagen terug te halen
+
+## Voorstellen 358 tot 361 (nog te kiezen)
+
+- [ ] 358. Airco, luchtreiniger en elektrische kachel, met de vrije ruimte die ze nodig hebben
+- [ ] 359. Staande lampen en tafellampen van IKEA
+- [ ] 360. Verf, laminaat en plinten van een echte winkel, in plaats van ruwe schattingen
+- [ ] 361. Ledstrips en slimme lampen, met lengte en voeding
 
 ## Klaar (22 december 2026)
 
