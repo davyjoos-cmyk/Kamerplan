@@ -1,5 +1,9 @@
 # To-dolijst Kamerplan
 
+## Goed om te weten
+
+- De meeste meubels komen van IKEA.
+
 ## Te doen (gekozen op 22 december 2026)
 
 ### Kamer opmeten
@@ -29,6 +33,12 @@
 - [ ] 33. Automatische back-up, met datum van de laatste
 - [ ] 35. PDF op schaal 1:50 om af te drukken
 - [ ] 36. Eén kamer delen in plaats van alles
+
+### Slim indelen
+- [ ] 41. Indelingshulp: de app stelt zelf drie indelingen voor met jouw meubels
+
+### Bijzonder
+- [ ] 87. 3D-print: je kamer als schaalmodel in STL
 
 ## Andere voorstellen (niet gekozen)
 
@@ -69,7 +79,6 @@
 ## Extra voorstellen (nog te kiezen)
 
 ### Slim indelen
-- [ ] 41. Indelingshulp: de app stelt zelf drie indelingen voor met jouw meubels
 - [ ] 42. Standen per moment: gewone dag, thuiswerken, feest of logé, wisselen met één tik
 - [ ] 43. Rapport per indeling: punten voor looproute, licht en vrije vloer
 - [ ] 44. Wisselknop: laat twee meubels van plaats ruilen
@@ -125,10 +134,10 @@
 - [ ] 86. Kamerdagboek: foto's en indelingen door de jaren heen
 
 ### Bijzonder
-- [ ] 87. 3D-print: je kamer als schaalmodel in STL
 - [ ] 88. QR op de kast: scan en zie wat erin ligt
 - [ ] 89. Inboedellijst: waarde en aankoopbewijs voor de verzekering
 - [ ] 90. Maten inspreken: "muur A, vier meter twintig"
+- [ ] 91. IKEA-lijst: bekende IKEA-meubels met hun echte maten, klaar om te plaatsen
 
 ## Klaar (22 december 2026)
 
