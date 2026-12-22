@@ -576,7 +576,7 @@ const fname=n=>n.replace(/[^\p{L}\d _-]/gu,'').trim().replace(/ +/g,'-')||'kamer
 const AK='kamerplan-auto';let autoT=0;
 const autos=()=>{try{return JSON.parse(localStorage.getItem(AK))||[]}catch(e){return[]}};
 function autoSoon(){clearTimeout(autoT);autoT=setTimeout(autoBk,Date.now()-pf.ab>6e5?15e3:6e5)}
-function autoBk(){const L=rooms.filter(r=>!r.sample);if(!L.length)return;const d=new Date(),k=d.toDateString(),j=backup(L);let A=autos();if(A[0]?.j===j)return;A=[{k,t:+d,j},...A.filter(a=>a.k!==k)].slice(0,7);try{localStorage.setItem(AK,JSON.stringify(A))}catch(e){try{localStorage.setItem(AK,JSON.stringify(A.slice(0,2)))}catch(x){return}}
+function autoBk(){const L=rooms.filter(r=>!r.sample);if(!L.length)return;const d=new Date(),k=d.toDateString(),j=backup(L);let A=autos();if(A[0]?.j===j&&(pf.af||!window.kamerAuto))return;A=[{k,t:+d,j},...A.filter(a=>a.k!==k)].slice(0,7);try{localStorage.setItem(AK,JSON.stringify(A))}catch(e){try{localStorage.setItem(AK,JSON.stringify(A.slice(0,2)))}catch(x){return}}
  pf.ab=+d;pf.af=!!window.kamerAuto?.('kamerplan-auto-'+['zo','ma','di','wo','do','vr','za'][d.getDay()]+'.json',j);local()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&Object.keys(hist).length)autoBk()});
 const when=t=>new Date(t).toLocaleString('nl-BE',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
