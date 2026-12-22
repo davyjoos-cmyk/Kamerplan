@@ -27,7 +27,23 @@
 - [ ] 123. Gordijnen open en dicht
 
 ### Gegevens
-- [ ] 132. Back-up naar Google Drive of je eigen server
+- [ ] 132. Back-up naar Google Drive (gekozen boven een eigen server)
+
+### Samen
+- [ ] 134. Met twee toestellen tegelijk aan dezelfde kamer werken
+
+### Opmeten
+- [ ] 140. Invulblad om af te drukken en met pen in te vullen
+- [ ] 142. Marge per muur: past het ook als je 2 cm verkeerd mat?
+
+### Meubels
+- [ ] 145. Stapelen: hangkast op kast, lamp op tafel
+- [ ] 148. Slaapzetel open of dicht met één tik
+- [ ] 150. Kleur van dekbed, kussens en gordijnen kiezen
+- [ ] 151. Decoratie: spiegels, kaders, vazen en klokken
+
+### 3D en plezier
+- [ ] 170. Poster van je kamer om in te kaderen
 
 ## Andere voorstellen (niet gekozen)
 
@@ -176,7 +192,6 @@
 ## Nog meer voorstellen (nog te kiezen)
 
 ### Samen
-- [ ] 134. Met twee toestellen tegelijk aan dezelfde kamer werken
 - [ ] 135. Opmerking achterlaten bij een meubel
 - [ ] 136. Link om alleen te kijken
 - [ ] 137. Duim omhoog of omlaag per indeling
@@ -184,20 +199,14 @@
 ### Opmeten
 - [ ] 138. Begeleid opmeten: de app zegt stap voor stap welke muur volgt
 - [ ] 139. Meetfout opsporen als de muren niet sluiten
-- [ ] 140. Invulblad om af te drukken en met pen in te vullen
 - [ ] 141. Foto per muur bewaren, met de maten erbij
-- [ ] 142. Marge per muur: past het ook als je 2 cm verkeerd mat?
 - [ ] 143. Foto's van open muren bewaren: waar lopen de leidingen?
 
 ### Meubels
 - [ ] 144. Meubel tijdelijk verbergen
-- [ ] 145. Stapelen: hangkast op kast, lamp op tafel
 - [ ] 146. Complete eethoek of zithoek in één keer plaatsen
 - [ ] 147. Uitschuiftafel open of dicht met één tik
-- [ ] 148. Slaapzetel open of dicht met één tik
 - [ ] 149. Maat van een oud meubel schatten uit een foto
-- [ ] 150. Kleur van dekbed, kussens en gordijnen kiezen
-- [ ] 151. Decoratie: spiegels, kaders, vazen en klokken
 - [ ] 152. Kabels tekenen en lengte van de kabelgoot berekenen
 
 ### Controles
@@ -222,12 +231,83 @@
 - [ ] 167. Dag in 30 seconden: licht van ochtend tot avond
 - [ ] 168. Kijken op de hoogte van een kind of kat
 - [ ] 169. Stijl toepassen: Scandinavisch, industrieel of landelijk
-- [ ] 170. Poster van je kamer om in te kaderen
 
 ### App
 - [ ] 171. Widget op je startscherm
 - [ ] 172. Snelkoppeling per kamer via het app-icoon
 - [ ] 173. Oefenkamers: living, keuken en studentenkamer
+
+## Voorstellen 174 tot 223 (nog te kiezen)
+
+### Kamer per kamer
+- [ ] 174. Kinderkamer die meegroeit: een indeling per leeftijd
+- [ ] 175. Thuiskantoor: wat ziet men achter je in een videogesprek?
+- [ ] 176. Wasplaats: wasmachine en droogkast stapelen, met aansluitingen
+- [ ] 177. Inkomhal: genoeg plaats voor jassen en schoenen?
+- [ ] 178. Hobbykamer: werkbank, 3D-printer en verluchting
+- [ ] 179. Garage: auto, fietsen en rekken
+- [ ] 180. Terras en tuin met buitenmeubels
+- [ ] 181. Berging: rekken op maat van je dozen
+- [ ] 182. Thuisbioscoop: zitplaatsen en schermgrootte
+
+### Opbergen
+- [ ] 183. Kledingmeter: hoeveel hangruimte heb je nodig?
+- [ ] 184. Boekenmeter: hoeveel planken vullen je boeken?
+- [ ] 185. Onder het bed: welke bakken passen er?
+- [ ] 186. Opbergruimte per indeling in liter
+- [ ] 187. Seizoenswissel: wat mag er tijdelijk naar zolder?
+
+### Zelf maken
+- [ ] 188. Kast op maat ontwerpen voor een nis
+- [ ] 189. Zaaglijst voor planken, met zo weinig mogelijk afval
+- [ ] 190. 3D-printonderdelen op maat: pootverhogers, kabelclips en afstandhouders
+- [ ] 191. Planken ophangen: draagkracht en juiste plug
+- [ ] 192. Tegelplan: waar komen de snijstukken?
+- [ ] 193. Legplan voor laminaat: startrij en reststukken
+- [ ] 194. Verfvlakken op de muur, zoals halfhoog of een boog
+
+### Licht en geluid
+- [ ] 195. Lichtsterkte: genoeg lumen voor deze kamer?
+- [ ] 196. Welke schakelaar bedient welke lamp?
+- [ ] 197. Galm: helpen tapijt en gordijnen genoeg?
+- [ ] 198. Verduistering: waar komt er nog licht binnen?
+
+### Comfort
+- [ ] 199. Vloerverwarming: zones die vrij moeten blijven
+- [ ] 200. Luchtstroom van airco of ventilator
+- [ ] 201. Kun je nog bij het raam om het te poetsen?
+- [ ] 202. Rustigste hoek: plek met de minste doorloop
+- [ ] 203. Drempels en opstapjes aanduiden
+
+### Slim bekijken
+- [ ] 204. Grootste vrije vloer om te spelen of te sporten
+- [ ] 205. Hoeveel gasten kunnen er zitten?
+- [ ] 206. Evenwicht: staat de kamer niet te vol aan één kant?
+- [ ] 207. Verschil tussen twee indelingen als lijst
+- [ ] 208. Kleurcontrole: welke kleuren vloeken?
+
+### Sneller invoeren
+- [ ] 209. Tekst van een winkelpagina plakken en de maten overnemen
+- [ ] 210. Artikelnummer van het IKEA-label scannen
+- [ ] 211. Papieren schets fotograferen en laten omzetten
+- [ ] 212. Snel typen: "420x380" maakt meteen een kamer
+- [ ] 213. Tekening uit een ander programma openen (DXF)
+
+### Uitvoer
+- [ ] 214. Plaatsingskaart voor verhuizers: elk meubel een nummer
+- [ ] 215. Fiche voor de aannemer met alle muren, ramen en deuren
+- [ ] 216. Tekening voor een vakman (DXF)
+- [ ] 217. Voor en na als korte presentatie
+
+### Plezier
+- [ ] 218. Verras me: een willekeurige, passende indeling
+- [ ] 219. Puzzelstand: krijg jij alles in de kamer?
+- [ ] 220. Kamer in kerst-, lente- of herfstsfeer
+- [ ] 221. Trilling als een meubel tegen de muur klikt
+
+### App
+- [ ] 222. Volledig scherm zonder paneel
+- [ ] 223. Korte uitleg achter een vraagteken bij elk onderdeel
 
 ## Klaar (22 december 2026)
 
