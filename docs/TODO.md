@@ -317,6 +317,88 @@
 - [ ] 222. Volledig scherm zonder paneel
 - [ ] 223. Korte uitleg achter een vraagteken bij elk onderdeel
 
+## Voorstellen 227 tot 286 (nog te kiezen)
+
+### Nis en schouw
+- [ ] 227. Maatkast voor je nis: planken op maat, met zaagmaten
+- [ ] 228. Nis verlichten met een ledstrip: lengte en stroompunt
+- [ ] 229. Schouw met kachel of haard: veilige afstand tot meubels en gordijnen
+- [ ] 230. Balk of schouwmantel toevoegen, met plaats voor decoratie
+- [ ] 231. De schuine zijkant van de schouw afvlakken: hoe groot wordt de voorzetwand?
+- [ ] 232. Nis of schouw kopiëren naar een andere muur of kamer
+- [ ] 233. Schouw in een hoek van de kamer
+- [ ] 234. Boognis: bovenkant rond in plaats van recht
+
+### Lampen
+- [ ] 235. Lamp van de ene plek naar de andere: hoeveel snoer en haken heb je nodig?
+- [ ] 236. Stroompunt in het plafond aanduiden, met de afstand tot je lamp
+- [ ] 237. Meerdere hanglampen netjes op een rij boven een lange tafel
+- [ ] 238. Stoot je hoofd niet: controle met de lengte van je langste huisgenoot
+- [ ] 239. Verblinding: kijk je vanuit de zetel recht in een lamp?
+- [ ] 240. Welke schakelaar bedient welke lamp?
+- [ ] 241. Lampen aan en uit in 3D, elk apart
+- [ ] 242. Lampfitting en soort per lamp, als boodschappenlijst
+
+### Vooraanzicht van de muur
+- [ ] 243. Meubels verschuiven in het vooraanzicht
+- [ ] 244. Alle vier de muren op één blad afdrukken
+- [ ] 245. Twee dingen op gelijke hoogte zetten met een hulplijn
+- [ ] 246. Muurhoogte die verschilt van links naar rechts
+- [ ] 247. Tv en soundbar op kijkhoogte zetten vanuit je zetel
+- [ ] 248. Spiegel ophangen: op welke hoogte zie je jezelf helemaal?
+- [ ] 249. Lambrisering en sierlijsten tekenen, met aantal meter
+
+### Dieren in huis
+- [ ] 250. Kattenroute langs de muur: planken met haalbare sprongen
+- [ ] 251. Kattenbakken: genoeg stuks en ver van het eten
+- [ ] 252. Hondenbench: vaste plek met rust en zonder tocht
+- [ ] 253. Kattenluik in deur of muur aanduiden
+- [ ] 254. Krabgevoelige meubels uit de drukke dierenroute
+- [ ] 255. Aquarium of terrarium: plek zonder volle zon
+
+### Slim huis
+- [ ] 256. Laadplek voor stofzuigrobot: vrije ruimte links, rechts en ervoor
+- [ ] 257. Kamerindeling als vloerkaart voor Home Assistant met lampen op hun plaats
+- [ ] 258. Zigbee: afstand tussen apparaten die het signaal doorgeven
+- [ ] 259. Rookmelder en CO-melder: goede plaats aan plafond of muur
+- [ ] 260. Speakers en slimme schermen: zicht en bereik
+- [ ] 261. Camera: wat ziet hij en wat juist niet?
+
+### 3D-print
+- [ ] 262. Meubels los printen op schaal, om mee te schuiven
+- [ ] 263. Naamplaatjes in de bodem van elk mini-meubel
+- [ ] 264. Groot huis in stukken printen die in elkaar klikken
+- [ ] 265. Adapter ontwerpen: pootverhoger met gekozen hoogte
+- [ ] 266. Kabelclip of plankdrager op maat van jouw meubel
+- [ ] 267. Filament en printtijd schatten
+
+### Hobbyhoek
+- [ ] 268. Printerhoek: plaats, ventilatie en stopcontact
+- [ ] 269. Werktafel met alles binnen armbereik
+- [ ] 270. Mengtafel met afsluitbare kast buiten bereik van kinderen en dieren
+- [ ] 271. Gereedschapswand: elk stuk zijn omtrek
+- [ ] 272. Muziekhoek: toestel, speakers en stoel in de juiste driehoek
+
+### Beslissen
+- [ ] 273. Slaap er een nacht over: melding morgen om je keuze opnieuw te bekijken
+- [ ] 274. Spijtmeter: hoeveel moeite kost het om dit terug te draaien?
+- [ ] 275. Eén ding per week: grote herinrichting in kleine stappen
+- [ ] 276. Proefplaatsing: na een maand vraagt de app wat er wringt
+- [ ] 277. Waarom-notitie bij een indeling, zodat je later nog weet wat je dacht
+- [ ] 278. Duel: telkens twee indelingen, jij tikt de beste aan
+
+### Meten met wat je hebt
+- [ ] 279. Meten met je telefoon als lat: telkens omleggen en tikken
+- [ ] 280. Meten met stappen: jouw staplengte instellen
+- [ ] 281. Vloertegels tellen: aantal keer tegelmaat is de lengte
+- [ ] 282. Waterpas in de app voor planken en kaders
+
+### App
+- [ ] 283. Kleurenblind-stand met patronen in plaats van kleur
+- [ ] 284. Eén hand: alle knoppen onderaan, links of rechts
+- [ ] 285. Oude APK terugzetten als een nieuwe versie tegenvalt
+- [ ] 286. Wat is er nieuw: korte lijst na elke update
+
 ## Klaar (22 december 2026)
 
 - [x] 226. Schuin oplopende schouw: onderaan andere maat dan bovenaan, met controle of een meubel ertegen past op elke hoogte
