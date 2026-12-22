@@ -33,6 +33,10 @@ await click('[data-mode=room]'); await click('[data-a=pdf]'); await click('#db b
 await click('[data-a=sunon]'); ok('zonlicht', /Zon op/.test(await text('#suni', /Zon op/, 5))); await click('[data-a=sunoff]');
 await click('[data-mode=plan]'); await click('[data-a=help]'); ok('indelingshulp', /Voorstel 1/.test(await text('.cmp', /Voorstel 1/, 60))); await click('[data-h="0"]');
 await click('[data-mode=house]'); await sleep(500); ok('huisplan', await run(`return document.querySelectorAll('#plan [data-h]').length===1`)); await click('[data-mode=plan]');
+await click('[data-a=add]'); await click('[data-g=Hanglampen]'); await click('.ik button'); ok('IKEA-lamp uit de lijst', /SINNERLIG/.test(await text('#panel h2', /SINNERLIG/, 5)));
+await click('[data-mode=room]'); await click('[data-wall="0"]'); await click('[data-a=front]'); await click('[data-tool=schouw]'); await sleep(400);
+await run(`const s=document.getElementById('fsv'),b=s.getBoundingClientRect(),f=(t,x,y)=>s.dispatchEvent(new PointerEvent(t,{pointerId:1,bubbles:true,clientX:b.left+b.width*x,clientY:b.top+b.height*y}));s.setPointerCapture=()=>{};f('pointerdown',.3,.9);f('pointermove',.5,.4);f('pointermove',.6,.2);f('pointerup',.6,.2)`);
+ok('schouw getekend', /Schouw/.test(await text('#ff h2', /Schouw/, 5))); await click('[data-x=fok]');
 await run(`document.dispatchEvent(new Event('visibilitychange'))`);
 await click('#menu');
 ok('geen fouten ' + errors.join(' / '), !errors.length);

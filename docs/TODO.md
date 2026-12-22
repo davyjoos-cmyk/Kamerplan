@@ -18,12 +18,9 @@
 ### IKEA
 - [ ] 107. Echte kleuren per model
 - [ ] 108. Rechtzetten: kan een hoge kast gekanteld worden onder je plafond?
-- [ ] 224. IKEA-lampen aan het plafond: echte modellen met maten, snoerlengte en vrije hoogte eronder
 
 ### Tekenen
 - [ ] 112. Deuren die twee kamers op het huisplan verbinden
-- [ ] 225. Nis in de muur met eigen breedte, diepte, hoogte en hoogte vanaf de vloer (nu loopt een nis altijd van vloer tot plafond)
-- [ ] 226. Schuin oplopende schouw: onderaan andere maat dan bovenaan, met controle of een meubel ertegen past op elke hoogte
 
 ### 3D
 - [ ] 122. Deuren en lades openen door erop te tikken
@@ -322,6 +319,9 @@
 
 ## Klaar (22 december 2026)
 
+- [x] 226. Schuin oplopende schouw: onderaan andere maat dan bovenaan, met controle of een meubel ertegen past op elke hoogte
+- [x] 225. Nis in de muur met eigen breedte, diepte, hoogte en hoogte vanaf de vloer (nu loopt een nis altijd van vloer tot plafond)
+- [x] 224. IKEA-lampen aan het plafond: echte modellen met maten, snoerlengte en vrije hoogte eronder
 - [x] 3. Ramen die opendraaien: draairichting tonen en controleren
 - [x] 5. Foto of bouwplan als ondergrond om over te trekken
 - [x] 7. Meerdere kamers samen op één huisplan
