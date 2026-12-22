@@ -1,0 +1,43 @@
+plugins { id "com.android.application" }
+
+def code = (System.getenv("APP_CODE") ?: "1").toInteger()
+def ks = file("kamerplan.keystore")
+
+android {
+    namespace "be.kamerplan.app"
+    compileSdk 34
+    defaultConfig {
+        applicationId "be.kamerplan.app"
+        minSdk 26
+        targetSdk 34
+        versionCode code
+        versionName "1.0." + code
+        buildConfigField "String", "REPO", "\"${System.getenv('GITHUB_REPOSITORY') ?: 'davyjoos-cmyk/Kamerplan'}\""
+    }
+    signingConfigs {
+        kamerplan {
+            if (ks.exists()) {
+                storeFile ks
+                storePassword System.getenv("KAMER_KS_PASS")
+                keyAlias "kamerplan"
+                keyPassword System.getenv("KAMER_KS_PASS")
+            }
+        }
+    }
+    buildFeatures { buildConfig true }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ks.exists()) signingConfig signingConfigs.kamerplan
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.11.0"
+    implementation "androidx.core:core:1.13.1"
+}

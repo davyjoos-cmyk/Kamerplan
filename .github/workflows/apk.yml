@@ -1,0 +1,122 @@
+name: Android APK
+
+# Bouwt bij elke push een installeerbare apk.
+# Downloaden: Releases -> nieuwste -> kamerplan.apk
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['README.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      APP_CODE: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Pagina klaarzetten
+        run: python3 tools/build_www.py
+
+      - name: Sleutel klaarzetten
+        # De sleutel komt uit de geheimen KAMER_KS_B64 en KAMER_KS_PASS als die bestaan.
+        # Anders uit de conceptrelease "sleutel". Een concept is alleen zichtbaar voor wie
+        # schrijfrechten heeft. Bestaat dat nog niet, dan maakt de eerste build de sleutel aan.
+        env:
+          KS: ${{ secrets.KAMER_KS_B64 }}
+          KP: ${{ secrets.KAMER_KS_PASS }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          DIR="$RUNNER_TEMP/sleutel"; mkdir -p "$DIR"
+          if [ -n "$KS" ]; then
+            echo "$KS" | base64 -d > "$DIR/kamerplan.keystore"; printf '%s' "$KP" > "$DIR/wachtwoord.txt"
+          else
+            COUNT=$(gh api "repos/$GITHUB_REPOSITORY/releases" --paginate -q '.[] | select(.tag_name=="sleutel") | .id' | wc -l)
+            if [ "$COUNT" -gt 0 ]; then
+              gh release download sleutel -R "$GITHUB_REPOSITORY" -D "$DIR"
+            elif [ "$(gh api "repos/$GITHUB_REPOSITORY/releases" --paginate -q '.[].id' | wc -l)" -gt 0 ]; then
+              echo "::error::De conceptrelease 'sleutel' is weg, maar er zijn al versies uitgebracht. Zet hem terug (zie README)."; exit 1
+            else
+              openssl rand -hex 24 | tr -d '\n' > "$DIR/wachtwoord.txt"
+              keytool -genkeypair -keystore "$DIR/kamerplan.keystore" -storetype PKCS12 -alias kamerplan -keyalg RSA -keysize 3072 -validity 20000 -dname "CN=Kamerplan" -storepass:file "$DIR/wachtwoord.txt"
+              gh release create sleutel "$DIR/kamerplan.keystore" "$DIR/wachtwoord.txt" -R "$GITHUB_REPOSITORY" --draft --title "Sleutel (niet publiceren, niet verwijderen)" --notes "Hiermee wordt de apk ondertekend. Laat dit een concept: dan ziet niemand anders het. Download beide bestanden als reservekopie."
+            fi
+          fi
+          cp "$DIR/kamerplan.keystore" android/app/kamerplan.keystore
+          PASS=$(cat "$DIR/wachtwoord.txt"); echo "::add-mask::$PASS"; echo "KAMER_KS_PASS=$PASS" >> "$GITHUB_ENV"
+
+      - name: Apk bouwen
+        run: gradle -p android --no-daemon :app:assembleRelease :app:assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kamerplan-apk
+          path: |
+            android/app/build/outputs/apk/release/app-release.apk
+            android/app/build/outputs/apk/debug/app-debug.apk
+
+  test:
+    # Start de app in een emulator en bedient ze: meubels, 3D, bewaren, terugknop, update.
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: kamerplan-apk
+          path: android/app/build/outputs/apk
+      - name: Emulator versnellen
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: bash tools/smoke.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: schermafbeeldingen
+          path: shots
+
+  release:
+    needs: [build, test]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: kamerplan-apk
+      - name: Release maken
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cp release/app-release.apk kamerplan.apk
+          TAG="v1.0.${{ github.run_number }}"
+          gh release create "$TAG" kamerplan.apk --title "Kamerplan 1.0.${{ github.run_number }}" --notes "Installeer deze apk over de vorige versie heen. Je kamers blijven staan." --target "$GITHUB_SHA" --latest

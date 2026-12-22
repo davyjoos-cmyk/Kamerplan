@@ -1,0 +1,9 @@
+<resources>
+    <color name="vlak">#FFFFFF</color>
+    <style name="Kamerplan" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/vlak</item>
+        <item name="android:statusBarColor">@color/vlak</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

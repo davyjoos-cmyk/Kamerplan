@@ -1,0 +1,31 @@
+// Bedient de echte app in een emulator via de WebView-debugger en controleert of ze werkt.
+const list = await (await fetch('http://127.0.0.1:9222/json')).json();
+const t = list.find(x => x.url.includes('/assets/www/')); if (!t) throw Error('pagina niet gevonden: ' + JSON.stringify(list));
+const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r, j) => { ws.onopen = r; ws.onerror = j; });
+let id = 0; const wait = new Map(), errors = [];
+ws.onmessage = m => { const d = JSON.parse(m.data); if (d.id) wait.get(d.id)(d); else if (d.method === 'Runtime.exceptionThrown') errors.push(d.params.exceptionDetails.exception?.description || d.params.exceptionDetails.text); };
+const send = (method, params = {}) => new Promise(r => { wait.set(++id, r); ws.send(JSON.stringify({ id, method, params })); });
+const run = async e => { const r = await send('Runtime.evaluate', { expression: `(async()=>{${e}})()`, awaitPromise: true, returnByValue: true, userGesture: true }); if (r.result.exceptionDetails) throw Error(e + ' -> ' + (r.result.exceptionDetails.exception?.description || r.result.exceptionDetails.text)); return r.result.result.value; };
+const sleep = ms => new Promise(r => setTimeout(r, ms)), ok = (n, v) => { console.log((v ? 'ok    ' : 'FOUT  ') + n); if (!v) process.exitCode = 1; };
+const text = async (q, re, sec = 30) => { let m = ''; for (let i = 0; i < sec * 2; i++) { try { m = await run(`return document.querySelector('${q}')?.textContent||''`); } catch {} if (re.test(m)) return m; await sleep(500); } return 'TE LAAT: ' + m; };
+const click = q => run(`const b=document.querySelector('${q}');if(!b)throw Error('knop ontbreekt: ${q}');b.click()`);
+await send('Runtime.enable');
+if (process.argv[2] === 'update') {
+  await run(`KamerUpdater.pretend(0)`); await click('#menu'); await click('[data-x=upd]');
+  let t = await text('#updt', /is er$/); ok('nieuwe versie gevonden: ' + t, /is er$/.test(t));
+  await click('#updgo'); t = await text('#updt', /Bevestig|lukte/, 60);
+  ok('opgehaald: ' + t, /Bevestig/.test(t)); ws.close(); process.exit();
+}
+console.log(await run('return navigator.userAgent'));
+ok('lettertypes uit de app', await run(`await document.fonts.ready;return [...document.fonts].some(f=>f.status==='loaded')`));
+ok('plattegrond getekend', await run(`return document.querySelectorAll('#plan [data-i]').length>4`));
+await click('[data-a=add]'); await click('[data-k=plant]');
+ok('meubel toegevoegd en gekozen', /Plant/.test(await text('#panel h2', /Plant/, 5)));
+ok('bewaard op het toestel', await run(`return JSON.parse(localStorage.getItem('kamerplan1')).rooms[0].vars.some(v=>v.items.filter(i=>i.kind==='plant').length>1)`));
+await click('[data-mode="3d"]'); await sleep(5000);
+ok('3D zonder internet', await run(`return !!window.THREE&&!!document.querySelector('#gl canvas')`));
+await click('[data-mode=plan]');
+for (const x of ['json', 'png']) { await run(`document.getElementById('toast').textContent=''`); await click('#menu'); await click(`[data-x=${x}]`); const m = await text('#toast', /Bewaard|niet/); ok(x + ': ' + m, /Bewaard in Download/.test(m)); }
+await click('#menu');
+ok('geen fouten ' + errors.join(' / '), !errors.length);
+ws.close();
