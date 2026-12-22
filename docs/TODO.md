@@ -18,9 +18,12 @@
 ### IKEA
 - [ ] 107. Echte kleuren per model
 - [ ] 108. Rechtzetten: kan een hoge kast gekanteld worden onder je plafond?
+- [ ] 224. IKEA-lampen aan het plafond: echte modellen met maten, snoerlengte en vrije hoogte eronder
 
 ### Tekenen
 - [ ] 112. Deuren die twee kamers op het huisplan verbinden
+- [ ] 225. Nis in de muur met eigen breedte, diepte, hoogte en hoogte vanaf de vloer (nu loopt een nis altijd van vloer tot plafond)
+- [ ] 226. Schuin oplopende schouw: onderaan andere maat dan bovenaan, met controle of een meubel ertegen past op elke hoogte
 
 ### 3D
 - [ ] 122. Deuren en lades openen door erop te tikken
@@ -44,6 +47,18 @@
 
 ### 3D en plezier
 - [ ] 170. Poster van je kamer om in te kaderen
+
+### Kamer per kamer
+- [ ] 178. Hobbykamer: werkbank, 3D-printer en verluchting
+
+### Zelf maken
+- [ ] 190. 3D-printonderdelen op maat: pootverhogers, kabelclips en afstandhouders
+
+### Licht
+- [ ] 196. Welke schakelaar bedient welke lamp?
+
+### Sneller invoeren
+- [ ] 209. Tekst van een winkelpagina plakken en de maten overnemen
 
 ## Andere voorstellen (niet gekozen)
 
@@ -244,7 +259,6 @@
 - [ ] 175. Thuiskantoor: wat ziet men achter je in een videogesprek?
 - [ ] 176. Wasplaats: wasmachine en droogkast stapelen, met aansluitingen
 - [ ] 177. Inkomhal: genoeg plaats voor jassen en schoenen?
-- [ ] 178. Hobbykamer: werkbank, 3D-printer en verluchting
 - [ ] 179. Garage: auto, fietsen en rekken
 - [ ] 180. Terras en tuin met buitenmeubels
 - [ ] 181. Berging: rekken op maat van je dozen
@@ -260,7 +274,6 @@
 ### Zelf maken
 - [ ] 188. Kast op maat ontwerpen voor een nis
 - [ ] 189. Zaaglijst voor planken, met zo weinig mogelijk afval
-- [ ] 190. 3D-printonderdelen op maat: pootverhogers, kabelclips en afstandhouders
 - [ ] 191. Planken ophangen: draagkracht en juiste plug
 - [ ] 192. Tegelplan: waar komen de snijstukken?
 - [ ] 193. Legplan voor laminaat: startrij en reststukken
@@ -268,7 +281,6 @@
 
 ### Licht en geluid
 - [ ] 195. Lichtsterkte: genoeg lumen voor deze kamer?
-- [ ] 196. Welke schakelaar bedient welke lamp?
 - [ ] 197. Galm: helpen tapijt en gordijnen genoeg?
 - [ ] 198. Verduistering: waar komt er nog licht binnen?
 
@@ -287,7 +299,6 @@
 - [ ] 208. Kleurcontrole: welke kleuren vloeken?
 
 ### Sneller invoeren
-- [ ] 209. Tekst van een winkelpagina plakken en de maten overnemen
 - [ ] 210. Artikelnummer van het IKEA-label scannen
 - [ ] 211. Papieren schets fotograferen en laten omzetten
 - [ ] 212. Snel typen: "420x380" maakt meteen een kamer
