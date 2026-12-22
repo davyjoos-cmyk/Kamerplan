@@ -28,6 +28,7 @@ class Files {
     private Uri uri, last;
     private File file;
     private String type, lastType;
+    private boolean auto;
 
     Files(MainActivity app) {
         this.app = app;
@@ -37,12 +38,31 @@ class Files {
         n = n.toLowerCase(java.util.Locale.ROOT);
         if (n.endsWith(".png")) return "image/png";
         if (n.endsWith(".json")) return "application/json";
+        if (n.endsWith(".pdf")) return "application/pdf";
         return "application/octet-stream";
+    }
+
+    /** Automatische back-up: vervangt de vorige versie met dezelfde naam en vraagt nooit iets. */
+    @JavascriptInterface
+    public synchronized boolean beginAuto(String name) {
+        if (Build.VERSION.SDK_INT < 29 || out != null) return false;
+        name = name.replaceAll("[^A-Za-z0-9 ._()-]", "_");
+        try {
+            app.getContentResolver().delete(MediaStore.Downloads.EXTERNAL_CONTENT_URI,
+                    MediaStore.MediaColumns.DISPLAY_NAME + "=? AND " + MediaStore.MediaColumns.RELATIVE_PATH + "=?",
+                    new String[]{name, Environment.DIRECTORY_DOWNLOADS + "/" + DIR + "/"});
+        } catch (RuntimeException e) {
+            Log.e("Kamerplan", "vorige back-up", e);
+        }
+        boolean ok = begin(name);
+        auto = ok;
+        return ok;
     }
 
     @JavascriptInterface
     public synchronized boolean begin(String name) {
         abort();
+        auto = false;
         name = name.replaceAll("[^A-Za-z0-9 ._()-]", "_");
         type = mime(name);
         try {
@@ -96,8 +116,10 @@ class Files {
                 ContentValues v = new ContentValues();
                 v.put(MediaStore.MediaColumns.IS_PENDING, 0);
                 app.getContentResolver().update(uri, v, null, null);
-                last = uri;
-                lastType = type;
+                if (!auto) {
+                    last = uri;
+                    lastType = type;
+                }
             } else {
                 final String t = type;
                 MediaScannerConnection.scanFile(app, new String[]{file.getPath()}, new String[]{t}, (p, u) -> {

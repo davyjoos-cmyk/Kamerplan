@@ -19,15 +19,17 @@ if (process.argv[2] === 'update') {
 console.log(await run('return navigator.userAgent'));
 ok('lettertypes uit de app', await run(`await document.fonts.ready;return [...document.fonts].some(f=>f.status==='loaded')`));
 ok('plattegrond getekend', await run(`return document.querySelectorAll('#plan [data-i]').length>4`));
-await click('[data-a=add]'); await click('[data-k=plant]');
+await click('[data-a=add]'); ok('IKEA-lijst', await run(`return document.querySelectorAll('.ik').length>30`)); await click('[data-t=gen]'); await click('[data-k=plant]');
 ok('meubel toegevoegd en gekozen', /Plant/.test(await text('#panel h2', /Plant/, 5)));
 ok('bewaard op het toestel', await run(`return JSON.parse(localStorage.getItem('kamerplan1')).rooms[0].vars.some(v=>v.items.filter(i=>i.kind==='plant').length>1)`));
 await run(`document.querySelector('[data-a=r45]').click();document.querySelector('[data-a=r90]').click()`);
 ok('meubel gedraaid', await run(`return document.getElementById('ia').value==='180'`));
 await click('[data-mode="3d"]'); await sleep(5000);
 ok('3D zonder internet', await run(`return !!window.THREE&&!!document.querySelector('#gl canvas')`));
+await click('[data-a=none]'); await click('[data-a=eye]'); await sleep(1500); ok('rondkijken', await run(`return !!document.querySelector('[data-a=fwd]')`));
 await click('[data-mode=plan]');
 for (const x of ['json', 'png']) { await click('#menu'); await click(`[data-x=${x}]`); const m = await text('#dt', /geslaagd|opgeslagen/); ok(x + ': ' + m, /geslaagd$|^Afbeelding opgeslagen$/.test(m)); await click('[data-x=ok]'); }
+await run(`document.dispatchEvent(new Event('visibilitychange'))`);
 await click('#menu');
 ok('geen fouten ' + errors.join(' / '), !errors.length);
 ws.close();
