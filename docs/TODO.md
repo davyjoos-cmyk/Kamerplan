@@ -12,6 +12,22 @@
   - Hoge kasten en hoofdeinden nooit voor een raam, tenzij er geen andere plaats is. Dan staat dat bij het voorstel.
   - Een lage zetel of kast mag voor een raam als het nog open kan en je erbij kunt.
   - Een bureau mag bij het raam, voor het daglicht.
+- [ ] 95. Per meubel kiezen: moet tegen een muur of mag vrij staan
+- [ ] 97. Uitleg bij elk voorstel: waarom staat dit meubel hier?
+
+### IKEA
+- [ ] 107. Echte kleuren per model
+- [ ] 108. Rechtzetten: kan een hoge kast gekanteld worden onder je plafond?
+
+### Tekenen
+- [ ] 112. Deuren die twee kamers op het huisplan verbinden
+
+### 3D
+- [ ] 122. Deuren en lades openen door erop te tikken
+- [ ] 123. Gordijnen open en dicht
+
+### Gegevens
+- [ ] 132. Back-up naar Google Drive of je eigen server
 
 ## Andere voorstellen (niet gekozen)
 
@@ -115,9 +131,7 @@
 
 ### Indelingshulp
 - [ ] 94. Wensen opgeven: bijvoorbeeld "bureau bij het raam" of "bed niet naast de deur"
-- [ ] 95. Per meubel kiezen: moet tegen een muur of mag vrij staan
 - [ ] 96. Looproutes tekenen die altijd vrij moeten blijven
-- [ ] 97. Uitleg bij elk voorstel: waarom staat dit meubel hier?
 - [ ] 98. Zones: een slaaphoek, werkhoek of zithoek aanduiden
 - [ ] 99. Beste plek voor één gekozen meubel, de rest blijft staan
 - [ ] 100. Te vol: welk meubel kun je het best weglaten?
@@ -129,14 +143,11 @@
 - [ ] 104. Bedden van 90 en 140 met hun echte buitenmaten
 - [ ] 105. Pakketmaten: passen de dozen in de auto?
 - [ ] 106. Boodschappenlijst met artikelnummers voor de winkel
-- [ ] 107. Echte kleuren per model
-- [ ] 108. Rechtzetten: kan een hoge kast gekanteld worden onder je plafond?
 
 ### Tekenen
 - [ ] 109. Ronde muren en erkers
 - [ ] 110. Muurdikte zelf instellen
 - [ ] 111. Hele kamer spiegelen of draaien
-- [ ] 112. Deuren die twee kamers op het huisplan verbinden
 - [ ] 113. Keuken: aanrecht, kookplaat, spoelbak en vaatwasser
 - [ ] 114. Badkamer: douche, bad, toilet en lavabo
 - [ ] 115. Trappen tussen verdiepingen
@@ -148,8 +159,6 @@
 - [ ] 119. Via de camera een meubel in je echte kamer zien
 - [ ] 120. Filmpje: automatische rondgang om te delen
 - [ ] 121. Behang met patroon op een muur
-- [ ] 122. Deuren en lades openen door erop te tikken
-- [ ] 123. Gordijnen open en dicht
 
 ### Bediening
 - [ ] 124. Meubel vervangen door een ander model, op dezelfde plaats
@@ -162,8 +171,63 @@
 
 ### Gegevens
 - [ ] 131. Meubellijst als Excel-bestand
-- [ ] 132. Back-up naar Google Drive of je eigen server
 - [ ] 133. Aparte map per woning of project
+
+## Nog meer voorstellen (nog te kiezen)
+
+### Samen
+- [ ] 134. Met twee toestellen tegelijk aan dezelfde kamer werken
+- [ ] 135. Opmerking achterlaten bij een meubel
+- [ ] 136. Link om alleen te kijken
+- [ ] 137. Duim omhoog of omlaag per indeling
+
+### Opmeten
+- [ ] 138. Begeleid opmeten: de app zegt stap voor stap welke muur volgt
+- [ ] 139. Meetfout opsporen als de muren niet sluiten
+- [ ] 140. Invulblad om af te drukken en met pen in te vullen
+- [ ] 141. Foto per muur bewaren, met de maten erbij
+- [ ] 142. Marge per muur: past het ook als je 2 cm verkeerd mat?
+- [ ] 143. Foto's van open muren bewaren: waar lopen de leidingen?
+
+### Meubels
+- [ ] 144. Meubel tijdelijk verbergen
+- [ ] 145. Stapelen: hangkast op kast, lamp op tafel
+- [ ] 146. Complete eethoek of zithoek in één keer plaatsen
+- [ ] 147. Uitschuiftafel open of dicht met één tik
+- [ ] 148. Slaapzetel open of dicht met één tik
+- [ ] 149. Maat van een oud meubel schatten uit een foto
+- [ ] 150. Kleur van dekbed, kussens en gordijnen kiezen
+- [ ] 151. Decoratie: spiegels, kaders, vazen en klokken
+- [ ] 152. Kabels tekenen en lengte van de kabelgoot berekenen
+
+### Controles
+- [ ] 153. Bureau: schermafstand en licht van opzij
+- [ ] 154. Te weinig stopcontacten voor je toestellen
+- [ ] 155. Brandveilig: afstand tot verwarming en vrije vluchtweg
+- [ ] 156. Schimmelrisico: kast te dicht tegen een koude buitenmuur
+- [ ] 157. Zware last: piano, aquarium of volle boekenkast op de vloer
+- [ ] 158. Kasten die elkaar raken als ze tegelijk open staan
+- [ ] 159. Bovenste plank: kun je erbij met jouw lengte?
+- [ ] 160. Weerspiegeling van het raam in de tv
+
+### Plannen en kosten
+- [ ] 161. Budget per kamer, met wat je al uitgaf
+- [ ] 162. Kalender voor de werken
+- [ ] 163. Aankopen bijhouden met garantie en bewijs
+- [ ] 164. Zoekertje maken voor een meubel dat weg mag
+- [ ] 165. Klusjeslijst per kamer
+- [ ] 166. Verbruik en kost van je lampen
+
+### 3D en plezier
+- [ ] 167. Dag in 30 seconden: licht van ochtend tot avond
+- [ ] 168. Kijken op de hoogte van een kind of kat
+- [ ] 169. Stijl toepassen: Scandinavisch, industrieel of landelijk
+- [ ] 170. Poster van je kamer om in te kaderen
+
+### App
+- [ ] 171. Widget op je startscherm
+- [ ] 172. Snelkoppeling per kamer via het app-icoon
+- [ ] 173. Oefenkamers: living, keuken en studentenkamer
 
 ## Klaar (22 december 2026)
 
