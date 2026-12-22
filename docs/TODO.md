@@ -53,9 +53,24 @@
 
 ### Licht
 - [ ] 196. Welke schakelaar bedient welke lamp?
+- [ ] 240. Welke schakelaar bedient welke lamp?
 
 ### Sneller invoeren
 - [ ] 209. Tekst van een winkelpagina plakken en de maten overnemen
+
+### Dieren in huis
+- [ ] 250. Kattenroute langs de muur: planken met haalbare sprongen
+- [ ] 251. Kattenbakken: genoeg stuks en ver van het eten
+
+### Slim huis
+- [ ] 260. Speakers en slimme schermen: zicht en bereik
+
+### 3D-print
+- [ ] 262. Meubels los printen op schaal, om mee te schuiven
+- [ ] 263. Naamplaatjes in de bodem van elk mini-meubel
+- [ ] 264. Groot huis in stukken printen die in elkaar klikken
+- [ ] 265. Adapter ontwerpen: pootverhoger met gekozen hoogte
+- [ ] 266. Kabelclip of plankdrager op maat van jouw meubel
 
 ## Andere voorstellen (niet gekozen)
 
@@ -335,7 +350,6 @@
 - [ ] 237. Meerdere hanglampen netjes op een rij boven een lange tafel
 - [ ] 238. Stoot je hoofd niet: controle met de lengte van je langste huisgenoot
 - [ ] 239. Verblinding: kijk je vanuit de zetel recht in een lamp?
-- [ ] 240. Welke schakelaar bedient welke lamp?
 - [ ] 241. Lampen aan en uit in 3D, elk apart
 - [ ] 242. Lampfitting en soort per lamp, als boodschappenlijst
 
@@ -349,8 +363,6 @@
 - [ ] 249. Lambrisering en sierlijsten tekenen, met aantal meter
 
 ### Dieren in huis
-- [ ] 250. Kattenroute langs de muur: planken met haalbare sprongen
-- [ ] 251. Kattenbakken: genoeg stuks en ver van het eten
 - [ ] 252. Hondenbench: vaste plek met rust en zonder tocht
 - [ ] 253. Kattenluik in deur of muur aanduiden
 - [ ] 254. Krabgevoelige meubels uit de drukke dierenroute
@@ -361,15 +373,9 @@
 - [ ] 257. Kamerindeling als vloerkaart voor Home Assistant met lampen op hun plaats
 - [ ] 258. Zigbee: afstand tussen apparaten die het signaal doorgeven
 - [ ] 259. Rookmelder en CO-melder: goede plaats aan plafond of muur
-- [ ] 260. Speakers en slimme schermen: zicht en bereik
 - [ ] 261. Camera: wat ziet hij en wat juist niet?
 
 ### 3D-print
-- [ ] 262. Meubels los printen op schaal, om mee te schuiven
-- [ ] 263. Naamplaatjes in de bodem van elk mini-meubel
-- [ ] 264. Groot huis in stukken printen die in elkaar klikken
-- [ ] 265. Adapter ontwerpen: pootverhoger met gekozen hoogte
-- [ ] 266. Kabelclip of plankdrager op maat van jouw meubel
 - [ ] 267. Filament en printtijd schatten
 
 ### Hobbyhoek
@@ -398,6 +404,90 @@
 - [ ] 284. Eén hand: alle knoppen onderaan, links of rechts
 - [ ] 285. Oude APK terugzetten als een nieuwe versie tegenvalt
 - [ ] 286. Wat is er nieuw: korte lijst na elke update
+
+## Voorstellen 287 tot 346 (nog te kiezen)
+
+### Kasten en planken
+- [ ] 287. Inhoud per plank noteren, met zoekfunctie: waar ligt de boormachine?
+- [ ] 288. Plankhoogtes binnen een kast instellen en zien wat erop past
+- [ ] 289. Kast met schuifdeuren: welke helft is altijd dicht?
+- [ ] 290. Kast als kamerscheiding, langs twee kanten bruikbaar
+- [ ] 291. Bovenkant van kasten benutten: hoeveel ruimte tot het plafond?
+- [ ] 292. Vakken om schoenen: hoeveel paar passen er?
+
+### Zetel en tv
+- [ ] 293. Hoekzetel links of rechts omwisselen met één tik
+- [ ] 294. Losse zetelmodules aan elkaar klikken
+- [ ] 295. Relaxzetel uitgeklapt tonen, met vrije ruimte achter de rug
+- [ ] 296. Slaapzetel open en dicht, met controle op de looproute
+- [ ] 297. Salontafel op de juiste afstand van de zetel
+- [ ] 298. Beamer: afstand tot de muur en beeldgrootte
+
+### Aan tafel
+- [ ] 299. Aantal stoelen dat echt rond de tafel past
+- [ ] 300. Tafelpoten in de weg: waar kun je niet zitten?
+- [ ] 301. Hoekbank met tafel: kun je er nog tussen schuiven?
+- [ ] 302. Kinderstoel aan tafel met genoeg plaats errond
+- [ ] 303. Feesttafel: extra tafel aanzetten en meteen zien of het past
+
+### Slapen
+- [ ] 304. Lattenbodem en matras apart kiezen, met de echte ligbokhoogte
+- [ ] 305. Nachtkastje op gelijke hoogte met de matras
+- [ ] 306. Hoogslaper: genoeg ruimte boven je hoofd en eronder
+- [ ] 307. Bed verschonen: kun je overal bij?
+- [ ] 308. Bedlade of opklapbed: vrije ruimte om te openen
+- [ ] 309. Spiegel tegenover het bed vermijden, als je dat wil
+
+### Ramen en gordijnen
+- [ ] 310. Rolgordijn of jaloezie: binnen of buiten het kozijn?
+- [ ] 311. Hoogte van de gordijnrail en lengte tot net boven de vloer
+- [ ] 312. Opengeschoven gordijn: hoeveel muur en glas verdwijnt erachter?
+- [ ] 313. Vensterbank gebruiken als zitplaats of werkblad
+- [ ] 314. Dakraam in een schuin plafond
+
+### Verwarming en lucht
+- [ ] 315. Radiatorombouw tekenen, met openingen voor de warmte
+- [ ] 316. Ventilatierooster vrijhouden
+- [ ] 317. Luchtbevochtiger of ontvochtiger: goede plek met stopcontact
+- [ ] 318. Elektrische kachel: gevarenzone tonen
+- [ ] 319. Raam open en deur open: waar loopt de luchtstroom?
+
+### Verbouwen
+- [ ] 320. Muur weghalen of bijplaatsen als proef, naast de bestaande toestand
+- [ ] 321. Deur verplaatsen of omdraaien en de winst in ruimte zien
+- [ ] 322. Afbraak en nieuw in twee kleuren op het plan
+- [ ] 323. Extra stopcontacten voorstellen op basis van je indeling
+- [ ] 324. Voorzetwand met isolatie: hoeveel vloer verlies je?
+- [ ] 325. Offertes naast elkaar leggen, per kamer
+
+### Kleuren en stoffen
+- [ ] 326. Kleurenkaart per kamer: muur, vloer, hout en stof bij elkaar
+- [ ] 327. Eén kleur overal tegelijk vervangen
+- [ ] 328. Kleurnummer van je verf bewaren, met datum en resterende voorraad
+- [ ] 329. Houtsoorten vergelijken: past eik bij notelaar?
+- [ ] 330. Muurkleur bekijken bij daglicht en bij lamplicht
+
+### Controleren en uitleggen
+- [ ] 331. Laser-controle: drie maten nameten voor je iets bestelt
+- [ ] 332. Speling instellen: hoeveel centimeter wil je minimaal overhouden?
+- [ ] 333. Bestelcheck: alle aandachtspunten van één meubel voor je het koopt
+- [ ] 334. Kleur per risico: ruim, krap of net niet
+- [ ] 335. Onzekere maten markeren tot je ze hebt nagemeten
+
+### Bekijken
+- [ ] 336. Doorsnede van de kamer: opzij kijken zonder muur ervoor
+- [ ] 337. Vaste kijkpunten bewaren en ertussen springen
+- [ ] 338. Meubels doorzichtig maken in 3D
+- [ ] 339. Maten tonen in 3D
+- [ ] 340. Twee indelingen naast elkaar in 3D, met dezelfde camera
+- [ ] 341. Schermvullende diashow van je kamers op tv
+
+### Handig in de app
+- [ ] 342. Kladblok: meubels naast de kamer parkeren
+- [ ] 343. Sneltoets per meubel: jouw vijf favorieten bovenaan
+- [ ] 344. Rekenen in een invulveld, zoals 240-60
+- [ ] 345. Maten in centimeter, millimeter of meter
+- [ ] 346. Prullenbak: verwijderde meubels 30 dagen terug te halen
 
 ## Klaar (22 december 2026)
 
