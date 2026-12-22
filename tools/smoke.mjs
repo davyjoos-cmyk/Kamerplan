@@ -26,6 +26,7 @@ if (process.argv[2] === 'drive3') {
 if (process.argv[2] === 'foto') {
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode="3d"]'); await sleep(4000); await click('[data-a=photo]'); await sleep(2500);
   ok('foto: standpunten en beeld', await run(`return document.querySelectorAll('[data-vw] img').length>0&&document.getElementById('fi').src.length>20000&&/realistische interieurfoto/.test(document.getElementById('fp').value)`));
+  await run(`for(const[k,v]of[['l','goud'],['f','breed'],['s','film']]){const e=document.getElementById('fo_'+k);e.value=v;e.dispatchEvent(new Event('change'))}`); ok('foto: keuzes in de opdracht', await run(`return /goudkleurig/.test(document.getElementById('fp').value)&&/16:9/.test(document.getElementById('fp').value)&&/analoge film/.test(document.getElementById('fp').value)`));
   await click('[data-x=deel]'); await sleep(2500); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
 }
 console.log(await run('return navigator.userAgent'));

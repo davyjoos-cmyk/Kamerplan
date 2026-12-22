@@ -503,3 +503,4 @@
 - [x] Bevestiging als een back-up geslaagd is of een bestand is opgeslagen, en een duidelijke melding als het mislukt
 
 - [x] 348. Kostenraming met vinkjes: wat voer ik echt door, wat kost het, wat is betaald en past het in mijn budget?
+- [x] 362. Meer keuzes voor de AI-foto: formaat, lens, kijkhoogte, licht, stijl, aankleding, uitzicht, dieren en bijsturen
