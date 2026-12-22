@@ -7,7 +7,8 @@
 
 ## Te doen
 
-Niets open. Kies uit de voorstellen hieronder.
+### Slim indelen
+- [ ] 93. Indelingshulp houdt te weinig rekening met ramen: ramen vrijhouden, geen hoge meubels, hoofdeinden of zetelruggen ervoor, en genoeg plaats om het raam te openen en erbij te kunnen. Ook het hoofdeinde van algemene bedden meetellen in de hoogte (nu telt alleen 50 cm).
 
 ## Andere voorstellen (niet gekozen)
 
