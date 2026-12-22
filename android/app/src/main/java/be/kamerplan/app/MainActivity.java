@@ -24,6 +24,7 @@ public class MainActivity extends Activity {
 
     private WebView web;
     private ValueCallback<Uri[]> fileResult;
+    private Drive drive;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -68,12 +69,20 @@ public class MainActivity extends Activity {
         });
         web.addJavascriptInterface(new Files(this), "KamerAndroid");
         web.addJavascriptInterface(new Updater(this), "KamerUpdater");
+        drive = new Drive(this);
+        web.addJavascriptInterface(drive, "KamerDrive");
         web.loadUrl(START);
     }
 
     /** Stuurt een bericht van de updater naar de pagina. */
     void tellPage(org.json.JSONObject o) {
-        runOnUiThread(() -> web.evaluateJavascript("window.kamerUpdate&&kamerUpdate(" + o + ")", null));
+        callPage("kamerUpdate", o);
+    }
+
+    /** Roept een functie van de pagina aan met een object als bericht. */
+    void callPage(String fn, org.json.JSONObject o) {
+        String js = o.toString().replace("\u2028", "\\u2028").replace("\u2029", "\\u2029");
+        runOnUiThread(() -> web.evaluateJavascript("window." + fn + "&&" + fn + "(" + js + ")", null));
     }
 
     private boolean chooseFile(ValueCallback<Uri[]> cb, WebChromeClient.FileChooserParams p) {
@@ -94,6 +103,10 @@ public class MainActivity extends Activity {
     @Override
     protected void onActivityResult(int code, int result, Intent data) {
         super.onActivityResult(code, result, data);
+        if (code == Drive.CREATE || code == Drive.OPEN) {
+            drive.picked(code, result == RESULT_OK && data != null ? data.getData() : null);
+            return;
+        }
         if (code != ASK_FILE || fileResult == null) return;
         Uri[] picked = null;
         if (result == RESULT_OK && data != null) {
@@ -118,6 +131,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        drive.close();
         web.destroy();
         super.onDestroy();
     }

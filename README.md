@@ -41,3 +41,7 @@ De eerste build maakt die sleutel zelf en bewaart hem bij **Releases** in het co
 ## Licenties van onderdelen
 
 Lettertype Hanken Grotesk (SIL OFL, zie `web/fonts`) en three.js (MIT, zie `web/lib`).
+
+## Google Drive en samen werken
+
+Onder Menu > Google Drive kies je zelf een bestand in het bestandsvenster van Android. De app houdt dat bestand gelijk en voegt wijzigingen van een tweede toestel samen. Er is geen aanmelding bij Google in de app nodig.

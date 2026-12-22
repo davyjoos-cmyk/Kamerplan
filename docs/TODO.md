@@ -7,73 +7,7 @@
 
 ## Te doen
 
-### Slim indelen
-- [ ] 93. Indelingshulp houdt te weinig rekening met ramen: ramen vrijhouden, geen hoge meubels, hoofdeinden of zetelruggen ervoor, en genoeg plaats om het raam te openen en erbij te kunnen. Ook het hoofdeinde van algemene bedden meetellen in de hoogte (nu telt alleen 50 cm).
-  - Hoge kasten en hoofdeinden nooit voor een raam, tenzij er geen andere plaats is. Dan staat dat bij het voorstel.
-  - Een lage zetel of kast mag voor een raam als het nog open kan en je erbij kunt.
-  - Een bureau mag bij het raam, voor het daglicht.
-- [ ] 95. Per meubel kiezen: moet tegen een muur of mag vrij staan
-- [ ] 97. Uitleg bij elk voorstel: waarom staat dit meubel hier?
-
-### IKEA
-- [ ] 107. Echte kleuren per model
-- [ ] 108. Rechtzetten: kan een hoge kast gekanteld worden onder je plafond?
-
-### Tekenen
-- [ ] 112. Deuren die twee kamers op het huisplan verbinden
-
-### 3D
-- [ ] 122. Deuren en lades openen door erop te tikken
-- [ ] 123. Gordijnen open en dicht
-
-### Gegevens
-- [ ] 132. Back-up naar Google Drive (gekozen boven een eigen server)
-
-### Samen
-- [ ] 134. Met twee toestellen tegelijk aan dezelfde kamer werken
-
-### Opmeten
-- [ ] 140. Invulblad om af te drukken en met pen in te vullen
-- [ ] 142. Marge per muur: past het ook als je 2 cm verkeerd mat?
-
-### Meubels
-- [ ] 145. Stapelen: hangkast op kast, lamp op tafel
-- [ ] 148. Slaapzetel open of dicht met één tik
-- [ ] 150. Kleur van dekbed, kussens en gordijnen kiezen
-- [ ] 151. Decoratie: spiegels, kaders, vazen en klokken
-
-### 3D en plezier
-- [ ] 170. Poster van je kamer om in te kaderen
-
-### Kamer per kamer
-- [ ] 178. Hobbykamer: werkbank, 3D-printer en verluchting
-
-### Zelf maken
-- [ ] 190. 3D-printonderdelen op maat: pootverhoger met gekozen hoogte, kabelclips, plankdragers en afstandhouders (ook 265 en 266)
-
-### Licht
-- [ ] 196. Welke schakelaar bedient welke lamp? (ook 240)
-
-### Sneller invoeren
-- [ ] 209. Tekst van een winkelpagina plakken en de maten overnemen
-
-### Dieren in huis
-- [ ] 250. Kattenroute langs de muur: planken met haalbare sprongen
-- [ ] 251. Kattenbakken: genoeg stuks en ver van het eten
-
-### Slim huis
-- [ ] 260. Speakers en slimme schermen: zicht en bereik
-
-### 3D-print
-- [ ] 262. Meubels los printen op schaal, om mee te schuiven
-- [ ] 263. Naamplaatjes in de bodem van elk mini-meubel
-- [ ] 264. Groot huis in stukken printen die in elkaar klikken
-
-### Slapen
-- [ ] 308. Bedlade of opklapbed: vrije ruimte om te openen
-
-### Ramen en gordijnen
-- [ ] 310. Rolgordijn of jaloezie: binnen of buiten het kozijn?
+Niets open. Kies nummers uit de voorstellen hieronder.
 
 ## Andere voorstellen (niet gekozen)
 
@@ -492,6 +426,38 @@
 
 ## Klaar (22 december 2026)
 
+- [x] 93. Indelingshulp houdt te weinig rekening met ramen: ramen vrijhouden, geen hoge meubels, hoofdeinden of zetelruggen ervoor, en genoeg plaats om het raam te openen en erbij te kunnen. Ook het hoofdeinde van algemene bedden meetellen in de hoogte (nu telt alleen 50 cm).
+  - Hoge kasten en hoofdeinden nooit voor een raam, tenzij er geen andere plaats is. Dan staat dat bij het voorstel.
+  - Een lage zetel of kast mag voor een raam als het nog open kan en je erbij kunt.
+  - Een bureau mag bij het raam, voor het daglicht.
+- [x] 95. Per meubel kiezen: moet tegen een muur of mag vrij staan
+- [x] 97. Uitleg bij elk voorstel: waarom staat dit meubel hier?
+- [x] 107. Echte kleuren per model
+- [x] 108. Rechtzetten: kan een hoge kast gekanteld worden onder je plafond?
+- [x] 112. Deuren die twee kamers op het huisplan verbinden
+- [x] 122. Deuren en lades openen door erop te tikken
+- [x] 123. Gordijnen open en dicht
+- [x] 132. Back-up naar Google Drive (gekozen boven een eigen server)
+- [x] 134. Met twee toestellen tegelijk aan dezelfde kamer werken
+- [x] 140. Invulblad om af te drukken en met pen in te vullen
+- [x] 142. Marge per muur: past het ook als je 2 cm verkeerd mat?
+- [x] 145. Stapelen: hangkast op kast, lamp op tafel
+- [x] 148. Slaapzetel open of dicht met één tik
+- [x] 150. Kleur van dekbed, kussens en gordijnen kiezen
+- [x] 151. Decoratie: spiegels, kaders, vazen en klokken
+- [x] 170. Poster van je kamer om in te kaderen
+- [x] 178. Hobbykamer: werkbank, 3D-printer en verluchting
+- [x] 190. 3D-printonderdelen op maat: pootverhoger met gekozen hoogte, kabelclips, plankdragers en afstandhouders (ook 265 en 266)
+- [x] 196. Welke schakelaar bedient welke lamp? (ook 240)
+- [x] 209. Tekst van een winkelpagina plakken en de maten overnemen
+- [x] 250. Kattenroute langs de muur: planken met haalbare sprongen
+- [x] 251. Kattenbakken: genoeg stuks en ver van het eten
+- [x] 260. Speakers en slimme schermen: zicht en bereik
+- [x] 262. Meubels los printen op schaal, om mee te schuiven
+- [x] 263. Naamplaatjes in de bodem van elk mini-meubel
+- [x] 264. Groot huis in stukken printen die in elkaar klikken
+- [x] 308. Bedlade of opklapbed: vrije ruimte om te openen
+- [x] 310. Rolgordijn of jaloezie: binnen of buiten het kozijn?
 - [x] 226. Schuin oplopende schouw: onderaan andere maat dan bovenaan, met controle of een meubel ertegen past op elke hoogte
 - [x] 225. Nis in de muur met eigen breedte, diepte, hoogte en hoogte vanaf de vloer (nu loopt een nis altijd van vloer tot plafond)
 - [x] 224. IKEA-lampen aan het plafond: echte modellen met maten, snoerlengte en vrije hoogte eronder

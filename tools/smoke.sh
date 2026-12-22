@@ -16,6 +16,26 @@ grep -q kamerplan shots/actief.txt || { echo "FOUT: de terugknop sloot de app in
 adb shell input keyevent KEYCODE_HOME; for i in $(seq 20); do sleep 1; adb shell ls /sdcard/Download/Kamerplan | grep -q kamerplan-auto- && break; done; adb shell am start -W -n be.kamerplan.app/.MainActivity; sleep 2
 echo "Bewaarde bestanden:"; adb shell ls -l /sdcard/Download/Kamerplan || R=1
 adb shell ls /sdcard/Download/Kamerplan | grep -q kamerplan-auto- || { echo "FOUT: geen automatische back-up"; R=1; }
+# Back-up in een zelfgekozen bestand: hier in Downloads, op een echt toestel in Google Drive. Zelfde weg in Android.
+echo "Zelfgekozen bestand:"
+tik() { # tekst op het scherm aantikken
+  for i in $(seq 12); do
+    adb shell uiautomator dump /sdcard/w.xml >/dev/null 2>&1 || true
+    P=$(adb shell cat /sdcard/w.xml 2>/dev/null | tr '>' '\n' | grep -iE "text=\"$1\"" | grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]' | head -1 | tr -c '0-9\n' ' ')
+    if [ -n "$P" ]; then set -- $P; adb shell input tap $((($1+$3)/2)) $((($2+$4)/2)); return 0; fi
+    sleep 2
+  done; return 1
+}
+node tools/smoke.mjs drive1 || R=1; sleep 4; adb exec-out screencap -p > shots/5-kiezen.png
+tik save || { echo "FOUT: knop Opslaan van Android niet gevonden"; adb shell cat /sdcard/w.xml | head -c 3000; R=1; }
+node tools/smoke.mjs drive2 || R=1
+F=$(adb shell find /sdcard -name 'kamerplan*.json' -not -path '*/Kamerplan/*' 2>/dev/null | tr -d '\r' | head -1); echo "bestand: $F"
+if [ -n "$F" ]; then
+  adb shell cat "$F" > /tmp/k.json
+  node -e 'const f=require("fs"),d=JSON.parse(f.readFileSync("/tmp/k.json"));const r=JSON.parse(JSON.stringify(d.rooms[0]));r.id="toestel2";r.name="Van toestel 2";d.rooms.push(r);d.seen=[...(d.seen||[]),d.v];d.v="toestel2v";f.writeFileSync("/tmp/k.json",JSON.stringify(d))'
+  adb push /tmp/k.json /sdcard/k.json >/dev/null; adb shell "cat /sdcard/k.json > '$F'"
+  node tools/smoke.mjs drive3 || R=1
+else echo "FOUT: het gekozen bestand bestaat niet"; R=1; fi
 # Bij de allereerste build is er nog geen release om naar bij te werken.
 if curl -sI "https://github.com/${GITHUB_REPOSITORY:-davyjoos-cmyk/Kamerplan}/releases/latest" | grep -qi '^location:.*/tag/v1\.0\.'; then
   echo "Updateknop:"

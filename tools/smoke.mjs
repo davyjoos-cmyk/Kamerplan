@@ -16,6 +16,13 @@ if (process.argv[2] === 'update') {
   await click('#updgo'); t = await text('#updt', /Bevestig|lukte/, 60);
   ok('opgehaald: ' + t, /Bevestig/.test(t)); ws.close(); process.exit();
 }
+if (process.argv[2] === 'drive1') { await click('#menu'); await click('[data-x=dvc]'); ws.close(); process.exit(); }
+if (process.argv[2] === 'drive2') { let m = await text('#dvs', /^Gelijk/, 30); ok('bestand via Android gekozen: ' + m, /^Gelijk/.test(m)); ws.close(); process.exit(); }
+if (process.argv[2] === 'drive3') {
+  await run(`document.querySelector('[data-x=dvn]')||document.getElementById('menu').click()`); await click('[data-x=dvn]');
+  let v = false; for (let i = 0; i < 30 && !v; i++) { await sleep(500); v = await run(`return JSON.parse(localStorage.getItem('kamerplan1')).rooms.some(r=>r.name==='Van toestel 2')`); }
+  ok('kamer van een ander toestel overgenomen', v); await sleep(1500); ok('geen fouten ' + errors.join(' / '), !errors.length); await run(`document.getElementById('dx').click()`); ws.close(); process.exit();
+}
 console.log(await run('return navigator.userAgent'));
 ok('lettertypes uit de app', await run(`await document.fonts.ready;return [...document.fonts].some(f=>f.status==='loaded')`));
 ok('plattegrond getekend', await run(`return document.querySelectorAll('#plan [data-i]').length>4`));
@@ -37,6 +44,9 @@ await click('[data-a=add]'); await run(`[...document.querySelectorAll('#db [data
 await click('[data-mode=room]'); await click('[data-wall="0"]'); await click('[data-a=front]'); await click('[data-tool=schouw]'); await sleep(400);
 await run(`const s=document.getElementById('fsv'),b=s.getBoundingClientRect(),f=(t,x,y)=>s.dispatchEvent(new PointerEvent(t,{pointerId:1,bubbles:true,clientX:b.left+b.width*x,clientY:b.top+b.height*y}));s.setPointerCapture=()=>{};f('pointerdown',.3,.9);f('pointermove',.5,.4);f('pointermove',.6,.2);f('pointerup',.6,.2)`);
 ok('schouw getekend', /Schouw/.test(await text('#ff h2', /Schouw/, 5))); await click('[data-x=fok]');
+await click('[data-mode="3d"]'); await sleep(3000); await run(`const b=document.querySelector('[data-a=oall]');if(!b)throw Error('knop Kasten openen ontbreekt');b.click()`); await sleep(1200); ok('kasten open in 3D', /sluiten/.test(await text('[data-a=oall]', /sluiten/, 5)));
+await click('[data-a=stl]'); await click('[data-pr=mini]'); await text('[data-pl]', /opslaan/, 20); await click('[data-pl="0"]'); { const m = await text('#dt', /opgeslagen/); ok('mini-meubels: ' + m, /^Mini-meubels opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await click('[data-mode=room]'); await run(`document.querySelector('[data-a=none]')?.click()`); await click('[data-a=poster]'); await sleep(1000); await click('[data-x=pdf]'); { const m = await text('#dt', /opgeslagen/, 40); ok('poster: ' + m, /^Poster opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await run(`document.dispatchEvent(new Event('visibilitychange'))`);
 await click('#menu');
 ok('geen fouten ' + errors.join(' / '), !errors.length);
