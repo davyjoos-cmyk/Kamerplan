@@ -29,7 +29,7 @@ tik() { # tekst op het scherm aantikken
 node tools/smoke.mjs drive1 || R=1; sleep 4; adb exec-out screencap -p > shots/5-kiezen.png
 tik save || { echo "FOUT: knop Opslaan van Android niet gevonden"; adb shell cat /sdcard/w.xml | head -c 3000; R=1; }
 node tools/smoke.mjs drive2 || R=1
-F=$(adb shell find /sdcard -name 'kamerplan*.json' -not -path '*/Kamerplan/*' 2>/dev/null | tr -d '\r' | head -1); echo "bestand: $F"
+F=$(adb shell "find /storage/emulated/0/ -name 'kamerplan*.json' 2>/dev/null" | tr -d '\r' | grep -v /Kamerplan/ | head -1); echo "bestand: $F"
 if [ -n "$F" ]; then
   adb shell cat "$F" > /tmp/k.json
   node -e 'const f=require("fs"),d=JSON.parse(f.readFileSync("/tmp/k.json"));const r=JSON.parse(JSON.stringify(d.rooms[0]));r.id="toestel2";r.name="Van toestel 2";d.rooms.push(r);d.seen=[...(d.seen||[]),d.v];d.v="toestel2v";f.writeFileSync("/tmp/k.json",JSON.stringify(d))'
