@@ -36,6 +36,13 @@
 - [ ] 413. Hoe ver gaat het raam open met planten op de vensterbank?
 - [ ] 419. Uitsparing in de kastrug voor een stopcontact, met zaagmaten
 - [ ] 424. Huisfiche: alle kamers in één PDF
+- [ ] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
+- [ ] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
+- [ ] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
+- [ ] 453. Beste indeling zonder iets te kopen
+- [ ] 458. Rondlopen met een joystick op het scherm
+- [ ] 462. 3D-bestand bewaren om te openen in Blender
+- [ ] 470. 3D-print: afdekplaat op maat van je stopcontacten
 
 ## Andere voorstellen (niet gekozen)
 
@@ -553,9 +560,6 @@
 - [ ] 439. Eigen meubel samenstellen uit planken en blokken
 - [ ] 440. Oud meubel een nieuwe kleur geven, met de nodige verf
 - [ ] 441. Andere poten of grepen proberen, met de nieuwe hoogte
-- [ ] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
-- [ ] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
-- [ ] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
 
 ### Ramen en deuren
 
@@ -573,7 +577,6 @@
 
 ### Beslissen
 
-- [ ] 453. Beste indeling zonder iets te kopen
 - [ ] 454. Welke aanpassing levert het meeste op per euro?
 - [ ] 455. Elke huisgenoot geeft drie wensen, de app toont wat botst
 - [ ] 456. Huurdersstand: alleen oplossingen zonder boren
@@ -581,11 +584,9 @@
 
 ### In 3D
 
-- [ ] 458. Rondlopen met een joystick op het scherm
 - [ ] 459. Persoon op ware grootte in de kamer zetten
 - [ ] 460. Kijken met een eenvoudige VR-bril
 - [ ] 461. Eigen stof, vloer of behang als foto op een oppervlak
-- [ ] 462. 3D-bestand bewaren om te openen in Blender
 
 ### Slim huis en toestellen
 
@@ -599,7 +600,6 @@
 - [ ] 467. Etiketten met nummers voor meubels en stopcontacten
 - [ ] 468. Controleplan op A3 of met grote letters
 - [ ] 469. 3D-print: mal van een scheve hoek, om planken juist af te zagen
-- [ ] 470. 3D-print: afdekplaat op maat van je stopcontacten
 
 ### Gegevens
 
