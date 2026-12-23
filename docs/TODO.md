@@ -7,11 +7,6 @@
 
 ## Te doen
 
-- [ ] 485. Proefmeting: meet een deur of een vel papier en zie hoe nauwkeurig jouw telefoon is
-- [ ] 486. Radiator, nis, schouw en vensterbank aanwijzen
-- [ ] 487. Hoek opnieuw zetten zonder alles erna te wissen
-- [ ] 489. Bij elke gemeten muur meteen een foto bewaren
-- [ ] 490. Grote kamer in delen meten en samenvoegen
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 
 ## Andere voorstellen (niet gekozen)
@@ -940,3 +935,8 @@
 - [x] 497. Resultaat nakijken: echte foto naast het 3D-beeld, vanaf hetzelfde standpunt
 - [x] 503. Ladeverdeler op maat, om in 3D te printen
 - [x] 580. 3D-kamer als één bestand dat iedereen zonder app kan openen en draaien
+- [x] 485. Proefmeting: meet een deur of een vel papier en zie hoe nauwkeurig jouw telefoon is
+- [x] 486. Radiator, nis, schouw en vensterbank aanwijzen
+- [x] 487. Hoek opnieuw zetten zonder alles erna te wissen
+- [x] 489. Bij elke gemeten muur meteen een foto bewaren
+- [x] 490. Grote kamer in delen meten en samenvoegen
