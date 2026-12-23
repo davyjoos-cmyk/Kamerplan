@@ -14,6 +14,7 @@ M="$ANDROID_HOME/emulator/resources/macros"; W=$(adb shell wm size | grep -oE '[
 for t in 1 2 3; do adb emu automation play "$M/Reset_position"; sleep 2; adb emu automation play "$M/Track_horizontal_plane"; for i in 1 2 3 4 5; do adb shell input tap 270 1005; sleep 2; done; foto vlak$t; done
 adb emu automation play "$M/Reset_position"; sleep 2; adb emu automation play "$M/Walk_to_image_room"; for i in 1 2 3; do sleep 3; adb shell input tap 270 1005; foto loop$i; done
 adb shell input tap 270 1095; sleep 2; foto hoogte; adb shell input tap 270 1095; sleep 1; adb shell input tap 440 1095; sleep 4; foto klaar; node tools/smoke.mjs arklaar
+adb shell input keyevent 4; sleep 3; node tools/smoke.mjs artest; sleep 6; foto proef
 echo "--- logboek"; adb logcat -d | grep -E "KamerAR|VIO_|not tracking" | grep -viE "chatty" | head -90 | cut -c1-260; echo "--- einde"
 adb logcat -d | grep -iE "KamerAR|AndroidRuntime|third_party/arcore.*(ERROR|FATAL)" | tail -60
 adb shell dumpsys activity activities | grep -m1 -i ResumedActivity
