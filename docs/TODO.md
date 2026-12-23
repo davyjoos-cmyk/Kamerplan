@@ -7,18 +7,11 @@
 
 ## Te doen
 
-- [ ] 481. Waarschuwing wegklikken met "dat weet ik", en later terughalen
-- [ ] 482. Nog eens tikken kiest het meubel dat eronder ligt, zoals het tapijt onder de tafel
-- [ ] 484. Lijst van alles in de kamer: tik een naam aan en de app wijst het aan
 - [ ] 485. Proefmeting: meet een deur of een vel papier en zie hoe nauwkeurig jouw telefoon is
 - [ ] 486. Radiator, nis, schouw en vensterbank aanwijzen
 - [ ] 487. Hoek opnieuw zetten zonder alles erna te wissen
 - [ ] 489. Bij elke gemeten muur meteen een foto bewaren
 - [ ] 490. Grote kamer in delen meten en samenvoegen
-- [ ] 493. Vaste voorkeuren één keer invullen: stijl, dieren en budget gaan mee in elke opdracht
-- [ ] 497. Resultaat nakijken: echte foto naast het 3D-beeld, vanaf hetzelfde standpunt
-- [ ] 503. Ladeverdeler op maat, om in 3D te printen
-- [ ] 580. 3D-kamer als één bestand dat iedereen zonder app kan openen en draaien
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 
 ## Andere voorstellen (niet gekozen)
@@ -940,3 +933,10 @@
 - [x] 383. Ramen en deuren aanwijzen met de camera
 - [x] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
 - [x] 385. Meubels opmeten met drie punten
+- [x] 481. Waarschuwing wegklikken met "dat weet ik", en later terughalen
+- [x] 482. Nog eens tikken kiest het meubel dat eronder ligt, zoals het tapijt onder de tafel
+- [x] 484. Lijst van alles in de kamer: tik een naam aan en de app wijst het aan
+- [x] 493. Vaste voorkeuren één keer invullen: stijl, dieren en budget gaan mee in elke opdracht
+- [x] 497. Resultaat nakijken: echte foto naast het 3D-beeld, vanaf hetzelfde standpunt
+- [x] 503. Ladeverdeler op maat, om in 3D te printen
+- [x] 580. 3D-kamer als één bestand dat iedereen zonder app kan openen en draaien

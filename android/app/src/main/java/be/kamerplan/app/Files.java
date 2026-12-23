@@ -43,6 +43,7 @@ class Files {
         if (n.endsWith(".json")) return "application/json";
         if (n.endsWith(".pdf")) return "application/pdf";
         if (n.endsWith(".csv")) return "text/csv";
+        if (n.endsWith(".html")) return "text/html";
         if (n.endsWith(".glb")) return "model/gltf-binary";
         return "application/octet-stream";
     }
