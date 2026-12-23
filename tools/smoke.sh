@@ -46,6 +46,10 @@ adb shell input keyevent KEYCODE_BACK; sleep 2
 echo "Kamer uit foto's:"
 node tools/smoke.mjs ai || R=1
 sleep 1; adb exec-out screencap -p > shots/7-kamer.png
+echo "Camera zonder AR-dienst:"
+adb shell pm grant be.kamerplan.app android.permission.CAMERA; node tools/smoke.mjs ar || R=1; sleep 6; adb exec-out screencap -p > shots/8-camera.png; adb logcat -d | grep -E "KamerAR" | tail -5
+adb shell pidof be.kamerplan.app >/dev/null || { echo "FOUT: de app sloot af bij het meten met de camera"; R=1; }
+adb shell am force-stop com.android.vending 2>/dev/null || true; adb shell am start -W -n be.kamerplan.app/.MainActivity >/dev/null; sleep 3
 # Bij de allereerste build is er nog geen release om naar bij te werken.
 if curl -sI "https://github.com/${GITHUB_REPOSITORY:-davyjoos-cmyk/Kamerplan}/releases/latest" | grep -qi '^location:.*/tag/v1\.0\.'; then
   echo "Updateknop:"

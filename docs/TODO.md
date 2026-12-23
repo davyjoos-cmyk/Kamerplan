@@ -7,16 +7,7 @@
 
 ## Te doen
 
-- [ ] 349. Matrassen en lattenbodems, met prijs en keuze per bed
-- [ ] 350. Meer IKEA-stoelen en bureaustoelen
-- [ ] 351. PAX-binnenwerk: lades, roedes en planken, met prijs
-- [ ] 352. Inzetten voor KALLAX en BESTÅ: deuren, lades en manden
-- [ ] 353. IKEA-tapijten en -gordijnen in vaste maten, met prijs
-- [ ] 354. STORKLINTA-bedden en -nachtkastjes
-- [ ] 355. Tv op echte schermmaat, los of aan de muur (43 tot 75 inch)
-- [ ] 356. Schoenenkast, kapstok en wasmand
-- [ ] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
-- [ ] 370. Hoeken aanwijzen met de camera (AR), testversie in de Android-app
+- [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 
 ## Andere voorstellen (niet gekozen)
 
@@ -442,8 +433,150 @@
 - [ ] 365. Blad A4 als maatstok (zit deels in 364)
 - [ ] 366. Foto als behang in 3D
 - [ ] 368. Foto's rechtstreeks in de app laten lezen, met eigen API-sleutel
-- [ ] 369. Meubels herkennen op foto's
+
 - [ ] 371. Scan uit een 3D-scanapp inladen
+
+## Voorstellen 373 tot 427 (nog te kiezen)
+
+### Ter plaatse meten
+
+- [ ] 375. Afwijkingenlijst: alles wat meer dan 1 cm verschilt
+- [ ] 376. Foto toevoegen bij een maat die niet klopt
+- [ ] 378. Bezoeklijst: alleen wat je nog moet nameten
+- [ ] 379. Maten laten voorlezen, met je handen vrij
+- [ ] 380. Kamer op slot, zodat je niets per ongeluk verschuift
+- [ ] 381. Echte hoeken berekenen uit je schuine maten
+
+### Foto's
+
+- [ ] 386. Op een rechtgetrokken foto de afstand tussen twee punten meten
+- [ ] 388. Twee foto's van een lange muur aan elkaar zetten
+- [ ] 389. Muurfoto's mee afdrukken op het controleplan
+
+### Met hulp van AI
+
+- [ ] 392. Drie nieuwe indelingen laten maken, elk als kopie
+- [ ] 393. Eén meubel toevoegen uit een foto
+- [ ] 394. Eén muur laten lezen en toevoegen aan een bestaande kamer
+- [ ] 397. Kassaticket fotograferen en in je kostenraming zetten
+
+### In de winkel
+
+- [ ] 400. Past het? Drie maten invullen en zien waar het in huis past
+- [ ] 401. Winkelkaart: vrije plekken en kleuren op één scherm
+- [ ] 402. Kaartje met de maximale maten om naar iemand te sturen
+- [ ] 403. Verlanglijst per meubel, met grootste maat en hoogste prijs
+- [ ] 404. Herinnering voor het einde van je retourtermijn
+
+### Kosten
+
+- [ ] 405. Melding als een prijs ouder is dan drie maanden
+- [ ] 406. Goedkoper alternatief naast elke post
+- [ ] 407. Opbrengst van verkochte meubels aftrekken
+- [ ] 408. Aankopen spreiden over de maanden
+- [ ] 409. Levering en montage per winkel meerekenen
+- [ ] 410. Zelf doen of vakman: kost en tijd naast elkaar
+
+### Ramen en deuren
+
+- [ ] 414. Nieuwe vloer: hoeveel moet er van de deur af?
+- [ ] 415. Hoogte van je plafond na een nieuwe vloeropbouw
+
+### Elektriciteit
+
+- [ ] 416. Welk stopcontact hangt aan welke zekering?
+- [ ] 417. Stroomplan op één blad voor de elektricien
+- [ ] 418. Alle schakelaars of stopcontacten op dezelfde hoogte zetten
+
+### Uitvoeren
+
+- [ ] 420. Wat gaat weg: verkopen, kringwinkel of containerpark
+- [ ] 421. Hoeveel volume afval, en welke container heb je nodig?
+- [ ] 422. Hoeveel ritten met de auto of aanhangwagen?
+
+### Overzicht
+
+- [ ] 423. Zoeken in alle kamers: waar staat dat meubel?
+- [ ] 425. Kamer als sjabloon gebruiken voor een gelijke kamer
+- [ ] 426. Onderhoud: lamptype, batterijen en filters per plek
+- [ ] 427. Meubel verhuizen naar een andere kamer, met controle of het past
+
+## Voorstellen 428 tot 477 (nog te kiezen)
+
+### Werken in huis
+
+- [ ] 428. Fiche per vakman: de schilder ziet alleen zijn muren, de loodgieter alleen de leidingen
+- [ ] 429. Fotologboek van de werken, vastgeprikt op je plan
+- [ ] 430. Gebreken aanduiden na de werken, met foto en status
+- [ ] 431. Droogtijden: wanneer mag je schilderen en de meubels terugzetten?
+- [ ] 432. Afdekken: hoeveel folie en schilderstape heb je nodig?
+- [ ] 433. Primer en plamuur mee in de materiaalberekening
+- [ ] 434. Gereedschapslijst per klus
+
+### Muren
+
+- [ ] 435. Muurtype per muur, zoals baksteen, gips of beton, en wat eraan mag hangen
+- [ ] 436. Buitenmuren aanduiden, als basis voor vocht en warmte
+- [ ] 437. Akoestische panelen: hoeveel en waar?
+- [ ] 438. Fotobehang op maat, met snijlijnen per baan
+
+### Meubels
+
+- [ ] 439. Eigen meubel samenstellen uit planken en blokken
+- [ ] 440. Oud meubel een nieuwe kleur geven, met de nodige verf
+- [ ] 441. Andere poten of grepen proberen, met de nieuwe hoogte
+
+### Ramen en deuren
+
+- [ ] 445. Bestelfiche voor nieuw glas, met maat en dikte per vak
+- [ ] 446. Tochtstrips: hoeveel meter per raam en deur?
+- [ ] 447. Klinkhoogte en kinderslot per raam
+- [ ] 448. Eigen foto als uitzicht achter het raam
+
+### Gezond en comfortabel
+
+- [ ] 449. Bureau en stoel op de juiste hoogte voor jouw lengte
+- [ ] 450. Genoeg verse lucht voor het aantal slapers
+- [ ] 451. Ochtendzon: wanneer valt ze op je kussen?
+- [ ] 452. Brandblusser en branddeken: goede plek
+
+### Beslissen
+
+- [ ] 454. Welke aanpassing levert het meeste op per euro?
+- [ ] 455. Elke huisgenoot geeft drie wensen, de app toont wat botst
+- [ ] 456. Huurdersstand: alleen oplossingen zonder boren
+- [ ] 457. Verkoopstand: kamer klaarzetten voor mooie verkoopfoto's
+
+### In 3D
+
+- [ ] 459. Persoon op ware grootte in de kamer zetten
+- [ ] 460. Kijken met een eenvoudige VR-bril
+- [ ] 461. Eigen stof, vloer of behang als foto op een oppervlak
+
+### Slim huis en toestellen
+
+- [ ] 463. Live temperatuur en lampen uit Home Assistant op je plattegrond
+- [ ] 464. Verboden zones tekenen voor je stofzuigrobot
+- [ ] 465. Maten aflezen op je smartwatch
+- [ ] 466. NFC-tag bij de deur die meteen de juiste kamer opent
+
+### Printen
+
+- [ ] 467. Etiketten met nummers voor meubels en stopcontacten
+- [ ] 468. Controleplan op A3 of met grote letters
+- [ ] 469. 3D-print: mal van een scheve hoek, om planken juist af te zagen
+
+### Gegevens
+
+- [ ] 472. Back-up testen: kan hij echt teruggezet worden?
+- [ ] 473. Kamer doorgeven met een QR-code, zonder internet
+- [ ] 474. PDF-plan van een architect op schaal inladen
+
+### Handig in de app
+
+- [ ] 475. Zoekveld voor functies: typ wat je wilt doen
+- [ ] 476. Eenvoudige stand: verberg knoppen die je nooit gebruikt
+- [ ] 477. Probleem melden met één tik, met schermbeeld erbij
 
 ## Klaar (22 december 2026)
 
@@ -514,3 +647,40 @@
 - [x] 364. Muur per foto: rechttrekken, en daarop ramen, stopcontacten en schakelaars aanduiden
 - [x] 367. Kamer uit foto's: opdracht voor Gemini, antwoord plakken, nakijken en kamer maken
 - [x] 372. Stijlen van ramen en deuren, met glasmaat en vrije doorgang
+- [x] 369. Meubels herkennen op foto's: de AI herkent zelf merk en model, van elke winkel
+- [x] 471. Muurfoto's meenemen in je back-up
+- [x] 373. Controleplan op je telefoon: maten afvinken zonder papier
+- [x] 374. Gemeten maat invullen en je plan past zich meteen aan
+- [x] 377. Bron bij elke maat: rolmeter, foto, camera of schatting
+- [x] 399. Waarschuwing bij onlogische maten na een import
+- [x] 424. Huisfiche: alle kamers in één PDF
+- [x] 390. Snel vastleggen: nu foto's en notities, later uitwerken
+- [x] 387. Stijlen van een raam overtrekken op de foto
+- [x] 411. Plissé, rolgordijn of hor per glasvak, met de juiste maat
+- [x] 412. Raamfolie: hoeveel heb je nodig?
+- [x] 413. Hoe ver gaat het raam open met planten op de vensterbank?
+- [x] 419. Uitsparing in de kastrug voor een stopcontact, met zaagmaten
+- [x] 349. Matrassen en lattenbodems, met prijs en keuze per bed
+- [x] 350. Meer IKEA-stoelen en bureaustoelen
+- [x] 351. PAX-binnenwerk: lades, roedes en planken, met prijs
+- [x] 352. Inzetten voor KALLAX en BESTÅ: deuren, lades en manden
+- [x] 353. IKEA-tapijten en -gordijnen in vaste maten, met prijs
+- [x] 354. STORKLINTA-bedden en -nachtkastjes
+- [x] 355. Tv op echte schermmaat, los of aan de muur (43 tot 75 inch)
+- [x] 356. Schoenenkast, kapstok en wasmand
+- [x] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
+- [x] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
+- [x] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
+- [x] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
+- [x] 391. Gemini je indeling laten nakijken en verbeterpunten laten geven
+- [x] 395. Tweede ronde foto's: alleen aanvullen wat nog ontbreekt
+- [x] 396. Meubels laten zoeken voor een lege plek, binnen je budget
+- [x] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
+- [x] 453. Beste indeling zonder iets te kopen
+- [x] 458. Rondlopen met een joystick op het scherm
+- [x] 462. 3D-bestand bewaren om te openen in Blender
+- [x] 470. 3D-print: afdekplaat op maat van je stopcontacten
+- [x] 382. Camera bijstellen met één muur die je zelf gemeten hebt
+- [x] 383. Ramen en deuren aanwijzen met de camera
+- [x] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
+- [x] 385. Meubels opmeten met drie punten

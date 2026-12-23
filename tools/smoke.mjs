@@ -24,13 +24,13 @@ if (process.argv[2] === 'drive3') {
   ok('kamer van een ander toestel overgenomen', v); await sleep(1500); ok('geen fouten ' + errors.join(' / '), !errors.length); await run(`document.getElementById('dx').click()`); ws.close(); process.exit();
 }
 if (process.argv[2] === 'ar') { await run(`KamerAr.start()`); console.log('camera gestart'); ws.close(); process.exit(); }
-if (process.argv[2] === 'arklaar') { console.log(await run(`return document.getElementById('dlg').open?document.getElementById('dt').textContent+' | '+document.getElementById('db').innerText.replace(/\\s+/g,' '):'geen venster: '+(document.getElementById('toast')?.textContent||'')`)); ws.close(); process.exit(); }
 if (process.argv[2] === 'ai') {
   const J = JSON.stringify({ hoogte: 250, muren: ['A', 'B', 'C', 'D'].map((l, i) => ({ letter: l, lengte: i % 2 ? 300 : 400, hoek: 'rechts' })), op_de_muur: [{ muur: 'A', soort: 'Raam', van_links: 100, breedte: 150, hoogte: 120, vanaf_vloer: 90, zeker: true }], meubels: [{ soort: 'Bed 160', naam: 'Bed', muur: 'C', van_links: 100, breedte: 160, diepte: 200, hoogte: 50, zeker: true }] });
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('#menu'); await click('[data-x=new]'); await click('[data-ob=ai]');
   ok('opdracht naar een AI-app', await run(`return !!document.querySelector('[data-x=stuur]')&&typeof KamerAndroid.sendText==='function'`));
   await run(`document.getElementById('at').value=${JSON.stringify(J)}`); await click('[data-x=kijk]'); await sleep(800); await click('[data-x=maak]'); await sleep(500);
-  ok('kamer uit foto\'s', await run(`const d=JSON.parse(localStorage.getItem('kamerplan1')),r=d.rooms.at(-1);return r.open.length===1&&r.vars[0].items.length===1&&r.h===250`));
+  await run(`kamerAr({ok:true,h:251,pts:[[0,0],[410,2],[411,300],[1,301]]})`); await click('[data-x=maak]'); await sleep(300); ok('meting met de camera overgenomen', await run(`const r=JSON.parse(localStorage.getItem('kamerplan1')).rooms.at(-1);return r.h===251&&r.pts.length===4&&!!window.KamerAr`));
+  ok('kamer uit foto\'s', await run(`const d=JSON.parse(localStorage.getItem('kamerplan1')),r=d.rooms.find(r=>r.h===250);return !!r&&r.open.length===1&&r.vars[0].items.length===1&&r.h===250`));
   await run(`document.querySelector('[data-o]')`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
 }
 if (process.argv[2] === 'foto') {
@@ -53,6 +53,8 @@ await click('[data-a=eye]'); await sleep(1500); ok('rondkijken', await run(`retu
 await click('[data-mode=plan]');
 for (const x of ['json', 'png']) { await click('#menu'); await click(`[data-x=${x}]`); const m = await text('#dt', /geslaagd|opgeslagen/); ok(x + ': ' + m, /geslaagd$|^Afbeelding opgeslagen$/.test(m)); await click('[data-x=ok]'); }
 await click('[data-mode=room]'); await click('[data-a=pdf]'); await click('#db button[type=submit]'); { const m = await text('#dt', /opgeslagen/); ok('pdf: ' + m, /^PDF opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await click('[data-mode=room]'); await click('[data-a=nameet]'); await click('[data-ok="w:0"]'); ok('nameten', /^1 van/.test(await text('#nmH b', /^1 van/, 5))); await run(`document.getElementById('dx').click()`);
+ok('databank voor foto\'s', await run(`return (await indexedDB.databases()).some(d=>d.name==='kamerplan')`));
 await click('[data-mode=room]'); await click('[data-a=check]'); await click('[data-x=go]'); { const m = await text('#dt', /opgeslagen/); ok('controleplan: ' + m, /^Controleplan opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await click('[data-a=sunon]'); ok('zonlicht', /Zon op/.test(await text('#suni', /Zon op/, 5))); await click('[data-a=sunoff]');
 await click('[data-mode=plan]'); await click('[data-a=help]'); ok('indelingshulp', /Voorstel 1/.test(await text('.cmp', /Voorstel 1/, 60))); await click('[data-h="0"]');
@@ -65,6 +67,11 @@ await click('[data-mode="3d"]'); await sleep(3000); await run(`const b=document.
 await click('[data-a=stl]'); await click('[data-pr=mini]'); await text('[data-pl]', /opslaan/, 20); await click('[data-pl="0"]'); { const m = await text('#dt', /opgeslagen/); ok('mini-meubels: ' + m, /^Mini-meubels opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await click('[data-mode=room]'); await run(`document.querySelector('[data-a=none]')?.click()`); await click('[data-a=poster]'); await sleep(1000); await click('[data-x=pdf]'); { const m = await text('#dt', /opgeslagen/, 40); ok('poster: ' + m, /^Poster opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await click('[data-mode=plan]'); await run(`document.querySelector('[data-a=none]')?.click()`); await click('[data-a=cost]'); await click('[data-x=all]'); ok('kostenraming', /€/.test(await text('#cs b', /€/, 5))); await click('[data-x=pdf]'); { const m = await text('#dt', /opgeslagen/); ok('raming: ' + m, /^Raming opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await click('[data-mode=plan]'); await click('[data-a=own]'); ok('beste zonder kopen', /Nu:|vrije loopvloer/.test(await text('#db', /vrije loopvloer/, 90))); await run(`document.getElementById('dx').click()`);
+await click('[data-a=review]'); ok('laten nakijken', /Vraag het aan de AI/.test(await text('#db', /Vraag het/, 5))); await run(`document.getElementById('dx').click()`);
+await click('[data-mode="3d"]'); await sleep(2500); await click('[data-a=glb]'); await click('[data-x=glb]'); { const m = await text('#dt', /opgeslagen/, 40); ok('Blender: ' + m, /^3D-bestand opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await run(`document.querySelector('[data-a=eye]')?.click()`); await sleep(800); ok('joystick', await run(`const j=document.getElementById('joy');return !j.hidden&&j.getBoundingClientRect().width>100`)); await click('[data-a=eyeoff]');
+await run(`kamerAr({ok:true,h:251,pts:[[0,0],[410,2],[411,300],[1,301]],el:[{k:'win',w:0,t0:100,t1:220,z0:90,z1:210},{k:'sock',w:1,t0:50,t1:50,z0:30,z1:30}],fu:[{p:[[100,240],[200,240],[100,299]],h:75}]})`); await click('[data-x=maak]'); await sleep(400); ok('ramen en meubels met de camera', await run(`const r=JSON.parse(localStorage.getItem('kamerplan1')).rooms.at(-1);return r.open.length===2&&r.vars[0].items.length===1`));
 await run(`document.dispatchEvent(new Event('visibilitychange'))`);
 await click('#menu');
 ok('geen fouten ' + errors.join(' / '), !errors.length);

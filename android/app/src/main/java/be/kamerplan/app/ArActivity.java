@@ -43,7 +43,7 @@ import java.util.List;
 import javax.microedition.khronos.egl.EGLConfig;
 import javax.microedition.khronos.opengles.GL10;
 
-/** Meet de hoeken van een kamer met de camera: richt op een hoek van de vloer en zet een punt. */
+/** Meet met de camera: hoeken en hoogte van de kamer, daarna ramen, deuren, stopcontacten, schakelaars en meubels. */
 public class ArActivity extends Activity implements GLSurfaceView.Renderer {
     static final String RESULT = "resultaat";
     private static final String TAG = "KamerAR";
@@ -53,6 +53,7 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
     private ArOverlay over;
     private TextView info;
     private Button put, undo, height, done;
+    private final Button[] kinds = new Button[5];
 
     private Session session;
     private boolean askedInstall, resized = true;
@@ -64,7 +65,29 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
     private Plane floor;
     private float[] aim;          // punt op de vloer onder het kruisje
     private float roomHeight = 0, liveHeight = 0;
-    private volatile boolean wantPut, wantUndo, wantHeight, heightMode, wantDone;
+    private volatile boolean wantPut, wantUndo, wantDone;
+
+    private static final int CORNER = 0, HEIGHT = 1, WINDOW = 2, DOOR = 3, SOCKET = 4, SWITCH = 5, FURNITURE = 6;
+    private static final String[] NAME = {"Hoek", "Hoogte", "Raam", "Deur", "Stopcontact", "Schakelaar", "Meubel"};
+    private static final String[] KEY = {null, null, "win", "door", "sock", "sw", null};
+    private volatile int mode = CORNER;
+    private int shownMode = CORNER;
+
+    /** Iets op een muur: muur w loopt van hoek w naar de volgende, t is de plaats langs de muur, z de hoogte. */
+    private static final class OnWall {
+        int kind, w;
+        float t0, z0, t1, z1;
+    }
+
+    /** Een meubel: twee hoeken van de voorkant en een hoek achteraan, met de hoogte als die gemeten is. */
+    private static final class Furniture {
+        final List<Anchor> a = new ArrayList<>();
+        float h;
+    }
+
+    private final List<Object> made = new ArrayList<>();
+    private OnWall first;
+    private Furniture part;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -91,13 +114,23 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
 
         LinearLayout bar = new LinearLayout(this);
         bar.setOrientation(LinearLayout.VERTICAL);
-        put = button("Hoek zetten", 0xFFFFE600, v -> {
-            if (heightMode) wantHeight = true; else wantPut = true;
-        });
+        LinearLayout top = new LinearLayout(this);
+        for (int i = 0; i < kinds.length; i++) {
+            int m = WINDOW + i;
+            kinds[i] = button(i == 2 ? "Contact" : i == 3 ? "Knop" : NAME[m], 0xFFFFFFFF, v -> mode = mode == m ? CORNER : m);
+            kinds[i].setContentDescription(NAME[m]);
+            kinds[i].setTextSize(14);
+            kinds[i].setPadding(0, 0, 0, 0);
+            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, dp(48), 1);
+            p.setMargins(dp(3), 0, dp(3), dp(8));
+            top.addView(kinds[i], p);
+        }
+        bar.addView(top);
+        put = button("Hoek zetten", 0xFFFFE600, v -> wantPut = true);
         bar.addView(put, row());
         LinearLayout second = new LinearLayout(this);
         undo = button("Terug", 0xFFFFFFFF, v -> wantUndo = true);
-        height = button("Hoogte", 0xFFFFFFFF, v -> heightMode = !heightMode);
+        height = button("Hoogte", 0xFFFFFFFF, v -> mode = mode == HEIGHT ? CORNER : HEIGHT);
         done = button("Klaar", 0xFFFFFFFF, v -> wantDone = true);
         for (Button b : new Button[]{undo, height, done}) {
             LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, dp(52), 1);
@@ -109,7 +142,7 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
         b.setMargins(dp(12), 0, dp(12), dp(32));
         root.addView(bar, b);
         setContentView(root);
-        show("Camera starten…", 0, false);
+        show("Camera starten…", 0, false, "Hoek zetten");
     }
 
     private int dp(int v) {
@@ -211,25 +244,34 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
         });
     }
 
-    private void show(String text, int n, boolean ready) {
+    private void show(String text, int n, boolean ready, String action) {
         if (!text.replaceAll("[0-9,]+", "#").equals(lastLog)) {
             lastLog = text.replaceAll("[0-9,]+", "#");
             Log.i(TAG, text);
         }
-        boolean h = heightMode;
+        int m = mode;
+        boolean skip = part != null && part.a.size() == 3;
         runOnUiThread(() -> {
             info.setText(text);
-            put.setText(h ? "Hoogte vastleggen" : "Hoek zetten");
-            put.setEnabled(ready);
-            put.setAlpha(ready ? 1f : .5f);
-            undo.setEnabled(n > 0);
-            undo.setAlpha(n > 0 ? 1f : .5f);
-            height.setText(h ? "Weer hoeken" : roomHeight > 0 ? "Hoogte " + cm(roomHeight) : "Hoogte");
-            height.setEnabled(n > 2);
-            height.setAlpha(n > 2 ? 1f : .5f);
-            done.setEnabled(n > 2);
-            done.setAlpha(n > 2 ? 1f : .5f);
+            put.setText(action);
+            enable(put, ready);
+            enable(undo, n > 0);
+            height.setText(m == HEIGHT ? "Stop" : roomHeight > 0 ? "Hoogte " + cm(roomHeight) : "Hoogte");
+            enable(height, n > 2);
+            done.setText(skip ? "Overslaan" : "Klaar");
+            enable(done, n > 2);
+            for (int i = 0; i < kinds.length; i++) {
+                boolean on = m == WINDOW + i;
+                kinds[i].setBackground(box(on ? 0xFFFFE600 : 0xFFFFFFFF));
+                kinds[i].setSelected(on);
+                enable(kinds[i], n > 2);
+            }
         });
+    }
+
+    private static void enable(View v, boolean on) {
+        v.setEnabled(on);
+        v.setAlpha(on ? 1f : .5f);
     }
 
     private static String cm(float m) {
@@ -338,64 +380,145 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
         Camera cam = f.getCamera();
         int n = corners.size();
         if (cam.getTrackingState() != TrackingState.TRACKING) {
+            over.shapes(null);
             over.set(null, null, null, false);
-            show("Beweeg je telefoon rustig heen en weer. Zorg voor genoeg licht.", n, false);
+            show("Beweeg je telefoon rustig heen en weer. Zorg voor genoeg licht.", n, false, "Even wachten");
             return;
         }
         Pose eye = cam.getDisplayOrientedPose();
         float[] o = eye.getTranslation(), z = eye.getZAxis(), d = {-z[0], -z[1], -z[2]};
         findFloor(s, o[1]);
         if (floor == null) {
+            over.shapes(null);
             over.set(null, null, null, false);
-            show("Richt op de vloer en beweeg rustig, tot de app de vloer herkent.", n, false);
+            show("Richt op de vloer en beweeg rustig, tot de app de vloer herkent.", n, false, "Even wachten");
             return;
         }
         float y = floor.getCenterPose().ty();
-        float k = d[1] < -.02f ? (y - o[1]) / d[1] : -1;
-        aim = k > .3f && k < 15 ? new float[]{o[0] + d[0] * k, y, o[2] + d[2] * k} : null;
+        aim = ArMath.floor(o, d, y);
 
-        if (wantUndo) {
-            wantUndo = false;
-            heightMode = false;
-            if (!corners.isEmpty()) corners.remove(corners.size() - 1).detach();
-        }
-        if (wantPut) {
+        List<float[]> pts = new ArrayList<>();
+        for (Anchor a : corners) pts.add(new float[]{a.getPose().tx(), y, a.getPose().tz()});
+        if (n < 3) mode = CORNER;
+        int m = mode;
+        if (m != shownMode) {
+            shownMode = m;
+            first = null;
+            drop(part);
+            part = null;
             wantPut = false;
-            if (aim != null) {
+        }
+        boolean press = wantPut, back = wantUndo;
+        wantPut = wantUndo = false;
+        if (back) {
+            undoLast();
+            return;
+        }
+
+        String text, action;
+        boolean ready;
+        float[] top = null, hit = null;
+        int hitWall = -1;
+        liveHeight = 0;
+
+        if (m == HEIGHT) {
+            // De straal door het kruisje, het dichtst bij een loodlijn boven een hoek.
+            top = above(o, d, pts, y, 1.5f, 8);
+            ready = top != null;
+            text = ready ? "Hoogte: " + cm(liveHeight) + ". Richt juist op het plafond, recht boven de hoek." : "Richt op het plafond, recht boven een van je hoeken.";
+            action = "Hoogte vastleggen";
+            if (press && ready) {
+                roomHeight = liveHeight;
+                mode = CORNER;
+            }
+        } else if (m >= WINDOW && m <= SWITCH) {
+            float lim = roomHeight > 0 ? roomHeight : 3.5f;
+            for (int i = 0; i < n; i++) {
+                float[] q = ArMath.wall(o, d, pts.get(i), pts.get((i + 1) % n), y, lim);
+                if (q != null && (hit == null || q[0] < hit[0])) {
+                    hit = q;
+                    hitWall = i;
+                }
+            }
+            boolean two = m <= DOOR;
+            if (first != null && hit != null && hitWall != first.w) hit = null;
+            ready = hit != null;
+            String what = m == WINDOW ? "het raam" : "de deur";
+            if (!ready) text = first == null ? "Richt op een muur." : "Blijf op dezelfde muur.";
+            else if (!two) text = "Richt op het midden van " + (m == SOCKET ? "het stopcontact" : "de schakelaar") + ". Hoogte: " + cm(hit[2]) + ".";
+            else if (first == null) text = "Richt op een hoek van " + what + ", op de rand van het kader.";
+            else text = "Nu de hoek schuin ertegenover: " + cm(Math.abs(hit[1] - first.t0)) + " breed, " + cm(Math.abs(hit[2] - first.z0)) + " hoog.";
+            action = !two ? NAME[m] + " zetten" : first == null ? "Eerste hoek zetten" : "Tweede hoek zetten";
+            if (press && ready) {
+                if (two && first == null) {
+                    first = new OnWall();
+                    first.kind = m;
+                    first.w = hitWall;
+                    first.t0 = hit[1];
+                    first.z0 = hit[2];
+                } else {
+                    OnWall e = two ? first : new OnWall();
+                    if (!two) {
+                        e.kind = m;
+                        e.w = hitWall;
+                        e.t0 = hit[1];
+                        e.z0 = hit[2];
+                    }
+                    e.t1 = hit[1];
+                    e.z1 = hit[2];
+                    if (!two || Math.abs(e.t1 - e.t0) > .1f && Math.abs(e.z1 - e.z0) > .1f) {
+                        made.add(e);
+                        Log.i(TAG, NAME[m] + " gezet");
+                    }
+                    first = null;
+                }
+            }
+        } else if (m == FURNITURE) {
+            int c = part == null ? 0 : part.a.size();
+            if (c < 3) {
+                ready = aim != null;
+                text = c == 0 ? "Meubel: richt op de vloer bij een hoek van de voorkant."
+                        : c == 1 ? "Nu de andere hoek van de voorkant" + (ready ? ": " + cm(flat(at(part.a.get(0)), aim)) + "." : ".")
+                        : "Nu een hoek achteraan, waar het meubel tegen de muur staat.";
+                action = "Hoek " + (c + 1) + " van 3 zetten";
+                if (press && ready) {
+                    if (part == null) part = new Furniture();
+                    part.a.add(s.createAnchor(Pose.makeTranslation(aim)));
+                }
+            } else {
+                List<float[]> q = new ArrayList<>();
+                for (Anchor a : part.a) q.add(new float[]{at(a)[0], y, at(a)[2]});
+                top = above(o, d, q, y, .05f, 4);
+                ready = top != null;
+                text = ready ? "Hoogte: " + cm(liveHeight) + ". Richt op de bovenkant, recht boven een hoek." : "Richt op de bovenkant van het meubel, recht boven een hoek. Of tik op Overslaan.";
+                action = "Hoogte vastleggen";
+                boolean skip = wantDone;
+                wantDone = false;
+                if (skip || press && ready) {
+                    part.h = skip ? 0 : liveHeight;
+                    made.add(part);
+                    part = null;
+                    top = null;
+                    Log.i(TAG, "Meubel gezet");
+                }
+            }
+        } else {
+            boolean locked = !made.isEmpty();
+            ready = aim != null && !locked;
+            action = "Hoek zetten";
+            if (locked) text = "Kies hierboven wat je nog wilt aanwijzen, of tik op Klaar.";
+            else if (aim == null) text = "Richt het kruisje op de vloer.";
+            else if (n == 0) text = "Richt op een hoek van de kamer, waar de vloer en twee muren samenkomen.";
+            else {
+                text = "Hoek " + (n + 1) + ": " + cm(flat(aim, pts.get(n - 1))) + " van de vorige.";
+                if (n > 2) text += " Alle hoeken gezet? Doe dan de hoogte, wijs ramen en meubels aan of tik op Klaar.";
+            }
+            if (press && ready) {
                 corners.add(s.createAnchor(Pose.makeTranslation(aim)));
                 Log.i(TAG, "hoek " + corners.size());
             }
         }
-        List<float[]> pts = new ArrayList<>();
-        for (Anchor a : corners) pts.add(new float[]{a.getPose().tx(), y, a.getPose().tz()});
-        n = pts.size();
-        if (n < 3) heightMode = false;
 
-        float[] top = null;
-        liveHeight = 0;
-        if (heightMode) {
-            // De straal door het kruisje, het dichtst bij een loodlijn boven een hoek.
-            float best = .35f;
-            for (float[] p : pts) {
-                float len = d[0] * d[0] + d[2] * d[2];
-                if (len < 1e-4f) continue;
-                float q = ((p[0] - o[0]) * d[0] + (p[2] - o[2]) * d[2]) / len;
-                if (q <= 0) continue;
-                float miss = (float) Math.hypot(o[0] + d[0] * q - p[0], o[2] + d[2] * q - p[2]), h = o[1] + d[1] * q - y;
-                if (miss < best && h > 1.5f && h < 8) {
-                    best = miss;
-                    liveHeight = h;
-                    top = new float[]{p[0], y + h, p[2]};
-                }
-            }
-            if (wantHeight) {
-                wantHeight = false;
-                if (top != null) {
-                    roomHeight = liveHeight;
-                    heightMode = false;
-                }
-            }
-        }
         if (wantDone) {
             wantDone = false;
             if (n > 2) {
@@ -403,24 +526,68 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
                 return;
             }
         }
-        draw(cam, pts, heightMode ? null : aim, top);
+        draw(cam, pts, m == CORNER && made.isEmpty() ? aim : null, top, hit, hitWall, m == FURNITURE ? aim : null);
+        show(text, n, ready, action);
+    }
 
-        if (heightMode)
-            show(top != null ? "Hoogte: " + cm(liveHeight) + ". Richt juist op het plafond, recht boven de hoek." : "Richt op het plafond, recht boven een van je hoeken.", n, top != null);
-        else if (aim == null) show("Richt het kruisje op de vloer.", n, false);
-        else if (n == 0) show("Richt op een hoek van de kamer, waar de vloer en twee muren samenkomen.", 0, true);
-        else {
-            float[] p = pts.get(n - 1);
-            String t = "Hoek " + (n + 1) + ": " + cm((float) Math.hypot(aim[0] - p[0], aim[2] - p[2])) + " van de vorige.";
-            show(n > 2 ? t + " Alle hoeken gezet? Tik op Hoogte of Klaar." : t, n, true);
+    private static float[] at(Anchor a) {
+        return a.getPose().getTranslation();
+    }
+
+    private static float flat(float[] a, float[] b) {
+        return (float) Math.hypot(a[0] - b[0], a[2] - b[2]);
+    }
+
+    /** Punt recht boven een van de hoeken waar je naar kijkt; zet ook liveHeight. */
+    private float[] above(float[] o, float[] d, List<float[]> pts, float y, float min, float max) {
+        float best = .35f;
+        float[] top = null;
+        for (float[] p : pts) {
+            float[] h = ArMath.height(o, d, p, y, min, max);
+            if (h != null && h[1] < best) {
+                best = h[1];
+                liveHeight = h[0];
+                top = new float[]{p[0], y + h[0], p[2]};
+            }
         }
+        return top;
+    }
+
+    private static void drop(Furniture f) {
+        if (f != null) for (Anchor a : f.a) a.detach();
+    }
+
+    /** Eerst het halve werk weg, dan het laatste element, dan de laatste hoek. */
+    private void undoLast() {
+        if (first != null) first = null;
+        else if (part != null) {
+            part.a.remove(part.a.size() - 1).detach();
+            if (part.a.isEmpty()) part = null;
+        } else if (!made.isEmpty()) {
+            Object e = made.remove(made.size() - 1);
+            if (e instanceof Furniture) drop((Furniture) e);
+        } else if (mode != CORNER) mode = CORNER;
+        else if (!corners.isEmpty()) corners.remove(corners.size() - 1).detach();
     }
 
     private void finishWith(List<float[]> pts) {
         try {
-            JSONArray a = new JSONArray();
+            JSONArray a = new JSONArray(), el = new JSONArray(), fu = new JSONArray();
             for (float[] p : pts) a.put(new JSONArray().put(p[0] * 100.0).put(p[2] * 100.0));
-            JSONObject o = new JSONObject().put("ok", true).put("pts", a);
+            for (Object x : made) {
+                if (x instanceof OnWall) {
+                    OnWall e = (OnWall) x;
+                    el.put(new JSONObject().put("k", KEY[e.kind]).put("w", e.w)
+                            .put("t0", Math.min(e.t0, e.t1) * 100.0).put("t1", Math.max(e.t0, e.t1) * 100.0)
+                            .put("z0", Math.min(e.z0, e.z1) * 100.0).put("z1", Math.max(e.z0, e.z1) * 100.0));
+                } else {
+                    Furniture f = (Furniture) x;
+                    JSONArray q = new JSONArray();
+                    for (Anchor c : f.a) q.put(new JSONArray().put(at(c)[0] * 100.0).put(at(c)[2] * 100.0));
+                    fu.put(new JSONObject().put("p", q).put("h", f.h * 100.0));
+                }
+            }
+            JSONObject o = new JSONObject().put("ok", true).put("pts", a).put("el", el).put("fu", fu);
             if (roomHeight > 0) o.put("h", roomHeight * 100.0);
             Log.i(TAG, "klaar " + o);
             send(o);
@@ -429,19 +596,51 @@ public class ArActivity extends Activity implements GLSurfaceView.Renderer {
         }
     }
 
-    private void draw(Camera cam, List<float[]> pts, float[] aim, float[] top) {
+    private void draw(Camera cam, List<float[]> pts, float[] aim, float[] top, float[] hit, int hitWall, float[] ground) {
         float[] v = new float[16], p = new float[16], m = new float[16];
         cam.getViewMatrix(v, 0);
         cam.getProjectionMatrix(p, 0, .05f, 50);
         Matrix.multiplyMM(m, 0, p, 0, v, 0);
         List<float[]> scr = new ArrayList<>();
         for (float[] q : pts) scr.add(project(m, q));
+        float y = pts.isEmpty() ? 0 : pts.get(0)[1];
         float[] base = null, high = null;
         if (top != null) {
             high = project(m, top);
-            base = project(m, new float[]{top[0], pts.get(0)[1], top[2]});
+            base = project(m, new float[]{top[0], y, top[2]});
         }
+        List<float[][]> shapes = new ArrayList<>();
+        int n = pts.size();
+        if (aim == null && n > 2) shapes.add(new float[][]{scr.get(n - 1), scr.get(0)});
+        for (Object x : made) {
+            if (x instanceof OnWall) {
+                OnWall e = (OnWall) x;
+                shapes.add(box(m, pts, e.w, e.t0, e.z0, e.t1, e.z1));
+            } else shapes.add(ground(m, (Furniture) x, null, y));
+        }
+        if (hit != null && first != null) shapes.add(box(m, pts, first.w, first.t0, first.z0, hit[1], hit[2]));
+        else if (hit != null) shapes.add(box(m, pts, hitWall, hit[1], hit[2], hit[1], hit[2]));
+        if (part != null) shapes.add(ground(m, part, part.a.size() < 3 ? ground : null, y));
+        over.shapes(shapes);
         over.set(scr, base, high, aim != null);
+    }
+
+    private float[][] box(float[] m, List<float[]> pts, int w, float t0, float z0, float t1, float z1) {
+        float[] a = pts.get(w % pts.size()), b = pts.get((w + 1) % pts.size());
+        float len = Math.max(.01f, flat(a, b)), ux = (b[0] - a[0]) / len, uz = (b[2] - a[2]) / len;
+        float[][] c = {{t0, z0}, {t1, z0}, {t1, z1}, {t0, z1}};
+        if (Math.abs(t0 - t1) < .001f && Math.abs(z0 - z1) < .001f)
+            return new float[][]{project(m, new float[]{a[0] + ux * t0, a[1] + z0, a[2] + uz * t0})};
+        float[][] r = new float[4][];
+        for (int i = 0; i < 4; i++) r[i] = project(m, new float[]{a[0] + ux * c[i][0], a[1] + c[i][1], a[2] + uz * c[i][0]});
+        return r;
+    }
+
+    private float[][] ground(float[] m, Furniture f, float[] aim, float y) {
+        List<float[]> q = new ArrayList<>();
+        for (Anchor a : f.a) q.add(project(m, new float[]{at(a)[0], y, at(a)[2]}));
+        if (aim != null) q.add(project(m, aim));
+        return q.toArray(new float[0][]);
     }
 
     private float[] project(float[] m, float[] q) {
