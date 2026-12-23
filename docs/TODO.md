@@ -17,6 +17,25 @@
 - [ ] 356. Schoenenkast, kapstok en wasmand
 - [ ] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
+- [ ] 373. Controleplan op je telefoon: maten afvinken zonder papier
+- [ ] 374. Gemeten maat invullen en je plan past zich meteen aan
+- [ ] 377. Bron bij elke maat: rolmeter, foto, camera of schatting
+- [ ] 382. Camera bijstellen met één muur die je zelf gemeten hebt
+- [ ] 383. Ramen en deuren aanwijzen met de camera
+- [ ] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
+- [ ] 385. Meubels opmeten met drie punten
+- [ ] 387. Stijlen van een raam overtrekken op de foto
+- [ ] 390. Snel vastleggen: nu foto's en notities, later uitwerken
+- [ ] 391. Gemini je indeling laten nakijken en verbeterpunten laten geven
+- [ ] 395. Tweede ronde foto's: alleen aanvullen wat nog ontbreekt
+- [ ] 396. Meubels laten zoeken voor een lege plek, binnen je budget
+- [ ] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
+- [ ] 399. Waarschuwing bij onlogische maten na een import
+- [ ] 411. Plissé, rolgordijn of hor per glasvak, met de juiste maat
+- [ ] 412. Raamfolie: hoeveel heb je nodig?
+- [ ] 413. Hoe ver gaat het raam open met planten op de vensterbank?
+- [ ] 419. Uitsparing in de kastrug voor een stopcontact, met zaagmaten
+- [ ] 424. Huisfiche: alle kamers in één PDF
 
 ## Andere voorstellen (niet gekozen)
 
@@ -449,42 +468,25 @@
 
 ### Ter plaatse meten
 
-- [ ] 373. Controleplan op je telefoon: maten afvinken zonder papier
-- [ ] 374. Gemeten maat invullen en je plan past zich meteen aan
 - [ ] 375. Afwijkingenlijst: alles wat meer dan 1 cm verschilt
 - [ ] 376. Foto toevoegen bij een maat die niet klopt
-- [ ] 377. Bron bij elke maat: rolmeter, foto, camera of schatting
 - [ ] 378. Bezoeklijst: alleen wat je nog moet nameten
 - [ ] 379. Maten laten voorlezen, met je handen vrij
 - [ ] 380. Kamer op slot, zodat je niets per ongeluk verschuift
 - [ ] 381. Echte hoeken berekenen uit je schuine maten
 
-### Meten met de camera
-
-- [ ] 382. Camera bijstellen met één muur die je zelf gemeten hebt
-- [ ] 383. Ramen en deuren aanwijzen met de camera
-- [ ] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
-- [ ] 385. Meubels opmeten met drie punten
-
 ### Foto's
 
 - [ ] 386. Op een rechtgetrokken foto de afstand tussen twee punten meten
-- [ ] 387. Stijlen van een raam overtrekken op de foto
 - [ ] 388. Twee foto's van een lange muur aan elkaar zetten
 - [ ] 389. Muurfoto's mee afdrukken op het controleplan
-- [ ] 390. Snel vastleggen: nu foto's en notities, later uitwerken
 
 ### Met hulp van AI
 
-- [ ] 391. Gemini je indeling laten nakijken en verbeterpunten laten geven
 - [ ] 392. Drie nieuwe indelingen laten maken, elk als kopie
 - [ ] 393. Eén meubel toevoegen uit een foto
 - [ ] 394. Eén muur laten lezen en toevoegen aan een bestaande kamer
-- [ ] 395. Tweede ronde foto's: alleen aanvullen wat nog ontbreekt
-- [ ] 396. Meubels laten zoeken voor een lege plek, binnen je budget
 - [ ] 397. Kassaticket fotograferen en in je kostenraming zetten
-- [ ] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
-- [ ] 399. Waarschuwing bij onlogische maten na een import
 
 ### In de winkel
 
@@ -505,9 +507,6 @@
 
 ### Ramen en deuren
 
-- [ ] 411. Plissé, rolgordijn of hor per glasvak, met de juiste maat
-- [ ] 412. Raamfolie: hoeveel heb je nodig?
-- [ ] 413. Hoe ver gaat het raam open met planten op de vensterbank?
 - [ ] 414. Nieuwe vloer: hoeveel moet er van de deur af?
 - [ ] 415. Hoogte van je plafond na een nieuwe vloeropbouw
 
@@ -516,7 +515,6 @@
 - [ ] 416. Welk stopcontact hangt aan welke zekering?
 - [ ] 417. Stroomplan op één blad voor de elektricien
 - [ ] 418. Alle schakelaars of stopcontacten op dezelfde hoogte zetten
-- [ ] 419. Uitsparing in de kastrug voor een stopcontact, met zaagmaten
 
 ### Uitvoeren
 
@@ -527,7 +525,6 @@
 ### Overzicht
 
 - [ ] 423. Zoeken in alle kamers: waar staat dat meubel?
-- [ ] 424. Huisfiche: alle kamers in één PDF
 - [ ] 425. Kamer als sjabloon gebruiken voor een gelijke kamer
 - [ ] 426. Onderhoud: lamptype, batterijen en filters per plek
 - [ ] 427. Meubel verhuizen naar een andere kamer, met controle of het past
