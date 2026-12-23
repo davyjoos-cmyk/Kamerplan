@@ -14,7 +14,7 @@ jobs:
         with: { node-version: 22 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-      - run: python3 tools/build_www.py && gradle -p android --no-daemon :app:assembleDebug && ls -l android/app/build/outputs/apk/debug
+      - run: sudo apt-get install -y imagemagick >/dev/null 2>&1; python3 tools/build_www.py && gradle -p android --no-daemon :app:assembleDebug && ls -l android/app/build/outputs/apk/debug
       - run: |
           curl -s https://api.github.com/repos/google-ar/arcore-android-sdk/releases/latest | grep browser_download_url || true
           curl -fL -o ar.apk https://github.com/google-ar/arcore-android-sdk/releases/download/1.58.0/Google_Play_Services_for_AR_1.58.0_x86_for_emulator.apk
