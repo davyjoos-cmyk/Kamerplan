@@ -9,7 +9,10 @@ adb forward tcp:9222 "localabstract:webview_devtools_remote_$(adb shell pidof be
 foto() { adb exec-out screencap -p > shots/$1.png; echo "FOTO $1 $(convert shots/$1.png -resize 300 -quality 55 jpg:- | base64 -w0)"; }
 adb logcat -c; node tools/smoke.mjs ar; sleep 10
 foto start
-for m in "$ANDROID_HOME"/emulator/resources/macros/*; do echo "macro $m"; adb emu automation play "$m"; sleep 12; foto "$(basename "$m")"; done
-echo "--- logboek"; adb logcat -d | grep -iE "arcore|tango|KamerAR|native  |third_party" | grep -viE "chatty" | head -150 | cut -c1-260; echo "--- einde"
+M="$ANDROID_HOME/emulator/resources/macros"; W=$(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1); echo "scherm $W"
+adb emu automation play "$M/Track_horizontal_plane"; for i in 1 2 3 4 5; do sleep 4; foto vlak$i; done
+adb emu automation play "$M/Walk_to_image_room"; for i in 1 2 3 4 5; do adb shell input tap 540 2010; sleep 3; foto loop$i; done
+adb shell input tap 540 2190; sleep 2; foto hoogte; adb shell input tap 540 2190; sleep 1; adb shell input tap 880 2190; sleep 4; foto klaar; node tools/smoke.mjs arklaar
+echo "--- logboek"; adb logcat -d | grep -iE "KamerAR| E native" | grep -viE "chatty" | head -90 | cut -c1-260; echo "--- einde"
 adb logcat -d | grep -iE "KamerAR|AndroidRuntime|third_party/arcore.*(ERROR|FATAL)" | tail -60
 adb shell dumpsys activity activities | grep -m1 -i ResumedActivity
