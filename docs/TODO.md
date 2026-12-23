@@ -529,6 +529,91 @@
 - [ ] 426. Onderhoud: lamptype, batterijen en filters per plek
 - [ ] 427. Meubel verhuizen naar een andere kamer, met controle of het past
 
+## Voorstellen 428 tot 477 (nog te kiezen)
+
+### Werken in huis
+
+- [ ] 428. Fiche per vakman: de schilder ziet alleen zijn muren, de loodgieter alleen de leidingen
+- [ ] 429. Fotologboek van de werken, vastgeprikt op je plan
+- [ ] 430. Gebreken aanduiden na de werken, met foto en status
+- [ ] 431. Droogtijden: wanneer mag je schilderen en de meubels terugzetten?
+- [ ] 432. Afdekken: hoeveel folie en schilderstape heb je nodig?
+- [ ] 433. Primer en plamuur mee in de materiaalberekening
+- [ ] 434. Gereedschapslijst per klus
+
+### Muren
+
+- [ ] 435. Muurtype per muur, zoals baksteen, gips of beton, en wat eraan mag hangen
+- [ ] 436. Buitenmuren aanduiden, als basis voor vocht en warmte
+- [ ] 437. Akoestische panelen: hoeveel en waar?
+- [ ] 438. Fotobehang op maat, met snijlijnen per baan
+
+### Meubels
+
+- [ ] 439. Eigen meubel samenstellen uit planken en blokken
+- [ ] 440. Oud meubel een nieuwe kleur geven, met de nodige verf
+- [ ] 441. Andere poten of grepen proberen, met de nieuwe hoogte
+- [ ] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
+- [ ] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
+- [ ] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
+
+### Ramen en deuren
+
+- [ ] 445. Bestelfiche voor nieuw glas, met maat en dikte per vak
+- [ ] 446. Tochtstrips: hoeveel meter per raam en deur?
+- [ ] 447. Klinkhoogte en kinderslot per raam
+- [ ] 448. Eigen foto als uitzicht achter het raam
+
+### Gezond en comfortabel
+
+- [ ] 449. Bureau en stoel op de juiste hoogte voor jouw lengte
+- [ ] 450. Genoeg verse lucht voor het aantal slapers
+- [ ] 451. Ochtendzon: wanneer valt ze op je kussen?
+- [ ] 452. Brandblusser en branddeken: goede plek
+
+### Beslissen
+
+- [ ] 453. Beste indeling zonder iets te kopen
+- [ ] 454. Welke aanpassing levert het meeste op per euro?
+- [ ] 455. Elke huisgenoot geeft drie wensen, de app toont wat botst
+- [ ] 456. Huurdersstand: alleen oplossingen zonder boren
+- [ ] 457. Verkoopstand: kamer klaarzetten voor mooie verkoopfoto's
+
+### In 3D
+
+- [ ] 458. Rondlopen met een joystick op het scherm
+- [ ] 459. Persoon op ware grootte in de kamer zetten
+- [ ] 460. Kijken met een eenvoudige VR-bril
+- [ ] 461. Eigen stof, vloer of behang als foto op een oppervlak
+- [ ] 462. 3D-bestand bewaren om te openen in Blender
+
+### Slim huis en toestellen
+
+- [ ] 463. Live temperatuur en lampen uit Home Assistant op je plattegrond
+- [ ] 464. Verboden zones tekenen voor je stofzuigrobot
+- [ ] 465. Maten aflezen op je smartwatch
+- [ ] 466. NFC-tag bij de deur die meteen de juiste kamer opent
+
+### Printen
+
+- [ ] 467. Etiketten met nummers voor meubels en stopcontacten
+- [ ] 468. Controleplan op A3 of met grote letters
+- [ ] 469. 3D-print: mal van een scheve hoek, om planken juist af te zagen
+- [ ] 470. 3D-print: afdekplaat op maat van je stopcontacten
+
+### Gegevens
+
+- [ ] 471. Muurfoto's meenemen in je back-up
+- [ ] 472. Back-up testen: kan hij echt teruggezet worden?
+- [ ] 473. Kamer doorgeven met een QR-code, zonder internet
+- [ ] 474. PDF-plan van een architect op schaal inladen
+
+### Handig in de app
+
+- [ ] 475. Zoekveld voor functies: typ wat je wilt doen
+- [ ] 476. Eenvoudige stand: verberg knoppen die je nooit gebruikt
+- [ ] 477. Probleem melden met één tik, met schermbeeld erbij
+
 ## Klaar (22 december 2026)
 
 - [x] 347. Kamer omzetten naar een realistische foto: beeld en opdracht delen met een AI-app
