@@ -1,0 +1,32 @@
+name: Camerameting proberen
+on:
+  push:
+    branches: [ar]
+jobs:
+  ar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.7' }
+      - run: python3 tools/build_www.py && gradle -p android --no-daemon :app:assembleDebug && ls -l android/app/build/outputs/apk/debug
+      - run: curl -fL -o ar.apk https://github.com/google-ar/arcore-android-sdk/releases/download/v1.48.0/Google_Play_Services_for_AR_1.48.0_x86_for_emulator.apk
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back virtualscene
+          script: bash tools/ar.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ar, path: shots }
