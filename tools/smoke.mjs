@@ -53,6 +53,8 @@ await click('[data-a=eye]'); await sleep(1500); ok('rondkijken', await run(`retu
 await click('[data-mode=plan]');
 for (const x of ['json', 'png']) { await click('#menu'); await click(`[data-x=${x}]`); const m = await text('#dt', /geslaagd|opgeslagen/); ok(x + ': ' + m, /geslaagd$|^Afbeelding opgeslagen$/.test(m)); await click('[data-x=ok]'); }
 await click('[data-mode=room]'); await click('[data-a=pdf]'); await click('#db button[type=submit]'); { const m = await text('#dt', /opgeslagen/); ok('pdf: ' + m, /^PDF opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await click('[data-mode=room]'); await click('[data-a=nameet]'); await click('[data-ok="w:0"]'); ok('nameten', /^1 van/.test(await text('#nmH b', /^1 van/, 5))); await run(`document.getElementById('dx').click()`);
+ok('databank voor foto\'s', await run(`return (await indexedDB.databases()).some(d=>d.name==='kamerplan')`));
 await click('[data-mode=room]'); await click('[data-a=check]'); await click('[data-x=go]'); { const m = await text('#dt', /opgeslagen/); ok('controleplan: ' + m, /^Controleplan opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await click('[data-a=sunon]'); ok('zonlicht', /Zon op/.test(await text('#suni', /Zon op/, 5))); await click('[data-a=sunoff]');
 await click('[data-mode=plan]'); await click('[data-a=help]'); ok('indelingshulp', /Voorstel 1/.test(await text('.cmp', /Voorstel 1/, 60))); await click('[data-h="0"]');
