@@ -7,6 +7,17 @@
 
 ## Te doen
 
+- [ ] 481. Waarschuwing wegklikken met "dat weet ik", en later terughalen
+- [ ] 482. Nog eens tikken kiest het meubel dat eronder ligt, zoals het tapijt onder de tafel
+- [ ] 484. Lijst van alles in de kamer: tik een naam aan en de app wijst het aan
+- [ ] 485. Proefmeting: meet een deur of een vel papier en zie hoe nauwkeurig jouw telefoon is
+- [ ] 486. Radiator, nis, schouw en vensterbank aanwijzen
+- [ ] 487. Hoek opnieuw zetten zonder alles erna te wissen
+- [ ] 489. Bij elke gemeten muur meteen een foto bewaren
+- [ ] 490. Grote kamer in delen meten en samenvoegen
+- [ ] 493. Vaste voorkeuren één keer invullen: stijl, dieren en budget gaan mee in elke opdracht
+- [ ] 497. Resultaat nakijken: echte foto naast het 3D-beeld, vanaf hetzelfde standpunt
+- [ ] 503. Ladeverdeler op maat, om in 3D te printen
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 
 ## Andere voorstellen (niet gekozen)
@@ -584,27 +595,17 @@
 - [ ] 478. Knoppen groeperen onder Indelen, Kopen en Nakijken, want er staan er te veel naast elkaar
 - [ ] 479. Startscherm per kamer: wat is klaar en wat moet nog (opmeten, indelen, kopen, uitvoeren)
 - [ ] 480. Lagen aan- en uitzetten: maten, stopcontacten, notities, looproutes
-- [ ] 481. Waarschuwing wegklikken met "dat weet ik", en later terughalen
-- [ ] 482. Nog eens tikken kiest het meubel dat eronder ligt, zoals het tapijt onder de tafel
 - [ ] 483. Breedte en diepte aanpassen door aan de rand van een meubel te slepen
-- [ ] 484. Lijst van alles in de kamer: tik een naam aan en de app wijst het aan
 
 ### Meten met de camera
-- [ ] 485. Proefmeting: meet een deur of een vel papier en zie hoe nauwkeurig jouw telefoon is
-- [ ] 486. Radiator, nis, schouw en vensterbank aanwijzen
-- [ ] 487. Hoek opnieuw zetten zonder alles erna te wissen
 - [ ] 488. Elke muur twee keer meten en het gemiddelde nemen
-- [ ] 489. Bij elke gemeten muur meteen een foto bewaren
-- [ ] 490. Grote kamer in delen meten en samenvoegen
 
 ### Gemini en foto's
 - [ ] 491. Antwoord vanuit Gemini rechtstreeks naar Kamerplan delen, zonder kopiëren en plakken
 - [ ] 492. Foto uit je galerij delen naar Kamerplan en meteen een muur kiezen
-- [ ] 493. Vaste voorkeuren één keer invullen: stijl, dieren en budget gaan mee in elke opdracht
 - [ ] 494. Vervolgvraag stellen bij een verbeterpunt
 - [ ] 495. Kleuradvies: drie paletten, met één tik op muur en meubels
 - [ ] 496. Kleuren uit een AI-foto terugzetten in je plan
-- [ ] 497. Resultaat nakijken: echte foto naast het 3D-beeld, vanaf hetzelfde standpunt
 - [ ] 498. Gevonden meubels bewaren en naast elkaar vergelijken op maat en prijs
 
 ### Kasten
@@ -612,7 +613,6 @@
 - [ ] 500. KALLAX met één tik liggend of staand zetten
 - [ ] 501. Ruimte tussen kast en plafond dichtmaken: maten van het paneel
 - [ ] 502. Pasplanken naast een inbouwkast: maten bij een scheve muur
-- [ ] 503. Ladeverdeler op maat, om in 3D te printen
 - [ ] 504. Kabelgat in kast of bureau: plaats en diameter op de zaagtekening
 
 ### Kosten
@@ -645,6 +645,92 @@
 - [ ] 525. Melding als Google Drive al een week niet gelukt is
 - [ ] 526. Zelftest in de app: werken camera, opslag en Drive op dit toestel?
 - [ ] 527. Alleen updates ophalen via wifi
+
+## Voorstellen 528 tot 587 (nog te kiezen)
+
+### Meten met de rolmeter
+- [ ] 528. Lange muur in stukken meten rond je meubels, de app telt op
+- [ ] 529. Raam op drie plaatsen meten en de kleinste maat gebruiken
+- [ ] 530. Vaste correctie voor de behuizing van je rolmeter
+- [ ] 531. Meetronde in de slimste volgorde, zodat je het minst heen en weer loopt
+- [ ] 532. Leidingkoof langs het plafond of in een hoek tekenen
+
+### Indelen
+- [ ] 533. Vaste set: bureau, stoel en lamp verschuiven samen
+- [ ] 534. Eigen afstand tot de muur, bijvoorbeeld altijd 5 cm
+- [ ] 535. Links en rechts gelijk: nachtkastjes en lampen spiegelen rond het bed
+- [ ] 536. Meubel met één tik naar iets toe draaien, zoals de zetel naar de tv
+- [ ] 537. Lege plek aantikken: welke meubels uit je andere kamers passen hier?
+- [ ] 538. Bureau voor links- of rechtshandigen: licht en lades aan de juiste kant
+
+### Slapen en textiel
+- [ ] 539. Juiste hoeslaken bij je matras, met de hoekhoogte
+- [ ] 540. Dekbedmaat bij je bed, met hoeveel er overhangt
+- [ ] 541. Maten van al je gordijnen, lakens en hoezen bewaren
+- [ ] 542. Logeerpartij: hoeveel luchtbedden passen er op de vloer?
+
+### Veilig
+- [ ] 543. Kast of plank boven het bed: wat kan er op je vallen?
+- [ ] 544. Scherpe hoeken langs een looproute aanduiden
+- [ ] 545. Koorden van rolgordijnen buiten bereik van kinderen en katten
+- [ ] 546. Dierenhek: past het in deze deuropening?
+
+### Zon en uitzicht
+- [ ] 547. Boom of gebouw voor het raam: hoeveel zon blijft er over?
+- [ ] 548. Zonplek: waar ligt er het langst zon op de vloer?
+- [ ] 549. Meubels en vloer die verkleuren door de zon
+
+### Kleuren en afwerking
+- [ ] 550. Verfkleur proberen op de foto van je eigen muur
+- [ ] 551. Plafond een eigen kleur geven
+- [ ] 552. Vloerplanken in de lengte of de breedte bekijken
+- [ ] 553. Behangbanen verdelen: waar vallen de naden?
+- [ ] 554. Lattenwand: aantal latten en juiste tussenafstand
+- [ ] 555. Kleurverdeling: welk deel van de kamer heeft welke kleur?
+- [ ] 556. Je eigen kleuren bewaren en overal opnieuw gebruiken
+
+### Kopen
+- [ ] 557. IKEA-lijst filteren op maat, bijvoorbeeld alles smaller dan 80 cm
+- [ ] 558. Twee modellen uit de lijst naast elkaar leggen
+- [ ] 559. Knop bij elk IKEA-meubel die de winkelpagina opzoekt
+- [ ] 560. Waarschuwing als een model niet meer verkocht wordt
+- [ ] 561. Zoekopdracht voor tweedehands kopiëren, met jouw maten erin
+- [ ] 562. Levering in je agenda zetten
+- [ ] 563. Amerikaanse maten in inch omrekenen
+
+### Klussen
+- [ ] 564. Uitsparing onderaan een kast, zodat ze over de plint tegen de muur past
+- [ ] 565. Schuine vloer: hoeveel millimeter onder elke poot?
+- [ ] 566. Plinten zagen: lengtes en verstekhoeken per muur
+- [ ] 567. Boormal voor grepen en knoppen, om te 3D-printen
+- [ ] 568. Hoeveel kokers kit en potten vulmiddel heb je nodig?
+- [ ] 569. Handleiding van een meubel bewaren als foto of PDF
+- [ ] 570. Noteren welke schroeven en sleutels bij een meubel horen
+
+### 3D-print
+- [ ] 571. Muurbeugel op maat voor een router of speaker
+- [ ] 572. Deurstopper op de hoogte van de spleet onder je deur
+- [ ] 573. Doppen op maat voor de poten van stoelen en tafels
+- [ ] 574. Schaalmodel met gaatjes voor echte ledlampjes
+- [ ] 575. Schaalmodel met losse muren die je kunt wisselen
+
+### Slim huis
+- [ ] 576. Goede plek voor de thermostaat, weg van zon en tocht
+- [ ] 577. Motor voor rolluik of gordijn: is er stroom in de buurt?
+- [ ] 578. Vaste laadplek voor telefoons, tablets en horloges
+- [ ] 579. Wat kosten toestellen in stand-by per jaar?
+
+### Bekijken en delen
+- [ ] 580. 3D-kamer als één bestand dat iedereen zonder app kan openen en draaien
+- [ ] 581. Foto van 360 graden bewaren en rondkijken in een andere app
+- [ ] 582. Filmpje van hoe je plan stap voor stap groeide
+- [ ] 583. Afdruk in zwart-wit, met patronen in plaats van kleuren
+- [ ] 584. Huisfiche: zelf kiezen welke kamers en onderdelen erin komen
+
+### App
+- [ ] 585. Raster instellen op 1, 5 of 10 cm
+- [ ] 586. App vergrendelen met je vingerafdruk
+- [ ] 587. Overzicht van wat je deze week veranderde in al je kamers
 
 ## Klaar (22 december 2026)
 
