@@ -12,9 +12,6 @@
 - [ ] 383. Ramen en deuren aanwijzen met de camera
 - [ ] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
 - [ ] 385. Meubels opmeten met drie punten
-- [ ] 458. Rondlopen met een joystick op het scherm
-- [ ] 462. 3D-bestand bewaren om te openen in Blender
-- [ ] 470. 3D-print: afdekplaat op maat van je stopcontacten
 
 ## Andere voorstellen (niet gekozen)
 
@@ -684,3 +681,6 @@
 - [x] 396. Meubels laten zoeken voor een lege plek, binnen je budget
 - [x] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
 - [x] 453. Beste indeling zonder iets te kopen
+- [x] 458. Rondlopen met een joystick op het scherm
+- [x] 462. 3D-bestand bewaren om te openen in Blender
+- [x] 470. 3D-print: afdekplaat op maat van je stopcontacten
