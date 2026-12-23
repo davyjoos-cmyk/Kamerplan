@@ -23,12 +23,14 @@ if (process.argv[2] === 'drive3') {
   let v = false; for (let i = 0; i < 30 && !v; i++) { await sleep(500); v = await run(`return JSON.parse(localStorage.getItem('kamerplan1')).rooms.some(r=>r.name==='Van toestel 2')`); }
   ok('kamer van een ander toestel overgenomen', v); await sleep(1500); ok('geen fouten ' + errors.join(' / '), !errors.length); await run(`document.getElementById('dx').click()`); ws.close(); process.exit();
 }
+if (process.argv[2] === 'ar') { await run(`KamerAr.start()`); console.log('camera gestart'); ws.close(); process.exit(); }
 if (process.argv[2] === 'ai') {
   const J = JSON.stringify({ hoogte: 250, muren: ['A', 'B', 'C', 'D'].map((l, i) => ({ letter: l, lengte: i % 2 ? 300 : 400, hoek: 'rechts' })), op_de_muur: [{ muur: 'A', soort: 'Raam', van_links: 100, breedte: 150, hoogte: 120, vanaf_vloer: 90, zeker: true }], meubels: [{ soort: 'Bed 160', naam: 'Bed', muur: 'C', van_links: 100, breedte: 160, diepte: 200, hoogte: 50, zeker: true }] });
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('#menu'); await click('[data-x=new]'); await click('[data-ob=ai]');
   ok('opdracht naar een AI-app', await run(`return !!document.querySelector('[data-x=stuur]')&&typeof KamerAndroid.sendText==='function'`));
   await run(`document.getElementById('at').value=${JSON.stringify(J)}`); await click('[data-x=kijk]'); await sleep(800); await click('[data-x=maak]'); await sleep(500);
-  ok('kamer uit foto\'s', await run(`const d=JSON.parse(localStorage.getItem('kamerplan1')),r=d.rooms.at(-1);return r.open.length===1&&r.vars[0].items.length===1&&r.h===250`));
+  await run(`kamerAr({ok:true,h:251,pts:[[0,0],[410,2],[411,300],[1,301]]})`); await click('[data-x=maak]'); await sleep(300); ok('meting met de camera overgenomen', await run(`const r=JSON.parse(localStorage.getItem('kamerplan1')).rooms.at(-1);return r.h===251&&r.pts.length===4&&!!window.KamerAr`));
+  ok('kamer uit foto\'s', await run(`const d=JSON.parse(localStorage.getItem('kamerplan1')),r=d.rooms.find(r=>r.h===250);return !!r&&r.open.length===1&&r.vars[0].items.length===1&&r.h===250`));
   await run(`document.querySelector('[data-o]')`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
 }
 if (process.argv[2] === 'foto') {

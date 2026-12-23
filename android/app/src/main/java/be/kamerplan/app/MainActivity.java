@@ -71,6 +71,7 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(new Updater(this), "KamerUpdater");
         drive = new Drive(this);
         web.addJavascriptInterface(drive, "KamerDrive");
+        web.addJavascriptInterface(new Ar(this), "KamerAr");
         web.loadUrl(START);
     }
 
@@ -107,6 +108,14 @@ public class MainActivity extends Activity {
         super.onActivityResult(code, result, data);
         if (code == Drive.CREATE || code == Drive.OPEN) {
             drive.picked(code, result == RESULT_OK && data != null ? data.getData() : null);
+            return;
+        }
+        if (code == Ar.ASK) {
+            String r = data != null ? data.getStringExtra(ArActivity.RESULT) : null;
+            if (r != null) try {
+                callPage("kamerAr", new org.json.JSONObject(r));
+            } catch (org.json.JSONException ignored) {
+            }
             return;
         }
         if (code != ASK_FILE || fileResult == null) return;

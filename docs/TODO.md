@@ -16,7 +16,7 @@
 - [ ] 355. Tv op echte schermmaat, los of aan de muur (43 tot 75 inch)
 - [ ] 356. Schoenenkast, kapstok en wasmand
 - [ ] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
-- [ ] 370. Hoeken aanwijzen met de camera (AR), testversie in de Android-app
+- [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 
 ## Andere voorstellen (niet gekozen)
 
