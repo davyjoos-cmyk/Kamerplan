@@ -12,11 +12,6 @@
 - [ ] 383. Ramen en deuren aanwijzen met de camera
 - [ ] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
 - [ ] 385. Meubels opmeten met drie punten
-- [ ] 391. Gemini je indeling laten nakijken en verbeterpunten laten geven
-- [ ] 395. Tweede ronde foto's: alleen aanvullen wat nog ontbreekt
-- [ ] 396. Meubels laten zoeken voor een lege plek, binnen je budget
-- [ ] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
-- [ ] 453. Beste indeling zonder iets te kopen
 - [ ] 458. Rondlopen met een joystick op het scherm
 - [ ] 462. 3D-bestand bewaren om te openen in Blender
 - [ ] 470. 3D-print: afdekplaat op maat van je stopcontacten
@@ -684,3 +679,8 @@
 - [x] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
 - [x] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
 - [x] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
+- [x] 391. Gemini je indeling laten nakijken en verbeterpunten laten geven
+- [x] 395. Tweede ronde foto's: alleen aanvullen wat nog ontbreekt
+- [x] 396. Meubels laten zoeken voor een lege plek, binnen je budget
+- [x] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
+- [x] 453. Beste indeling zonder iets te kopen
