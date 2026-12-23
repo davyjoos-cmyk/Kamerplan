@@ -89,7 +89,9 @@ public class MainActivity extends Activity {
         if (fileResult != null) fileResult.onReceiveValue(null);
         fileResult = cb;
         // Back-ups zijn json: niet elke bestandsapp herkent dat type, dus dan alles tonen.
-        Intent i = new Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
+        String[] want = p.getAcceptTypes();
+        boolean pics = want != null && want.length == 1 && want[0].startsWith("image/");
+        Intent i = new Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType(pics ? "image/*" : "*/*")
                 .putExtra(Intent.EXTRA_ALLOW_MULTIPLE, p.getMode() == WebChromeClient.FileChooserParams.MODE_OPEN_MULTIPLE);
         try {
             startActivityForResult(i, ASK_FILE);

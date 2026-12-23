@@ -166,6 +166,13 @@ class Files {
         send(text);
     }
 
+    /** Alleen tekst delen, bijvoorbeeld de opdracht om foto's te lezen. */
+    @JavascriptInterface
+    public void sendText(String text) {
+        Intent i = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text);
+        app.runOnUiThread(() -> app.startActivity(Intent.createChooser(i, "Stuur naar")));
+    }
+
     @JavascriptInterface
     public void share() {
         send(null);

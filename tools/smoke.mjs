@@ -23,6 +23,14 @@ if (process.argv[2] === 'drive3') {
   let v = false; for (let i = 0; i < 30 && !v; i++) { await sleep(500); v = await run(`return JSON.parse(localStorage.getItem('kamerplan1')).rooms.some(r=>r.name==='Van toestel 2')`); }
   ok('kamer van een ander toestel overgenomen', v); await sleep(1500); ok('geen fouten ' + errors.join(' / '), !errors.length); await run(`document.getElementById('dx').click()`); ws.close(); process.exit();
 }
+if (process.argv[2] === 'ai') {
+  const J = JSON.stringify({ hoogte: 250, muren: ['A', 'B', 'C', 'D'].map((l, i) => ({ letter: l, lengte: i % 2 ? 300 : 400, hoek: 'rechts' })), op_de_muur: [{ muur: 'A', soort: 'Raam', van_links: 100, breedte: 150, hoogte: 120, vanaf_vloer: 90, zeker: true }], meubels: [{ soort: 'Bed 160', naam: 'Bed', muur: 'C', van_links: 100, breedte: 160, diepte: 200, hoogte: 50, zeker: true }] });
+  await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('#menu'); await click('[data-x=new]'); await click('[data-ob=ai]');
+  ok('opdracht naar een AI-app', await run(`return !!document.querySelector('[data-x=stuur]')&&typeof KamerAndroid.sendText==='function'`));
+  await run(`document.getElementById('at').value=${JSON.stringify(J)}`); await click('[data-x=kijk]'); await sleep(800); await click('[data-x=maak]'); await sleep(500);
+  ok('kamer uit foto\'s', await run(`const d=JSON.parse(localStorage.getItem('kamerplan1')),r=d.rooms.at(-1);return r.open.length===1&&r.vars[0].items.length===1&&r.h===250`));
+  await run(`document.querySelector('[data-o]')`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
+}
 if (process.argv[2] === 'foto') {
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode="3d"]'); await sleep(4000); await click('[data-a=photo]'); await sleep(2500);
   ok('foto: standpunten en beeld', await run(`return document.querySelectorAll('[data-vw] img').length>0&&document.getElementById('fi').src.length>20000&&/realistische interieurfoto/.test(document.getElementById('fp').value)`));
@@ -48,7 +56,7 @@ await click('[data-a=sunon]'); ok('zonlicht', /Zon op/.test(await text('#suni', 
 await click('[data-mode=plan]'); await click('[data-a=help]'); ok('indelingshulp', /Voorstel 1/.test(await text('.cmp', /Voorstel 1/, 60))); await click('[data-h="0"]');
 await click('[data-mode=house]'); await sleep(500); ok('huisplan', await run(`return document.querySelectorAll('#plan [data-h]').length===1`)); await click('[data-mode=plan]');
 await click('[data-a=add]'); await run(`[...document.querySelectorAll('#db [data-t]')].find(b=>b.textContent==='IKEA').click()`); await click('[data-g=Hanglampen]'); await click('.ik button'); ok('IKEA-lamp uit de lijst', /SINNERLIG/.test(await text('#panel h2', /SINNERLIG/, 5)));
-await click('[data-mode=room]'); await click('[data-wall="0"]'); await click('[data-a=front]'); await click('[data-tool=schouw]'); await sleep(400);
+await click('[data-mode=room]'); await click('[data-wall="0"]'); await click('[data-a=front]'); await run(`const e=document.getElementById('ftl');e.value='schouw';e.dispatchEvent(new Event('change'))`); await sleep(400);
 await run(`const s=document.getElementById('fsv'),b=s.getBoundingClientRect(),f=(t,x,y)=>s.dispatchEvent(new PointerEvent(t,{pointerId:1,bubbles:true,clientX:b.left+b.width*x,clientY:b.top+b.height*y}));s.setPointerCapture=()=>{};f('pointerdown',.3,.9);f('pointermove',.5,.4);f('pointermove',.6,.2);f('pointerup',.6,.2)`);
 ok('schouw getekend', /Schouw/.test(await text('#ff h2', /Schouw/, 5))); await click('[data-x=fok]');
 await click('[data-mode="3d"]'); await sleep(3000); await run(`const b=document.querySelector('[data-a=oall]');if(!b)throw Error('knop Kasten openen ontbreekt');b.click()`); await sleep(1200); ok('kasten open in 3D', /sluiten/.test(await text('[data-a=oall]', /sluiten/, 5)));

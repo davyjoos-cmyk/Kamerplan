@@ -43,6 +43,9 @@ adb shell dumpsys activity activities | grep -iE "ResumedActivity" | tee shots/d
 grep -qiE "chooser|resolver|intentresolver" shots/deel.txt || { echo "FOUT: het deelvenster ging niet open"; R=1; }
 adb shell ls /sdcard/Download/Kamerplan | grep -q 'voor-foto' || { echo "FOUT: beeld voor de foto niet bewaard"; R=1; }
 adb shell input keyevent KEYCODE_BACK; sleep 2
+echo "Kamer uit foto's:"
+node tools/smoke.mjs ai || R=1
+sleep 1; adb exec-out screencap -p > shots/7-kamer.png
 # Bij de allereerste build is er nog geen release om naar bij te werken.
 if curl -sI "https://github.com/${GITHUB_REPOSITORY:-davyjoos-cmyk/Kamerplan}/releases/latest" | grep -qi '^location:.*/tag/v1\.0\.'; then
   echo "Updateknop:"

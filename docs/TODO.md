@@ -16,6 +16,7 @@
 - [ ] 355. Tv op echte schermmaat, los of aan de muur (43 tot 75 inch)
 - [ ] 356. Schoenenkast, kapstok en wasmand
 - [ ] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
+- [ ] 370. Hoeken aanwijzen met de camera (AR), testversie in de Android-app
 
 ## Andere voorstellen (niet gekozen)
 
@@ -438,6 +439,11 @@
 - [ ] 359. Staande lampen en tafellampen van IKEA
 - [ ] 360. Verf, laminaat en plinten van een echte winkel, in plaats van ruwe schattingen
 - [ ] 361. Ledstrips en slimme lampen, met lengte en voeding
+- [ ] 365. Blad A4 als maatstok (zit deels in 364)
+- [ ] 366. Foto als behang in 3D
+- [ ] 368. Foto's rechtstreeks in de app laten lezen, met eigen API-sleutel
+- [ ] 369. Meubels herkennen op foto's
+- [ ] 371. Scan uit een 3D-scanapp inladen
 
 ## Klaar (22 december 2026)
 
@@ -505,3 +511,6 @@
 - [x] 348. Kostenraming met vinkjes: wat voer ik echt door, wat kost het, wat is betaald en past het in mijn budget?
 - [x] 362. Meer keuzes voor de AI-foto: formaat, lens, kijkhoogte, licht, stijl, aankleding, uitzicht, dieren en bijsturen
 - [x] 363. Controleplan: genummerde plattegrond, elke muur van voren met hoogtes, lampen en meubels, met vak voor de gemeten maat
+- [x] 364. Muur per foto: rechttrekken, en daarop ramen, stopcontacten en schakelaars aanduiden
+- [x] 367. Kamer uit foto's: opdracht voor Gemini, antwoord plakken, nakijken en kamer maken
+- [x] 372. Stijlen van ramen en deuren, met glasmaat en vrije doorgang
