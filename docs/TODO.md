@@ -578,6 +578,74 @@
 - [ ] 476. Eenvoudige stand: verberg knoppen die je nooit gebruikt
 - [ ] 477. Probleem melden met één tik, met schermbeeld erbij
 
+## Voorstellen 478 tot 527 (nog te kiezen)
+
+### Overzicht en bediening
+- [ ] 478. Knoppen groeperen onder Indelen, Kopen en Nakijken, want er staan er te veel naast elkaar
+- [ ] 479. Startscherm per kamer: wat is klaar en wat moet nog (opmeten, indelen, kopen, uitvoeren)
+- [ ] 480. Lagen aan- en uitzetten: maten, stopcontacten, notities, looproutes
+- [ ] 481. Waarschuwing wegklikken met "dat weet ik", en later terughalen
+- [ ] 482. Nog eens tikken kiest het meubel dat eronder ligt, zoals het tapijt onder de tafel
+- [ ] 483. Breedte en diepte aanpassen door aan de rand van een meubel te slepen
+- [ ] 484. Lijst van alles in de kamer: tik een naam aan en de app wijst het aan
+
+### Meten met de camera
+- [ ] 485. Proefmeting: meet een deur of een vel papier en zie hoe nauwkeurig jouw telefoon is
+- [ ] 486. Radiator, nis, schouw en vensterbank aanwijzen
+- [ ] 487. Hoek opnieuw zetten zonder alles erna te wissen
+- [ ] 488. Elke muur twee keer meten en het gemiddelde nemen
+- [ ] 489. Bij elke gemeten muur meteen een foto bewaren
+- [ ] 490. Grote kamer in delen meten en samenvoegen
+
+### Gemini en foto's
+- [ ] 491. Antwoord vanuit Gemini rechtstreeks naar Kamerplan delen, zonder kopiëren en plakken
+- [ ] 492. Foto uit je galerij delen naar Kamerplan en meteen een muur kiezen
+- [ ] 493. Vaste voorkeuren één keer invullen: stijl, dieren en budget gaan mee in elke opdracht
+- [ ] 494. Vervolgvraag stellen bij een verbeterpunt
+- [ ] 495. Kleuradvies: drie paletten, met één tik op muur en meubels
+- [ ] 496. Kleuren uit een AI-foto terugzetten in je plan
+- [ ] 497. Resultaat nakijken: echte foto naast het 3D-beeld, vanaf hetzelfde standpunt
+- [ ] 498. Gevonden meubels bewaren en naast elkaar vergelijken op maat en prijs
+
+### Kasten
+- [ ] 499. Deuren kiezen per PAX-deel, met prijs
+- [ ] 500. KALLAX met één tik liggend of staand zetten
+- [ ] 501. Ruimte tussen kast en plafond dichtmaken: maten van het paneel
+- [ ] 502. Pasplanken naast een inbouwkast: maten bij een scheve muur
+- [ ] 503. Ladeverdeler op maat, om in 3D te printen
+- [ ] 504. Kabelgat in kast of bureau: plaats en diameter op de zaagtekening
+
+### Kosten
+- [ ] 505. Alle eenheidsprijzen op één scherm, om ze in één keer bij te werken
+- [ ] 506. Laagste en hoogste schatting in plaats van één bedrag
+- [ ] 507. Btw-tarief per post kiezen
+- [ ] 508. Raming naast wat je echt betaalde: waar zat het verschil?
+- [ ] 509. Levertijd per post: welke bestelling houdt de rest op?
+- [ ] 510. Wat schrap je eerst als je boven je budget zit?
+
+### 3D
+- [ ] 511. Tijdens het lopen tonen hoe breed de doorgang is
+- [ ] 512. Door een deur naar de volgende kamer lopen
+- [ ] 513. Indeling A verschuift voor je ogen naar indeling B
+- [ ] 514. Zithoogte: kijken vanuit de zetel, het bed of de bureaustoel
+- [ ] 515. Lichtsterkte van elke lamp dimmen in 3D
+- [ ] 516. Een muur een andere kleur geven door hem in 3D aan te tikken
+
+### 3D-print
+- [ ] 517. Klein proefstuk eerst: controleer de passing voor je het hele stuk print
+- [ ] 518. Afdekplaat met tekst of symbool erop
+- [ ] 519. Rozet om een buis of kabel netjes af te werken
+- [ ] 520. Hoekstukjes om vier planken tot een legbak te bouwen
+
+### Back-up en toestel
+- [ ] 521. Back-up met een wachtwoord
+- [ ] 522. Tonen hoeveel plaats foto's innemen, en ze verkleinen
+- [ ] 523. Foto's ook gelijk houden tussen telefoon en webversie
+- [ ] 524. Uit een back-up maar één kamer of indeling terugzetten
+- [ ] 525. Melding als Google Drive al een week niet gelukt is
+- [ ] 526. Zelftest in de app: werken camera, opslag en Drive op dit toestel?
+- [ ] 527. Alleen updates ophalen via wifi
+
 ## Klaar (22 december 2026)
 
 - [x] 347. Kamer omzetten naar een realistische foto: beeld en opdracht delen met een AI-app
