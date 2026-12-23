@@ -21,15 +21,10 @@
 - [ ] 383. Ramen en deuren aanwijzen met de camera
 - [ ] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
 - [ ] 385. Meubels opmeten met drie punten
-- [ ] 387. Stijlen van een raam overtrekken op de foto
 - [ ] 391. Gemini je indeling laten nakijken en verbeterpunten laten geven
 - [ ] 395. Tweede ronde foto's: alleen aanvullen wat nog ontbreekt
 - [ ] 396. Meubels laten zoeken voor een lege plek, binnen je budget
 - [ ] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
-- [ ] 411. Plissé, rolgordijn of hor per glasvak, met de juiste maat
-- [ ] 412. Raamfolie: hoeveel heb je nodig?
-- [ ] 413. Hoe ver gaat het raam open met planten op de vensterbank?
-- [ ] 419. Uitsparing in de kastrug voor een stopcontact, met zaagmaten
 - [ ] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
 - [ ] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
 - [ ] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
@@ -684,3 +679,8 @@
 - [x] 399. Waarschuwing bij onlogische maten na een import
 - [x] 424. Huisfiche: alle kamers in één PDF
 - [x] 390. Snel vastleggen: nu foto's en notities, later uitwerken
+- [x] 387. Stijlen van een raam overtrekken op de foto
+- [x] 411. Plissé, rolgordijn of hor per glasvak, met de juiste maat
+- [x] 412. Raamfolie: hoeveel heb je nodig?
+- [x] 413. Hoe ver gaat het raam open met planten op de vensterbank?
+- [x] 419. Uitsparing in de kastrug voor een stopcontact, met zaagmaten
