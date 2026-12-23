@@ -70,7 +70,7 @@ await click('[data-mode=plan]'); await run(`document.querySelector('[data-a=none
 await click('[data-mode=plan]'); await click('[data-a=own]'); ok('beste zonder kopen', /Nu:|vrije loopvloer/.test(await text('#db', /vrije loopvloer/, 90))); await run(`document.getElementById('dx').click()`);
 await click('[data-a=review]'); ok('laten nakijken', /Vraag het aan de AI/.test(await text('#db', /Vraag het/, 5))); await run(`document.getElementById('dx').click()`);
 await click('[data-mode="3d"]'); await sleep(2500); await click('[data-a=glb]'); await click('[data-x=glb]'); { const m = await text('#dt', /opgeslagen/, 40); ok('Blender: ' + m, /^3D-bestand opgeslagen$/.test(m)); } await click('[data-x=ok]');
-await click('[data-a=eye]'); await sleep(800); ok('joystick', await run(`const j=document.getElementById('joy');return !j.hidden&&j.getBoundingClientRect().width>100`)); await click('[data-a=eyeoff]');
+await run(`document.querySelector('[data-a=eye]')?.click()`); await sleep(800); ok('joystick', await run(`const j=document.getElementById('joy');return !j.hidden&&j.getBoundingClientRect().width>100`)); await click('[data-a=eyeoff]');
 await run(`kamerAr({ok:true,h:251,pts:[[0,0],[410,2],[411,300],[1,301]],el:[{k:'win',w:0,t0:100,t1:220,z0:90,z1:210},{k:'sock',w:1,t0:50,t1:50,z0:30,z1:30}],fu:[{p:[[100,240],[200,240],[100,299]],h:75}]})`); await click('[data-x=maak]'); await sleep(400); ok('ramen en meubels met de camera', await run(`const r=JSON.parse(localStorage.getItem('kamerplan1')).rooms.at(-1);return r.open.length===2&&r.vars[0].items.length===1`));
 await run(`document.dispatchEvent(new Event('visibilitychange'))`);
 await click('#menu');
