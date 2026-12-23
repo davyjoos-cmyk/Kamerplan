@@ -504,3 +504,4 @@
 
 - [x] 348. Kostenraming met vinkjes: wat voer ik echt door, wat kost het, wat is betaald en past het in mijn budget?
 - [x] 362. Meer keuzes voor de AI-foto: formaat, lens, kijkhoogte, licht, stijl, aankleding, uitzicht, dieren en bijsturen
+- [x] 363. Controleplan: genummerde plattegrond, elke muur van voren met hoogtes, lampen en meubels, met vak voor de gemeten maat
