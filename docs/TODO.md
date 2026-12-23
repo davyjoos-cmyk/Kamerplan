@@ -43,6 +43,7 @@
 - [ ] 458. Rondlopen met een joystick op het scherm
 - [ ] 462. 3D-bestand bewaren om te openen in Blender
 - [ ] 470. 3D-print: afdekplaat op maat van je stopcontacten
+- [ ] 471. Muurfoto's meenemen in je back-up
 
 ## Andere voorstellen (niet gekozen)
 
@@ -603,7 +604,6 @@
 
 ### Gegevens
 
-- [ ] 471. Muurfoto's meenemen in je back-up
 - [ ] 472. Back-up testen: kan hij echt teruggezet worden?
 - [ ] 473. Kamer doorgeven met een QR-code, zonder internet
 - [ ] 474. PDF-plan van een architect op schaal inladen
