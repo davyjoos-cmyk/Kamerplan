@@ -7,15 +7,6 @@
 
 ## Te doen
 
-- [ ] 349. Matrassen en lattenbodems, met prijs en keuze per bed
-- [ ] 350. Meer IKEA-stoelen en bureaustoelen
-- [ ] 351. PAX-binnenwerk: lades, roedes en planken, met prijs
-- [ ] 352. Inzetten voor KALLAX en BESTÅ: deuren, lades en manden
-- [ ] 353. IKEA-tapijten en -gordijnen in vaste maten, met prijs
-- [ ] 354. STORKLINTA-bedden en -nachtkastjes
-- [ ] 355. Tv op echte schermmaat, los of aan de muur (43 tot 75 inch)
-- [ ] 356. Schoenenkast, kapstok en wasmand
-- [ ] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 - [ ] 382. Camera bijstellen met één muur die je zelf gemeten hebt
 - [ ] 383. Ramen en deuren aanwijzen met de camera
@@ -25,9 +16,6 @@
 - [ ] 395. Tweede ronde foto's: alleen aanvullen wat nog ontbreekt
 - [ ] 396. Meubels laten zoeken voor een lege plek, binnen je budget
 - [ ] 398. AI-foto bewaren bij de indeling en naast de 3D-versie leggen
-- [ ] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
-- [ ] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
-- [ ] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
 - [ ] 453. Beste indeling zonder iets te kopen
 - [ ] 458. Rondlopen met een joystick op het scherm
 - [ ] 462. 3D-bestand bewaren om te openen in Blender
@@ -684,3 +672,15 @@
 - [x] 412. Raamfolie: hoeveel heb je nodig?
 - [x] 413. Hoe ver gaat het raam open met planten op de vensterbank?
 - [x] 419. Uitsparing in de kastrug voor een stopcontact, met zaagmaten
+- [x] 349. Matrassen en lattenbodems, met prijs en keuze per bed
+- [x] 350. Meer IKEA-stoelen en bureaustoelen
+- [x] 351. PAX-binnenwerk: lades, roedes en planken, met prijs
+- [x] 352. Inzetten voor KALLAX en BESTÅ: deuren, lades en manden
+- [x] 353. IKEA-tapijten en -gordijnen in vaste maten, met prijs
+- [x] 354. STORKLINTA-bedden en -nachtkastjes
+- [x] 355. Tv op echte schermmaat, los of aan de muur (43 tot 75 inch)
+- [x] 356. Schoenenkast, kapstok en wasmand
+- [x] 357. IKEA-wandplanken zoals LACK, en een ladder- of stellingkast
+- [x] 442. Montageruimte: is er vloer genoeg om de kast in elkaar te zetten?
+- [x] 443. Meubel op wieltjes: parkeerplek en gebruiksplek
+- [x] 444. Tijdelijke dingen: droogrek, strijkplank of ladder opengeklapt
