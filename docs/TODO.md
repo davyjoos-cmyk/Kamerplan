@@ -442,7 +442,7 @@
 - [ ] 365. Blad A4 als maatstok (zit deels in 364)
 - [ ] 366. Foto als behang in 3D
 - [ ] 368. Foto's rechtstreeks in de app laten lezen, met eigen API-sleutel
-- [ ] 369. Meubels herkennen op foto's
+
 - [ ] 371. Scan uit een 3D-scanapp inladen
 
 ## Klaar (22 december 2026)
@@ -514,3 +514,4 @@
 - [x] 364. Muur per foto: rechttrekken, en daarop ramen, stopcontacten en schakelaars aanduiden
 - [x] 367. Kamer uit foto's: opdracht voor Gemini, antwoord plakken, nakijken en kamer maken
 - [x] 372. Stijlen van ramen en deuren, met glasmaat en vrije doorgang
+- [x] 369. Meubels herkennen op foto's: de AI herkent zelf merk en model, van elke winkel
