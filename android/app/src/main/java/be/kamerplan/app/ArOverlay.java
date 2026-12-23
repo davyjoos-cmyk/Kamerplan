@@ -14,6 +14,7 @@ class ArOverlay extends View {
     private volatile List<float[]> pts;
     private volatile float[] base, high;
     private volatile boolean aim;
+    private volatile List<float[][]> shapes;
 
     ArOverlay(Context c) {
         super(c);
@@ -26,6 +27,11 @@ class ArOverlay extends View {
         text.setTextSize(14 * d);
         text.setTextAlign(Paint.Align.CENTER);
         text.setFakeBoldText(true);
+    }
+
+    /** Vormen op de muren en meubels: elk een rij schermpunten, de laatste sluit aan op de eerste. */
+    void shapes(List<float[][]> s) {
+        shapes = s;
     }
 
     void set(List<float[]> pts, float[] base, float[] high, boolean aim) {
@@ -45,6 +51,14 @@ class ArOverlay extends View {
     @Override
     protected void onDraw(Canvas c) {
         float x = getWidth() / 2f, y = getHeight() / 2f, r = 16 * d;
+        List<float[][]> v = shapes;
+        if (v != null) for (float[][] q : v)
+            if (q.length == 1) {
+                if (q[0] != null) {
+                    c.drawCircle(q[0][0], q[0][1], 9 * d, dark);
+                    c.drawCircle(q[0][0], q[0][1], 6 * d, line);
+                }
+            } else for (int i = 0; i < q.length; i++) line(c, q[i], q[(i + 1) % q.length]);
         List<float[]> p = pts;
         if (p != null) {
             for (int i = 0; i + 1 < p.size(); i++) line(c, p.get(i), p.get(i + 1));

@@ -8,10 +8,6 @@
 ## Te doen
 
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
-- [ ] 382. Camera bijstellen met één muur die je zelf gemeten hebt
-- [ ] 383. Ramen en deuren aanwijzen met de camera
-- [ ] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
-- [ ] 385. Meubels opmeten met drie punten
 
 ## Andere voorstellen (niet gekozen)
 
@@ -684,3 +680,7 @@
 - [x] 458. Rondlopen met een joystick op het scherm
 - [x] 462. 3D-bestand bewaren om te openen in Blender
 - [x] 470. 3D-print: afdekplaat op maat van je stopcontacten
+- [x] 382. Camera bijstellen met één muur die je zelf gemeten hebt
+- [x] 383. Ramen en deuren aanwijzen met de camera
+- [x] 384. Stopcontacten en schakelaars aanwijzen, met hun hoogte
+- [x] 385. Meubels opmeten met drie punten
