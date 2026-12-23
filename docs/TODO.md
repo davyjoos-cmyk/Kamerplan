@@ -18,6 +18,7 @@
 - [ ] 493. Vaste voorkeuren één keer invullen: stijl, dieren en budget gaan mee in elke opdracht
 - [ ] 497. Resultaat nakijken: echte foto naast het 3D-beeld, vanaf hetzelfde standpunt
 - [ ] 503. Ladeverdeler op maat, om in 3D te printen
+- [ ] 580. 3D-kamer als één bestand dat iedereen zonder app kan openen en draaien
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 
 ## Andere voorstellen (niet gekozen)
@@ -721,7 +722,6 @@
 - [ ] 579. Wat kosten toestellen in stand-by per jaar?
 
 ### Bekijken en delen
-- [ ] 580. 3D-kamer als één bestand dat iedereen zonder app kan openen en draaien
 - [ ] 581. Foto van 360 graden bewaren en rondkijken in een andere app
 - [ ] 582. Filmpje van hoe je plan stap voor stap groeide
 - [ ] 583. Afdruk in zwart-wit, met patronen in plaats van kleuren
@@ -731,6 +731,108 @@
 - [ ] 585. Raster instellen op 1, 5 of 10 cm
 - [ ] 586. App vergrendelen met je vingerafdruk
 - [ ] 587. Overzicht van wat je deze week veranderde in al je kamers
+
+## Voorstellen 588 tot 657 (nog te kiezen)
+
+### Lijst van alles in de kamer (vult 484 aan)
+- [ ] 588. Meubellijst sorteren op grootte, prijs of categorie
+- [ ] 589. Alle meubels van één soort tegelijk aanpassen, zoals vier eetkamerstoelen
+- [ ] 590. Meubels eigen labels geven en daarop filteren
+- [ ] 591. Eigenaar per meubel: van wie is wat?
+
+### Sneller tekenen
+- [ ] 592. Meubel vervangen door een rechthoek, voor een snelle schets
+- [ ] 593. Twee muren aantikken en op dezelfde lengte zetten
+- [ ] 594. Ramen gelijk verdelen over een muur
+- [ ] 595. Deur of raam kopiëren naar een andere kamer
+- [ ] 596. Standaardmaten instellen: jouw vaste hoogte voor schakelaars en stopcontacten
+
+### Camera (vult 370 aan)
+- [ ] 597. Pijl op het scherm naar de hoek die je als laatste zette
+- [ ] 598. Trilling en geluid als een punt goed staat
+- [ ] 599. Zaklamp aanzetten tijdens het meten
+- [ ] 600. Afstand tussen twee losse punten meten, zonder een hele kamer
+- [ ] 601. Meting bewaren als je gebeld wordt of de app sluit
+
+### Foto's
+- [ ] 602. Tekenen op een foto: pijl, cirkel en tekst
+- [ ] 603. Foto's zoeken per kamer, muur of datum
+- [ ] 604. Gezichten en papieren vervagen voor je een foto deelt
+- [ ] 605. Voor, tijdens en na: drie foto's van dezelfde plek op een rij
+
+### AI-hulp
+- [ ] 606. Handgeschreven maten op papier laten lezen door Gemini
+- [ ] 607. Muurfoto laten nakijken op vochtplekken en scheuren
+- [ ] 608. Naam en verzorging van je planten uit een foto
+- [ ] 609. Gemini een klusplan laten schrijven op basis van je raming
+- [ ] 610. Bewaren welke opdracht bij welke AI-foto hoorde
+
+### Badkamer en keuken
+- [ ] 611. Spatzone van wastafel en douche: welke meubels staan te nat?
+- [ ] 612. Keukendriehoek: afstand tussen koelkast, spoelbak en kookplaat
+- [ ] 613. Losse koelkast: vrije ruimte voor de deur en voor de lucht
+- [ ] 614. Keukeneiland of bartafel met krukken op de juiste hoogte
+
+### Zitten en lezen
+- [ ] 615. Leeshoek samenstellen: zetel, lamp en bijzettafel met de juiste afstand
+- [ ] 616. Bijzettafel binnen handbereik en op armleuninghoogte
+- [ ] 617. Gesprekskring: zitten de zetels niet te ver van elkaar?
+- [ ] 618. Kan iedereen de tv zien zonder zijn hoofd te draaien?
+
+### Planten
+- [ ] 619. Plantenwand of hangplanten met de juiste hoogte
+- [ ] 620. Gietronde: welke planten staan waar en wanneer water geven?
+- [ ] 621. Planten die giftig zijn voor katten of honden aanduiden
+- [ ] 622. Bloempot en onderschotel: past hij op dit krukje?
+
+### Schoonmaak en onderhoud
+- [ ] 623. Viltjes onder meubels: welke soort en hoeveel per kamer?
+- [ ] 624. Radiatoren ontluchten: vaste herinnering per jaar
+- [ ] 625. Vlekkenkaart: waar moet er bijgeschilderd worden?
+- [ ] 626. Vloer schuren of oliën: oppervlakte en hoeveelheid product
+
+### Uitvoeren
+- [ ] 627. Planning per weekend, met wat je samen moet doen
+- [ ] 628. Boodschappenlijst per winkel, met vinkjes
+- [ ] 629. Afvinklijst op je startscherm voor de klus van vandaag
+- [ ] 630. Weersverwachting: is het een goede dag om te schilderen en te verluchten?
+- [ ] 631. Resten bewaren: hoeveel verf, laminaat en behang ligt er nog?
+- [ ] 632. Materiaal delen tussen kamers: één pot verf voor twee muren
+
+### Elektriciteit
+- [ ] 633. Lampen in groepen aan en uit, zoals ze straks geschakeld zijn
+- [ ] 634. Extra kabel van stopcontact A naar B: lengte langs de muur
+- [ ] 635. Aders en kleuren noteren voor je een lamp loskoppelt
+- [ ] 636. Stopcontact met USB of klok: welke plek is handig?
+
+### 3D bekijken
+- [ ] 637. Schilderij of eigen foto in een kader aan de muur hangen
+- [ ] 638. Dakvenster of lichtkoepel in 3D
+- [ ] 639. Straatlamp en maanlicht: hoe donker is de kamer 's nachts?
+- [ ] 640. Schermfoto met maten in 3D-perspectief
+- [ ] 641. Kamer in papier-maquettestijl, zonder kleuren
+- [ ] 642. Zwevend kaartje met naam en maat als je een meubel aantikt
+
+### 3D-print
+- [ ] 643. Alle printstukken van een kamer op één overzicht, met aantal
+- [ ] 644. Kast- of deurgreep op maat van bestaande boorgaten
+- [ ] 645. Kabelhouder voor onder je bureau
+- [ ] 646. Haak voor aan een radiator of deur, op dikte gemaakt
+- [ ] 647. Rand of voetje voor onder een plantenbak
+- [ ] 648. Naambordje voor een kamer of kast
+- [ ] 649. Instellingen per materiaal: PLA, PETG of TPU met de juiste speling
+
+### Gegevens
+- [ ] 650. Kamer bewaren als leesbaar tekstblad, voor later zonder app
+- [ ] 651. Wijzigingen van een ander toestel eerst bekijken voor je ze overneemt
+- [ ] 652. Vaste naamregels voor bestanden, met datum en kamer
+- [ ] 653. Oude indelingen naar een archief, zodat de lijst kort blijft
+
+### Plezier
+- [ ] 654. Zoek de verschillen: twee indelingen, wat staat er anders?
+- [ ] 655. Badges: eerste kamer, eerste print, eerste klus klaar
+- [ ] 656. Kamer uit je jeugd natekenen als herinnering
+- [ ] 657. Tel hoeveel kilometer je per jaar door je kamer loopt
 
 ## Klaar (22 december 2026)
 
