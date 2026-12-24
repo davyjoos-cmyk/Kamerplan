@@ -38,6 +38,10 @@ if (process.argv[2] === 'gedeeld') {
   const m = await text('#ar', /250 hoog/, 15); ok('gedeelde tekst komt aan: ' + m.slice(0, 60), /250 hoog/.test(m) && await run(`return document.getElementById('dlg').open`));
   await run(`document.getElementById('dx').click()`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
 }
+if (process.argv[2] === 'kleur') {
+  await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode=room]'); await click('[data-a=kleurf]'); ok('kleur uit foto', await run(`return /wit blad/.test(document.getElementById('db').textContent)`));
+  await click('[data-x=maak]'); ws.close(); process.exit();
+}
 if (process.argv[2] === 'prijzen') {
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode=plan]'); await click('[data-a=prijs]'); ok('prijzen op één scherm', await run(`return document.querySelectorAll('[data-pq]').length>0`));
   await run(`const o=document.getElementById('po');if(o?.checked)o.click()`); ok('alle prijzen', await run(`return document.querySelectorAll('[data-pq]').length>150`)); await run(`document.getElementById('dx').click()`);

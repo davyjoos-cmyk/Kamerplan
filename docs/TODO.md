@@ -10,6 +10,7 @@
 - [ ] 370. Meten met de camera (AR): testversie zit in de app, nog te proberen op een echte telefoon
 
 
+
 ## Andere voorstellen (niet gekozen)
 
 ### Kamer opmeten
@@ -942,3 +943,4 @@
 - [x] 491. Antwoord vanuit Gemini rechtstreeks naar Kamerplan delen, zonder kopiëren en plakken
 - [x] 505. Alle eenheidsprijzen op één scherm, om ze in één keer bij te werken
 - [x] 658. 3D scherper en realistischer: hogere resolutie, echt lichtverloop, zachte schaduwen en betere materialen
+- [x] 659. Kleur van vloer en muren uit een foto halen, met een wit blad om de kleur recht te trekken

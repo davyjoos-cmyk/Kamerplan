@@ -1,10 +1,15 @@
 package be.kamerplan.app;
 
+import android.Manifest;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
+import android.content.ClipData;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.MediaStore;
+import android.util.Log;
 import android.view.View;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
@@ -13,19 +18,24 @@ import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.Toast;
 
+import androidx.core.content.FileProvider;
 import androidx.webkit.WebViewAssetLoader;
+
+import java.io.File;
 
 /** Toont de Kamerplan-pagina uit de app zelf. Er is geen internet nodig. */
 public class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String START = "https://" + HOST + "/assets/www/index.html";
-    private static final int ASK_FILE = 1;
+    private static final int ASK_FILE = 1, ASK_PHOTO = 2, ASK_CAMERA = 3;
 
     private WebView web;
     private ValueCallback<Uri[]> fileResult;
     private Drive drive;
     private String shared;
+    private Uri photo;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -116,6 +126,12 @@ public class MainActivity extends Activity {
         // Back-ups zijn json: niet elke bestandsapp herkent dat type, dus dan alles tonen.
         String[] want = p.getAcceptTypes();
         boolean pics = want != null && want.length == 1 && want[0].startsWith("image/");
+        if (pics && p.isCaptureEnabled()) {
+            // De app vraagt de camera ook voor het meten, dus Android wil hier eerst toestemming.
+            if (checkSelfPermission(Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) takePhoto();
+            else requestPermissions(new String[]{Manifest.permission.CAMERA}, ASK_CAMERA);
+            return true;
+        }
         Intent i = new Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType(pics ? "image/*" : "*/*")
                 .putExtra(Intent.EXTRA_ALLOW_MULTIPLE, p.getMode() == WebChromeClient.FileChooserParams.MODE_OPEN_MULTIPLE);
         try {
@@ -125,6 +141,39 @@ public class MainActivity extends Activity {
             fileResult = null;
             return false;
         }
+    }
+
+    /** Opent de camera-app; de foto komt tijdelijk in de cache en gaat weg bij de volgende. */
+    private void takePhoto() {
+        try {
+            File dir = new File(getCacheDir(), "photos");
+            if (!dir.isDirectory() && !dir.mkdirs()) throw new IllegalStateException("map");
+            File[] old = dir.listFiles();
+            if (old != null) for (File f : old) f.delete();
+            photo = FileProvider.getUriForFile(this, getPackageName() + ".files", new File(dir, System.currentTimeMillis() + ".jpg"));
+            Intent i = new Intent(MediaStore.ACTION_IMAGE_CAPTURE).putExtra(MediaStore.EXTRA_OUTPUT, photo)
+                    .addFlags(Intent.FLAG_GRANT_WRITE_URI_PERMISSION | Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            i.setClipData(ClipData.newRawUri("", photo));
+            startActivityForResult(i, ASK_PHOTO);
+        } catch (RuntimeException e) {
+            Log.e("Kamerplan", "camera", e);
+            noPhoto("De camera kon niet openen. Kies een bestaande foto.");
+        }
+    }
+
+    private void noPhoto(String why) {
+        photo = null;
+        if (fileResult != null) fileResult.onReceiveValue(null);
+        fileResult = null;
+        if (why != null) Toast.makeText(this, why, Toast.LENGTH_LONG).show();
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int code, String[] names, int[] r) {
+        super.onRequestPermissionsResult(code, names, r);
+        if (code != ASK_CAMERA) return;
+        if (r.length > 0 && r[0] == PackageManager.PERMISSION_GRANTED) takePhoto();
+        else noPhoto("Zonder toestemming voor de camera kun je een bestaande foto kiezen.");
     }
 
     @Override
@@ -140,6 +189,16 @@ public class MainActivity extends Activity {
                 callPage("kamerAr", new org.json.JSONObject(r));
             } catch (org.json.JSONException ignored) {
             }
+            return;
+        }
+        if (code == ASK_PHOTO) {
+            if (result != RESULT_OK || photo == null || fileResult == null) {
+                noPhoto(null);
+                return;
+            }
+            fileResult.onReceiveValue(new Uri[]{photo});
+            fileResult = null;
+            photo = null;
             return;
         }
         if (code != ASK_FILE || fileResult == null) return;

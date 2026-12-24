@@ -59,6 +59,12 @@ adb exec-out screencap -p > shots/10-gedeeld.png; node tools/smoke.mjs gedeeld |
 echo "Camera zonder AR-dienst:"
 adb shell pm grant be.kamerplan.app android.permission.CAMERA; node tools/smoke.mjs ar || R=1; sleep 6; adb exec-out screencap -p > shots/8-camera.png; adb logcat -d | grep -E "KamerAR" | tail -5
 adb shell pidof be.kamerplan.app >/dev/null || { echo "FOUT: de app sloot af bij het meten met de camera"; R=1; }
+adb shell am start -W -n be.kamerplan.app/.MainActivity >/dev/null; sleep 2
+echo "Foto voor een kleur:"
+node tools/smoke.mjs kleur || R=1; sleep 6; adb exec-out screencap -p > shots/11-camera-app.png
+adb shell dumpsys activity activities | grep -m1 -i "ResumedActivity" | tee shots/camera.txt
+grep -qi "camera" shots/camera.txt || { echo "FOUT: de camera-app ging niet open"; R=1; }
+adb shell input keyevent KEYCODE_BACK; sleep 2
 adb shell am force-stop com.android.vending 2>/dev/null || true; adb shell am start -W -n be.kamerplan.app/.MainActivity >/dev/null; sleep 3
 # Bij de allereerste build is er nog geen release om naar bij te werken.
 if curl -sI "https://github.com/${GITHUB_REPOSITORY:-davyjoos-cmyk/Kamerplan}/releases/latest" | grep -qi '^location:.*/tag/v1\.0\.'; then
