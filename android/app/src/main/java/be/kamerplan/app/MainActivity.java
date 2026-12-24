@@ -25,6 +25,7 @@ public class MainActivity extends Activity {
     private WebView web;
     private ValueCallback<Uri[]> fileResult;
     private Drive drive;
+    private String shared;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -72,7 +73,30 @@ public class MainActivity extends Activity {
         drive = new Drive(this);
         web.addJavascriptInterface(drive, "KamerDrive");
         web.addJavascriptInterface(new Ar(this), "KamerAr");
+        // Na draaien of vanuit recente apps komt dezelfde tekst niet opnieuw binnen.
+        if (state == null && (getIntent().getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) == 0) receive(getIntent());
         web.loadUrl(START);
+    }
+
+    @Override
+    protected void onNewIntent(Intent i) {
+        super.onNewIntent(i);
+        if (receive(i)) web.evaluateJavascript("window.kamerTekst&&kamerTekst()", null);
+    }
+
+    /** Bewaart gedeelde tekst tot de pagina ze ophaalt. De pagina toont eerst wat ze ermee zou doen. */
+    private synchronized boolean receive(Intent i) {
+        if (i == null || !Intent.ACTION_SEND.equals(i.getAction())) return false;
+        CharSequence t = i.getCharSequenceExtra(Intent.EXTRA_TEXT);
+        if (t == null || t.length() == 0 || t.length() > 200000) return false;
+        shared = t.toString();
+        return true;
+    }
+
+    synchronized String takeShared() {
+        String t = shared;
+        shared = null;
+        return t == null ? "" : t;
     }
 
     /** Stuurt een bericht van de updater naar de pagina. */

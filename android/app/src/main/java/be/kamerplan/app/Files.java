@@ -175,6 +175,26 @@ class Files {
         app.runOnUiThread(() -> app.startActivity(Intent.createChooser(i, "Stuur naar")));
     }
 
+    /** Tekst die een andere app met Kamerplan deelde; één keer op te halen. */
+    @JavascriptInterface
+    public String takeText() {
+        return app.takeShared();
+    }
+
+    /** Tekst op het klembord, alleen gelezen na een tik op de plakknop. */
+    @JavascriptInterface
+    public String paste() {
+        try {
+            android.content.ClipboardManager c = (android.content.ClipboardManager) app.getSystemService(android.content.Context.CLIPBOARD_SERVICE);
+            android.content.ClipData d = c == null ? null : c.getPrimaryClip();
+            CharSequence t = d == null || d.getItemCount() == 0 ? null : d.getItemAt(0).coerceToText(app);
+            return t == null ? "" : t.toString();
+        } catch (RuntimeException e) {
+            Log.e("Kamerplan", "klembord", e);
+            return "";
+        }
+    }
+
     @JavascriptInterface
     public void share() {
         send(null);

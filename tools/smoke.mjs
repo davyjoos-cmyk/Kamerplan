@@ -34,6 +34,15 @@ if (process.argv[2] === 'ai') {
   ok('kamer uit foto\'s', await run(`const d=JSON.parse(localStorage.getItem('kamerplan1')),r=d.rooms.find(r=>r.h===250);return !!r&&r.open.length===1&&r.vars[0].items.length===1&&r.h===250`));
   await run(`document.querySelector('[data-o]')`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
 }
+if (process.argv[2] === 'gedeeld') {
+  const m = await text('#ar', /250 hoog/, 15); ok('gedeelde tekst komt aan: ' + m.slice(0, 60), /250 hoog/.test(m) && await run(`return document.getElementById('dlg').open`));
+  await run(`document.getElementById('dx').click()`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
+}
+if (process.argv[2] === 'prijzen') {
+  await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode=plan]'); await click('[data-a=prijs]'); ok('prijzen op één scherm', await run(`return document.querySelectorAll('[data-pq]').length>0`));
+  await run(`const o=document.getElementById('po');if(o?.checked)o.click()`); ok('alle prijzen', await run(`return document.querySelectorAll('[data-pq]').length>150`)); await run(`document.getElementById('dx').click()`);
+  await click('[data-mode=room]'); ok('stappen op Kamer', await run(`return document.querySelectorAll('.stapr button').length===4||!!document.querySelector('#panel')?.textContent.match(/voorbeeld/i)`)); ws.close(); process.exit();
+}
 if (process.argv[2] === 'foto') {
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode="3d"]'); await sleep(4000); await click('[data-a=photo]'); await sleep(2500);
   ok('foto: standpunten en beeld', await run(`return document.querySelectorAll('[data-vw] img').length>0&&document.getElementById('fi').src.length>20000&&/realistische interieurfoto/.test(document.getElementById('fp').value)`));
@@ -56,8 +65,8 @@ for (const x of ['json', 'png']) { await click('#menu'); await click(`[data-x=${
 await click('[data-mode=room]'); await click('[data-a=pdf]'); await click('#db button[type=submit]'); { const m = await text('#dt', /opgeslagen/); ok('pdf: ' + m, /^PDF opgeslagen$/.test(m)); } await click('[data-x=ok]');
 await click('[data-mode=room]'); await click('[data-a=nameet]'); await click('[data-ok="w:0"]'); ok('nameten', /^1 van/.test(await text('#nmH b', /^1 van/, 5))); await run(`document.getElementById('dx').click()`);
 ok('databank voor foto\'s', await run(`return (await indexedDB.databases()).some(d=>d.name==='kamerplan')`));
-await click('[data-mode=room]'); await click('[data-a=check]'); await click('[data-x=go]'); { const m = await text('#dt', /opgeslagen/); ok('controleplan: ' + m, /^Controleplan opgeslagen$/.test(m)); } await click('[data-x=ok]');
-await click('[data-a=sunon]'); ok('zonlicht', /Zon op/.test(await text('#suni', /Zon op/, 5))); await click('[data-a=sunoff]');
+await click('[data-mode=plan]'); await click('[data-a=check]'); await click('[data-x=go]'); { const m = await text('#dt', /opgeslagen/); ok('controleplan: ' + m, /^Controleplan opgeslagen$/.test(m)); } await click('[data-x=ok]');
+await click('[data-mode=room]'); await click('[data-a=sunon]'); ok('zonlicht', /Zon op/.test(await text('#suni', /Zon op/, 5))); await click('[data-a=sunoff]');
 await click('[data-mode=plan]'); await click('[data-a=help]'); ok('indelingshulp', /Voorstel 1/.test(await text('.cmp', /Voorstel 1/, 60))); await click('[data-h="0"]');
 await click('[data-mode=house]'); await sleep(500); ok('huisplan', await run(`return document.querySelectorAll('#plan [data-h]').length===1`)); await click('[data-mode=plan]');
 await click('[data-a=add]'); await run(`[...document.querySelectorAll('#db [data-t]')].find(b=>b.textContent==='IKEA').click()`); await click('[data-g=Hanglampen]'); await click('.ik button'); ok('IKEA-lamp uit de lijst', /SINNERLIG/.test(await text('#panel h2', /SINNERLIG/, 5)));

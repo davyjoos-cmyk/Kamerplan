@@ -42,6 +42,12 @@ De eerste build maakt die sleutel zelf en bewaart hem bij **Releases** in het co
 
 Lettertype Hanken Grotesk (SIL OFL, zie `web/fonts`) en three.js (MIT, zie `web/lib`).
 
+## Antwoorden en prijzen
+
+Een antwoord van Gemini overnemen: selecteer de tekst in de AI-app en deel ze met Kamerplan, of kopieer ze en tik in Kamerplan op **Gekopieerd antwoord plakken**. Je ziet altijd eerst wat er zou veranderen.
+
+De prijzen die de app invult, pas je aan onder Menu > Voorkeuren en prijzen > Prijzen bijwerken.
+
 ## Google Drive en samen werken
 
 Onder Menu > Google Drive kies je zelf een bestand in het bestandsvenster van Android. De app houdt dat bestand gelijk en voegt wijzigingen van een tweede toestel samen. Er is geen aanmelding bij Google in de app nodig.

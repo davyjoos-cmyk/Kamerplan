@@ -581,8 +581,6 @@
 ## Voorstellen 478 tot 527 (nog te kiezen)
 
 ### Overzicht en bediening
-- [ ] 478. Knoppen groeperen onder Indelen, Kopen en Nakijken, want er staan er te veel naast elkaar
-- [ ] 479. Startscherm per kamer: wat is klaar en wat moet nog (opmeten, indelen, kopen, uitvoeren)
 - [ ] 480. Lagen aan- en uitzetten: maten, stopcontacten, notities, looproutes
 - [ ] 483. Breedte en diepte aanpassen door aan de rand van een meubel te slepen
 
@@ -590,7 +588,6 @@
 - [ ] 488. Elke muur twee keer meten en het gemiddelde nemen
 
 ### Gemini en foto's
-- [ ] 491. Antwoord vanuit Gemini rechtstreeks naar Kamerplan delen, zonder kopiëren en plakken
 - [ ] 492. Foto uit je galerij delen naar Kamerplan en meteen een muur kiezen
 - [ ] 494. Vervolgvraag stellen bij een verbeterpunt
 - [ ] 495. Kleuradvies: drie paletten, met één tik op muur en meubels
@@ -605,7 +602,6 @@
 - [ ] 504. Kabelgat in kast of bureau: plaats en diameter op de zaagtekening
 
 ### Kosten
-- [ ] 505. Alle eenheidsprijzen op één scherm, om ze in één keer bij te werken
 - [ ] 506. Laagste en hoogste schatting in plaats van één bedrag
 - [ ] 507. Btw-tarief per post kiezen
 - [ ] 508. Raming naast wat je echt betaalde: waar zat het verschil?
@@ -940,3 +936,7 @@
 - [x] 487. Hoek opnieuw zetten zonder alles erna te wissen
 - [x] 489. Bij elke gemeten muur meteen een foto bewaren
 - [x] 490. Grote kamer in delen meten en samenvoegen
+- [x] 478. Knoppen groeperen onder Indelen, Kopen en Nakijken, want er staan er te veel naast elkaar
+- [x] 479. Startscherm per kamer: wat is klaar en wat moet nog (opmeten, indelen, kopen, uitvoeren)
+- [x] 491. Antwoord vanuit Gemini rechtstreeks naar Kamerplan delen, zonder kopiëren en plakken
+- [x] 505. Alle eenheidsprijzen op één scherm, om ze in één keer bij te werken
