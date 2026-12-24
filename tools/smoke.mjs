@@ -40,6 +40,8 @@ if (process.argv[2] === 'gedeeld') {
 }
 if (process.argv[2] === 'kleur') {
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode=room]'); await click('[data-a=kleurf]'); ok('kleur uit foto', await run(`return /wit blad/.test(document.getElementById('db').textContent)`));
+  await click('[data-x=live]'); { const m = await text('#kz', /^#[0-9a-f]{6}$/, 25); ok('kleur live met de camera: ' + m, /^#/.test(m)); if (!/^#/.test(m)) console.log('melding: ' + await run(`return document.getElementById('toast').textContent+' / '+(document.getElementById('kt9')?.textContent||'')`)); }
+  await run(`document.getElementById('dx').click()`); await sleep(500); await click('[data-a=kleurf]'); ok('geen fouten ' + errors.join(' / '), !errors.length);
   await click('[data-x=maak]'); ws.close(); process.exit();
 }
 if (process.argv[2] === 'prijzen') {

@@ -11,6 +11,7 @@
 
 
 
+
 ## Andere voorstellen (niet gekozen)
 
 ### Kamer opmeten
@@ -944,3 +945,4 @@
 - [x] 505. Alle eenheidsprijzen op één scherm, om ze in één keer bij te werken
 - [x] 658. 3D scherper en realistischer: hogere resolutie, echt lichtverloop, zachte schaduwen en betere materialen
 - [x] 659. Kleur van vloer en muren uit een foto halen, met een wit blad om de kleur recht te trekken
+- [x] 660. Kleur van vloer en muren live meten met de camera, zonder foto

@@ -11,6 +11,7 @@ import android.os.Bundle;
 import android.provider.MediaStore;
 import android.util.Log;
 import android.view.View;
+import android.webkit.PermissionRequest;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
@@ -29,13 +30,14 @@ import java.io.File;
 public class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String START = "https://" + HOST + "/assets/www/index.html";
-    private static final int ASK_FILE = 1, ASK_PHOTO = 2, ASK_CAMERA = 3;
+    private static final int ASK_FILE = 1, ASK_PHOTO = 2, ASK_CAMERA = 3, ASK_LIVE = 4;
 
     private WebView web;
     private ValueCallback<Uri[]> fileResult;
     private Drive drive;
     private String shared;
     private Uri photo;
+    private PermissionRequest live;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -52,6 +54,7 @@ public class MainActivity extends Activity {
         s.setDomStorageEnabled(true);
         s.setAllowFileAccess(false);
         s.setTextZoom(100);
+        s.setMediaPlaybackRequiresUserGesture(false);
 
         WebViewAssetLoader loader = new WebViewAssetLoader.Builder()
                 .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
@@ -76,6 +79,26 @@ public class MainActivity extends Activity {
             @Override
             public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams p) {
                 return chooseFile(cb, p);
+            }
+
+            /** Alleen de eigen pagina krijgt de camera, en alleen beeld, geen geluid. */
+            @Override
+            public void onPermissionRequest(PermissionRequest q) {
+                String[] want = q.getResources();
+                if (!HOST.equals(q.getOrigin().getHost()) || want.length != 1 || !PermissionRequest.RESOURCE_VIDEO_CAPTURE.equals(want[0])) {
+                    q.deny();
+                } else if (checkSelfPermission(Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) {
+                    q.grant(want);
+                } else {
+                    if (live != null) live.deny();
+                    live = q;
+                    requestPermissions(new String[]{Manifest.permission.CAMERA}, ASK_LIVE);
+                }
+            }
+
+            @Override
+            public void onPermissionRequestCanceled(PermissionRequest q) {
+                if (q == live) live = null;
             }
         });
         web.addJavascriptInterface(new Files(this), "KamerAndroid");
@@ -171,8 +194,17 @@ public class MainActivity extends Activity {
     @Override
     public void onRequestPermissionsResult(int code, String[] names, int[] r) {
         super.onRequestPermissionsResult(code, names, r);
+        boolean yes = r.length > 0 && r[0] == PackageManager.PERMISSION_GRANTED;
+        if (code == ASK_LIVE) {
+            if (live != null) {
+                if (yes) live.grant(live.getResources());
+                else live.deny();
+            }
+            live = null;
+            return;
+        }
         if (code != ASK_CAMERA) return;
-        if (r.length > 0 && r[0] == PackageManager.PERMISSION_GRANTED) takePhoto();
+        if (yes) takePhoto();
         else noPhoto("Zonder toestemming voor de camera kun je een bestaande foto kiezen.");
     }
 
