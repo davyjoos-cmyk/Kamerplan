@@ -46,6 +46,8 @@ Lettertype Hanken Grotesk (SIL OFL, zie `web/fonts`) en three.js (MIT, zie `web/
 
 Een antwoord van Gemini overnemen: selecteer de tekst in de AI-app en deel ze met Kamerplan, of kopieer ze en tik in Kamerplan op **Gekopieerd antwoord plakken**. Je ziet altijd eerst wat er zou veranderen.
 
+In de Android-app kan het ook zonder kopiëren: vul onder Menu > Voorkeuren en prijzen > Claude instellen een eigen API-sleutel van Anthropic in. De sleutel staat versleuteld op het toestel en komt niet in de back-up of in deze repo. Je betaalt per vraag aan Anthropic.
+
 De prijzen die de app invult, pas je aan onder Menu > Voorkeuren en prijzen > Prijzen bijwerken.
 
 ## Google Drive en samen werken

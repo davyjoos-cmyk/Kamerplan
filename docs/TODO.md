@@ -12,6 +12,7 @@
 
 
 
+
 ## Andere voorstellen (niet gekozen)
 
 ### Kamer opmeten
@@ -946,3 +947,4 @@
 - [x] 658. 3D scherper en realistischer: hogere resolutie, echt lichtverloop, zachte schaduwen en betere materialen
 - [x] 659. Kleur van vloer en muren uit een foto halen, met een wit blad om de kleur recht te trekken
 - [x] 660. Kleur van vloer en muren live meten met de camera, zonder foto
+- [x] 661. Rechtstreeks vragen aan Claude met een eigen API-sleutel (Android)

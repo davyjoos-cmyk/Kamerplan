@@ -106,6 +106,7 @@ public class MainActivity extends Activity {
         drive = new Drive(this);
         web.addJavascriptInterface(drive, "KamerDrive");
         web.addJavascriptInterface(new Ar(this), "KamerAr");
+        web.addJavascriptInterface(new Ai(this), "KamerAi");
         // Na draaien of vanuit recente apps komt dezelfde tekst niet opnieuw binnen.
         if (state == null && (getIntent().getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) == 0) receive(getIntent());
         web.loadUrl(START);

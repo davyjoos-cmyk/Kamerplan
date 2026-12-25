@@ -49,6 +49,8 @@ sleep 1; adb exec-out screencap -p > shots/7-kamer.png
 echo "Prijzen en stappen:"
 node tools/smoke.mjs prijzen || R=1
 adb exec-out screencap -p > shots/9-stappen.png
+echo "Claude met een sleutel:"
+node tools/smoke.mjs claude || R=1
 echo "Antwoord delen met de app:"
 DEEL='{"hoogte":250,"muren":[{"letter":"A","lengte":400,"hoek":"rechts"},{"letter":"B","lengte":300,"hoek":"rechts"},{"letter":"C","lengte":400,"hoek":"rechts"},{"letter":"D","lengte":300,"hoek":"rechts"}],"op_de_muur":[],"meubels":[]}'
 deel() { adb shell "am start -W -a android.intent.action.SEND -t text/plain -n be.kamerplan.app/.MainActivity --es android.intent.extra.TEXT '$DEEL'" >/dev/null; sleep "$1"; }
@@ -56,6 +58,7 @@ deel 2; node tools/smoke.mjs gedeeld || R=1
 adb shell am force-stop be.kamerplan.app; sleep 1; deel 10
 PID=$(adb shell pidof be.kamerplan.app | tr -d '\r'); adb forward tcp:9222 "localabstract:webview_devtools_remote_$PID"
 adb exec-out screencap -p > shots/10-gedeeld.png; node tools/smoke.mjs gedeeld || R=1
+node tools/smoke.mjs claude2 || R=1
 echo "Camera zonder AR-dienst:"
 adb shell pm grant be.kamerplan.app android.permission.CAMERA; node tools/smoke.mjs ar || R=1; sleep 6; adb exec-out screencap -p > shots/8-camera.png; adb logcat -d | grep -E "KamerAR" | tail -5
 adb shell pidof be.kamerplan.app >/dev/null || { echo "FOUT: de app sloot af bij het meten met de camera"; R=1; }

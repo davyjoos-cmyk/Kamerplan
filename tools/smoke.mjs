@@ -44,6 +44,17 @@ if (process.argv[2] === 'kleur') {
   await run(`document.getElementById('dx').click()`); await sleep(500); await click('[data-a=kleurf]'); ok('geen fouten ' + errors.join(' / '), !errors.length);
   await click('[data-x=maak]'); ws.close(); process.exit();
 }
+if (process.argv[2] === 'claude' || process.argv[2] === 'claude2') {
+  const two = process.argv[2] === 'claude2', K = 'sk-ant-api03-' + 'nietecht'.repeat(6);
+  await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`);
+  if (!two) ok('eerst geen sleutel', await run(`return KamerAi.hasKey()===false`));
+  await click('#menu'); await click('[data-x=claude]');
+  if (!two) { await run(`document.getElementById('ck').value='${K}';document.querySelector('#db form').requestSubmit()`); } else { ok('sleutel bewaard na herstart', await run(`return KamerAi.hasKey()===true`)); await click('[data-x=ctest]'); }
+  const m = await text('#cr', /klopt niet|werkt|verbinding met/i, 40); ok('Claude antwoordt dat de testsleutel niet klopt: ' + m, /sleutel klopt niet/.test(m));
+  ok('sleutel niet in de pagina', await run(`return !JSON.stringify({...localStorage}).includes('nietecht')&&!document.body.innerHTML.includes('nietecht')`));
+  if (two) { await run(`KamerAi.clearKey()`); ok('sleutel gewist', await run(`return KamerAi.hasKey()===false`)); }
+  await run(`document.getElementById('dx').click()`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
+}
 if (process.argv[2] === 'prijzen') {
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode=plan]'); await click('[data-a=prijs]'); ok('prijzen op één scherm', await run(`return document.querySelectorAll('[data-pq]').length>0`));
   await run(`const o=document.getElementById('po');if(o?.checked)o.click()`); ok('alle prijzen', await run(`return document.querySelectorAll('[data-pq]').length>150`)); await run(`document.getElementById('dx').click()`);

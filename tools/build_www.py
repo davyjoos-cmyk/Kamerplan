@@ -23,7 +23,8 @@ swap(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com[^>]*>',
      '<link rel="stylesheet" href="fonts/fonts.css"><script src="app-shim.js"></script>', "lettertypes")
 swap(r"https://cdnjs\.cloudflare\.com/ajax/libs/three\.js/r128/three\.min\.js", "lib/three.min.js", "3D-bibliotheek")
 
-left = re.findall(r'''(?:src|href)\s*=\s*["']https?://[^"']+''', html)
+# Alleen wat de pagina zelf ophaalt; een gewone link (<a href>) opent pas na een tik in de browser.
+left = re.findall(r'''(?:\bsrc\s*=|<link\b[^>]*\bhref\s*=)\s*["']https?://[^"']+''', html)
 if left:
     sys.exit(f"FOUT: de pagina laadt nog iets van internet: {left}")
 
