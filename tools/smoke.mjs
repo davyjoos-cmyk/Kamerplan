@@ -55,6 +55,13 @@ if (process.argv[2] === 'claude' || process.argv[2] === 'claude2') {
   if (two) { await run(`KamerAi.clearKey()`); ok('sleutel gewist', await run(`return KamerAi.hasKey()===false`)); }
   await run(`document.getElementById('dx').click()`); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
 }
+if (process.argv[2] === 'tablet') {
+  await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode=plan]'); await sleep(6000);
+  ok('scherm ' + await run(`return innerWidth+' x '+innerHeight`), await run(`return document.body.classList.contains('tab')`));
+  ok('meubelbak', await run(`return document.querySelectorAll('#lbl button').length>10`)); ok('3D naast het plan', await run(`return !!document.querySelector('#pv3 canvas')&&document.getElementById('plan').clientWidth>200`));
+  ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit();
+}
+if (process.argv[2] === 'telefoon') { ok('terug naar telefoon', await run(`return !document.body.classList.contains('tab')&&document.getElementById('lib').hidden`)); ok('geen fouten ' + errors.join(' / '), !errors.length); ws.close(); process.exit(); }
 if (process.argv[2] === 'prijzen') {
   await run(`if(document.getElementById('dlg').open)document.getElementById('dx').click()`); await click('[data-mode=plan]'); await click('[data-a=prijs]'); ok('prijzen op één scherm', await run(`return document.querySelectorAll('[data-pq]').length>0`));
   await run(`const o=document.getElementById('po');if(o?.checked)o.click()`); ok('alle prijzen', await run(`return document.querySelectorAll('[data-pq]').length>150`)); await run(`document.getElementById('dx').click()`);

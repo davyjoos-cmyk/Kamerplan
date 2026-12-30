@@ -14,6 +14,7 @@
 
 
 
+
 ## Andere voorstellen (niet gekozen)
 
 ### Kamer opmeten
@@ -950,3 +951,4 @@
 - [x] 661. Rechtstreeks vragen aan Claude met een eigen API-sleutel (Android)
 - [x] 662. Telefoon en tablet met één gedeelde database in Google Drive, ook prijzen, voorkeuren en eigen meubels
 - [x] 525. Melding als Google Drive al een week niet gelukt is
+- [x] 663. Eigen indeling voor de tablet: meubelbak om uit te slepen, 3D naast het plan, kamertabs

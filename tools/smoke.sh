@@ -49,6 +49,12 @@ sleep 1; adb exec-out screencap -p > shots/7-kamer.png
 echo "Prijzen en stappen:"
 node tools/smoke.mjs prijzen || R=1
 adb exec-out screencap -p > shots/9-stappen.png
+echo "Tabletweergave:"
+adb shell wm size 1280x800; adb shell wm density 160; sleep 5
+node tools/smoke.mjs tablet || R=1
+adb exec-out screencap -p > shots/12-tablet.png
+adb shell wm size reset; adb shell wm density reset; sleep 5
+node tools/smoke.mjs telefoon || R=1
 echo "Claude met een sleutel:"
 node tools/smoke.mjs claude || R=1
 echo "Antwoord delen met de app:"
