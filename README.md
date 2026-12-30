@@ -52,4 +52,9 @@ De prijzen die de app invult, pas je aan onder Menu > Voorkeuren en prijzen > Pr
 
 ## Google Drive en samen werken
 
-Onder Menu > Google Drive kies je zelf een bestand in het bestandsvenster van Android. De app houdt dat bestand gelijk en voegt wijzigingen van een tweede toestel samen. Er is geen aanmelding bij Google in de app nodig.
+Eén bestand in Google Drive is de gedeelde database voor al je toestellen: kamers, foto's, eigen meubels, aangepaste prijzen en voorkeuren. Er is geen aanmelding bij Google in de app nodig; je kiest het bestand in het venster van Android.
+
+1. Op het toestel met je kamers: Menu > Google Drive > **Nieuwe database maken**, en bewaar `kamerplan.json` in Google Drive.
+2. Op je tablet: installeer de app, Menu > Google Drive > **Bestaande database openen**, en kies datzelfde bestand.
+
+Wijzigingen van twee kanten worden samengevoegd. Een API-sleutel gaat nooit mee en vul je op elk toestel zelf in.

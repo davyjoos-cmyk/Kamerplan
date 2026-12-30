@@ -13,6 +13,7 @@
 
 
 
+
 ## Andere voorstellen (niet gekozen)
 
 ### Kamer opmeten
@@ -631,7 +632,6 @@
 - [ ] 522. Tonen hoeveel plaats foto's innemen, en ze verkleinen
 - [ ] 523. Foto's ook gelijk houden tussen telefoon en webversie
 - [ ] 524. Uit een back-up maar één kamer of indeling terugzetten
-- [ ] 525. Melding als Google Drive al een week niet gelukt is
 - [ ] 526. Zelftest in de app: werken camera, opslag en Drive op dit toestel?
 - [ ] 527. Alleen updates ophalen via wifi
 
@@ -948,3 +948,5 @@
 - [x] 659. Kleur van vloer en muren uit een foto halen, met een wit blad om de kleur recht te trekken
 - [x] 660. Kleur van vloer en muren live meten met de camera, zonder foto
 - [x] 661. Rechtstreeks vragen aan Claude met een eigen API-sleutel (Android)
+- [x] 662. Telefoon en tablet met één gedeelde database in Google Drive, ook prijzen, voorkeuren en eigen meubels
+- [x] 525. Melding als Google Drive al een week niet gelukt is
